@@ -9,6 +9,23 @@ import { itemNames } from './data/itemNames';
 import { itemImages } from './data/itemImages';
 import './App.css';
 
+function Footer() {
+  return (
+    <footer className="footer">
+      <p>
+        Deadlock Builds — сделан фанатом для фанатов ·{' '}
+        <a
+          href="https://github.com/streemden17-svg/deadlock-builds"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          GitHub
+        </a>
+      </p>
+    </footer>
+  );
+}
+
 function HeroCard({ name, isSelected, disabled, onClick }) {
   const [imgFailed, setImgFailed] = useState(false);
   const image = heroImages[name];
@@ -169,6 +186,7 @@ function App() {
             ))}
           </div>
         </main>
+        <Footer />
       </div>
     );
   }
@@ -223,6 +241,7 @@ function App() {
             </button>
           </div>
         </main>
+        <Footer />
       </div>
     );
   }
@@ -292,6 +311,7 @@ function App() {
           </button>
         </div>
       </main>
+      <Footer />
     </div>
   );
 }

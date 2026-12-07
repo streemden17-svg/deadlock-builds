@@ -439,3 +439,28 @@
   font-weight: 800;
   opacity: 0.7;
 }
+
+.footer {
+  text-align: center;
+  padding: 24px 20px 32px;
+  margin-top: 32px;
+  border-top: 1px solid #2a2a38;
+  color: #55556a;
+  font-size: 0.85rem;
+}
+
+.footer p {
+  margin: 0;
+}
+
+.footer a {
+  color: #ffae3c;
+  text-decoration: none;
+  font-weight: 600;
+  transition: color 0.15s ease;
+}
+
+.footer a:hover {
+  color: #ffc060;
+  text-decoration: underline;
+}

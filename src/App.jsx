@@ -7,6 +7,7 @@ import { heroImages } from './data/heroImages';
 import { itemDescriptions } from './data/itemDescriptions';
 import { itemNames } from './data/itemNames';
 import { itemImages } from './data/itemImages';
+import { heroNames } from './data/heroNames';
 import './App.css';
 
 function Footer() {
@@ -30,6 +31,7 @@ function HeroCard({ name, isSelected, disabled, onClick }) {
   const [imgFailed, setImgFailed] = useState(false);
   const image = heroImages[name];
   const showImg = image && !imgFailed;
+  const russianName = heroNames[name] || name;
 
   return (
     <button
@@ -52,7 +54,10 @@ function HeroCard({ name, isSelected, disabled, onClick }) {
           <div className="hero-card-fallback">{name.charAt(0)}</div>
         )}
       </div>
-      <span className="hero-card-name">{name}</span>
+      <div className="hero-card-names">
+        <span className="hero-card-name-ru">{russianName}</span>
+        <span className="hero-card-name-en">{name}</span>
+      </div>
     </button>
   );
 }
@@ -83,23 +88,21 @@ function BuildItem({ name, item, counters }) {
   if (!item) return null;
   const desc = itemDescriptions[name];
   const image = itemImages[name];
-  const [imgFailed, setImgFailed] = useState(false); // <-- Состояние для ошибки загрузки
+  const [imgFailed, setImgFailed] = useState(false);
 
   return (
     <div className="build-item">
       <div className="build-item-main">
         <div className="build-item-img-wrap">
-          {image && !imgFailed ? ( // <-- Если картинка есть и не сломалась — показываем её
+          {image && !imgFailed ? (
             <img
               src={image}
               alt={name}
               className="build-item-img"
-              onError={() => setImgFailed(true)} // <-- Ловим ошибку загрузки
+              onError={() => setImgFailed(true)}
             />
           ) : (
-            <div className="build-item-img-fallback"> {/* <-- Заглушка */}
-              {name.charAt(0)}
-            </div>
+            <div className="build-item-img-fallback">{name.charAt(0)}</div>
           )}
         </div>
         <div className="build-item-text">
@@ -129,6 +132,19 @@ function App() {
   const [myHero, setMyHero] = useState(null);
   const [enemies, setEnemies] = useState([]);
   const [showBuild, setShowBuild] = useState(false);
+  const [searchQuery, setSearchQuery] = useState('');
+  const [roleFilter, setRoleFilter] = useState('All');
+
+  const roles = ['All', 'Tank', 'Carry', 'Mage', 'Support', 'Assassin'];
+
+  const filteredHeroes = heroes.filter((hero) => {
+    const russianName = heroNames[hero] || hero;
+    const q = searchQuery.toLowerCase();
+    const matchesSearch =
+      hero.toLowerCase().includes(q) || russianName.toLowerCase().includes(q);
+    const matchesRole = roleFilter === 'All' || heroRoles[hero] === roleFilter;
+    return matchesSearch && matchesRole;
+  });
 
   const toggleEnemy = (hero) => {
     if (enemies.includes(hero)) {
@@ -142,6 +158,8 @@ function App() {
     setMyHero(null);
     setEnemies([]);
     setShowBuild(false);
+    setSearchQuery('');
+    setRoleFilter('All');
   };
 
   const buildRecommendation = () => {
@@ -168,6 +186,7 @@ function App() {
       .sort((a, b) => b.count - a.count);
   };
 
+  // ЭКРАН 1: выбор героя
   if (!myHero) {
     return (
       <div className="app">
@@ -176,8 +195,32 @@ function App() {
           <p>Шаг 1 — выбери своего героя</p>
         </header>
         <main className="content">
+          <div className="search-filter-bar">
+            <input
+              type="text"
+              className="search-input"
+              placeholder="Поиск героя (например, Haze или Пелена)..."
+              value={searchQuery}
+              onChange={(e) => setSearchQuery(e.target.value)}
+            />
+            <div className="role-filters">
+              {roles.map((role) => (
+                <button
+                  key={role}
+                  className={`role-filter-btn ${roleFilter === role ? 'active' : ''}`}
+                  onClick={() => setRoleFilter(role)}
+                >
+                  {role === 'All' ? 'Все' :
+                   role === 'Tank' ? 'Танки' :
+                   role === 'Carry' ? 'Керри' :
+                   role === 'Mage' ? 'Маги' :
+                   role === 'Support' ? 'Поддержка' : 'Убийцы'}
+                </button>
+              ))}
+            </div>
+          </div>
           <div className="hero-grid">
-            {heroes.map((hero) => (
+            {filteredHeroes.map((hero) => (
               <HeroCard
                 key={hero}
                 name={hero}
@@ -185,12 +228,16 @@ function App() {
               />
             ))}
           </div>
+          {filteredHeroes.length === 0 && (
+            <p className="hint">По вашему запросу ничего не найдено.</p>
+          )}
         </main>
         <Footer />
       </div>
     );
   }
 
+  // ЭКРАН 3: результат
   if (showBuild) {
     const buildData = getBuildForHero(myHero);
     const baseBuild = buildData.core;
@@ -246,6 +293,7 @@ function App() {
     );
   }
 
+  // ЭКРАН 2: выбор врагов
   return (
     <div className="app">
       <header className="header">

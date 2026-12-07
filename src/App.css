@@ -464,3 +464,78 @@
   color: #ffc060;
   text-decoration: underline;
 }
+
+/* Стили для поиска и фильтров */
+.search-filter-bar {
+  margin-bottom: 24px;
+}
+
+.search-input {
+  width: 100%;
+  padding: 14px 20px;
+  background: #14141c;
+  border: 1px solid #2a2a38;
+  border-radius: 10px;
+  color: #e8e8ef;
+  font-size: 1rem;
+  font-family: inherit;
+  margin-bottom: 12px;
+  transition: border-color 0.15s ease;
+}
+
+.search-input:focus {
+  outline: none;
+  border-color: #ffae3c;
+}
+
+.role-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.role-filter-btn {
+  padding: 8px 16px;
+  background: #14141c;
+  border: 1px solid #2a2a38;
+  border-radius: 20px;
+  color: #8b8b9a;
+  cursor: pointer;
+  font-family: inherit;
+  font-size: 0.85rem;
+  font-weight: 600;
+  transition: all 0.15s ease;
+}
+
+.role-filter-btn:hover,
+.role-filter-btn.active {
+  background: #ffae3c;
+  border-color: #ffae3c;
+  color: #0d0d14;
+}
+
+/* Стили для имен на карточке */
+.hero-card-names {
+  padding: 8px 4px;
+  text-align: center;
+  background: #14141c;
+  border-top: 1px solid #2a2a38;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.hero-card-name-ru {
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: #e8e8ef;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.hero-card-name-en {
+  font-size: 0.7rem;
+  font-weight: 500;
+  color: #6b6b7a;
+}

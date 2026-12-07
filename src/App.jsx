@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useState, useEffect } from 'react';
 import { heroes } from './data/heroes';
 import { items } from './data/items';
 import { heroCounters } from './data/counterRules';
@@ -35,11 +35,10 @@ const roleNamesPlural = {
   Assassin: 'Убийцы',
 };
 
-// Цвета категорий предметов
 const categoryColors = {
-  Weapon: '#ff9e3c',    // оранжевый
-  Vitality: '#8ee0a0',  // светло-зелёный
-  Spirit: '#c9a0ff',    // светло-фиолетовый
+  Weapon: '#ff9e3c',
+  Vitality: '#8ee0a0',
+  Spirit: '#c9a0ff',
 };
 
 function AnimatedBackground({ step }) {
@@ -153,6 +152,43 @@ function Footer() {
   );
 }
 
+function VersusHeader({ myHero, enemies }) {
+  const myRole = heroRoles[myHero];
+  const myColor = myRole ? roleColors[myRole] : '#ffae3c';
+  const myName = heroNames[myHero] || myHero;
+  const myImage = heroImages[myHero];
+
+  return (
+    <div className="versus">
+      <div className="versus-my-hero">
+        <div className="versus-hero-img-wrap" style={{ '--hero-color': myColor }}>
+          {myImage && (
+            <img src={myImage} alt={myHero} className="versus-hero-img" />
+          )}
+        </div>
+        <div className="versus-hero-name" style={{ color: myColor }}>
+          {myName}
+        </div>
+      </div>
+
+      <div className="versus-vs">VS</div>
+
+      <div className="versus-enemies">
+        {enemies.map((enemy) => {
+          const img = heroImages[enemy];
+          return (
+            <div key={enemy} className="versus-enemy">
+              {img && (
+                <img src={img} alt={enemy} className="versus-enemy-img" />
+              )}
+            </div>
+          );
+        })}
+      </div>
+    </div>
+  );
+}
+
 function HeroCard({ name, isSelected, disabled, onClick }) {
   const [imgFailed, setImgFailed] = useState(false);
   const image = heroImages[name];
@@ -229,20 +265,8 @@ function BuildItem({ name, item, counters }) {
 
   const color = categoryColors[item.category] || '#e8e8ef';
 
-  const tooltipParts = [];
-  if (russianName) tooltipParts.push(russianName);
-  if (desc) tooltipParts.push(desc);
-  if (counters && counters.length > 0) {
-    tooltipParts.push(`Контрит: ${counters.join(', ')}`);
-  }
-  const tooltip = tooltipParts.join('\n');
-
   return (
-    <div
-      className="build-card"
-      style={{ '--category-color': color }}
-      title={tooltip}
-    >
+    <div className="build-card" style={{ '--category-color': color }}>
       <div className="build-card-cost">{item.cost}</div>
       <div className="build-card-img-wrap">
         {image && !imgFailed ? (
@@ -259,16 +283,69 @@ function BuildItem({ name, item, counters }) {
       </div>
       <div className="build-card-name">{russianName || name}</div>
       {russianName && <div className="build-card-name-en">{name}</div>}
+      {counters && counters.length > 0 && (
+        <div className="build-card-counters">
+          {counters.map((h) => (
+            <img
+              key={h}
+              src={heroImages[h]}
+              alt={h}
+              className="build-card-counter-img"
+              onError={(e) => {
+                e.currentTarget.style.display = 'none';
+              }}
+            />
+          ))}
+        </div>
+      )}
+      {desc && (
+        <div className="build-card-tooltip">
+          <div className="build-card-tooltip-name">{russianName || name}</div>
+          <div className="build-card-tooltip-desc">{desc}</div>
+          {counters && counters.length > 0 && (
+            <div className="build-card-tooltip-counters">
+              Контрит: {counters.join(', ')}
+            </div>
+          )}
+        </div>
+      )}
     </div>
   );
 }
 
 function App() {
-  const [myHero, setMyHero] = useState(null);
-  const [enemies, setEnemies] = useState([]);
-  const [showBuild, setShowBuild] = useState(false);
+  const [myHero, setMyHero] = useState(() => {
+    try {
+      return localStorage.getItem('dl_myHero') || null;
+    } catch {
+      return null;
+    }
+  });
+  const [enemies, setEnemies] = useState(() => {
+    try {
+      return JSON.parse(localStorage.getItem('dl_enemies') || '[]');
+    } catch {
+      return [];
+    }
+  });
+  const [showBuild, setShowBuild] = useState(() => {
+    try {
+      return localStorage.getItem('dl_showBuild') === '1';
+    } catch {
+      return false;
+    }
+  });
   const [searchQuery, setSearchQuery] = useState('');
   const [roleFilter, setRoleFilter] = useState('All');
+
+  useEffect(() => {
+    try {
+      if (myHero) localStorage.setItem('dl_myHero', myHero);
+      else localStorage.removeItem('dl_myHero');
+      localStorage.setItem('dl_enemies', JSON.stringify(enemies));
+      localStorage.setItem('dl_showBuild', showBuild ? '1' : '0');
+    } catch {}
+  }, [myHero, enemies, showBuild]);
 
   const roles = ['All', 'Tank', 'Carry', 'Mage', 'Support', 'Assassin'];
 
@@ -297,6 +374,17 @@ function App() {
     setShowBuild(false);
     setSearchQuery('');
     setRoleFilter('All');
+    try {
+      localStorage.removeItem('dl_myHero');
+      localStorage.removeItem('dl_enemies');
+      localStorage.removeItem('dl_showBuild');
+    } catch {}
+  };
+
+  const backToHeroSelect = () => {
+    setMyHero(null);
+    setEnemies([]);
+    setShowBuild(false);
   };
 
   const buildRecommendation = () => {
@@ -382,17 +470,22 @@ function App() {
 
       return (
         <>
+          <div className="top-nav">
+            <button className="top-nav-btn" onClick={() => setShowBuild(false)}>
+              ← К выбору врагов
+            </button>
+            <button className="top-nav-btn primary" onClick={resetAll}>
+              Начать заново
+            </button>
+          </div>
           <header className="header">
             <Garland />
             <Snowfall />
             <h1 className="deadlock-title">DEADLOCK BUILDS</h1>
-            <p>
-              <strong className="hero-name">{myHero}</strong>{' '}
-              <span className="hero-role">({buildData.role})</span>{' '}
-              против: {enemies.join(', ')}
-            </p>
           </header>
           <main className="content">
+            <VersusHeader myHero={myHero} enemies={enemies} />
+
             <section>
               <h2 className="section-title">Основные предметы</h2>
               <div className="build-cards">
@@ -417,15 +510,6 @@ function App() {
                 </div>
               </section>
             )}
-
-            <div className="build-actions">
-              <button className="btn-back" onClick={() => setShowBuild(false)}>
-                ← Назад к выбору врагов
-              </button>
-              <button className="btn-back" onClick={resetAll}>
-                Начать заново
-              </button>
-            </div>
           </main>
         </>
       );
@@ -433,6 +517,11 @@ function App() {
 
     return (
       <>
+        <div className="top-nav">
+          <button className="top-nav-btn" onClick={backToHeroSelect}>
+            ← К выбору героя
+          </button>
+        </div>
         <header className="header">
           <Garland />
           <Snowfall />

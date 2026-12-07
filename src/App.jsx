@@ -35,8 +35,6 @@ const roleNamesPlural = {
   Assassin: 'Убийцы',
 };
 
-// Анимированный фон: три слоя, каждый со своей картинкой.
-// Активный слой проявляется плавно, остальные скрыты.
 function AnimatedBackground({ step }) {
   return (
     <div className="animated-background" aria-hidden="true">
@@ -47,9 +45,7 @@ function AnimatedBackground({ step }) {
   );
 }
 
-// Новогодний снег
 function Snowfall() {
-  // Создаём снежинки один раз при загрузке, чтобы не пересоздавались при рендерах
   const [flakes] = useState(() =>
     Array.from({ length: 40 }).map((_, i) => ({
       id: i,
@@ -85,13 +81,12 @@ function Snowfall() {
 function Garland() {
   const colors = ['#ff4d4d', '#ffae3c', '#ffe14d', '#4dff7a', '#4d9dff', '#c94dff'];
   const count = 26;
-  const HEIGHT = 48; // высота «полотна» гирлянды в пикселях
+  const HEIGHT = 48;
 
-  // Раскладываем лампочки по синусоиде
   const bulbs = Array.from({ length: count }).map((_, i) => {
-    const t = i / (count - 1); // 0..1
-    const x = 4 + t * 92; // 4%..96% — с отступами от краёв
-    const y = HEIGHT / 2 + Math.sin(t * Math.PI * 3) * (HEIGHT / 2 - 8); // 3 волны
+    const t = i / (count - 1);
+    const x = 4 + t * 92;
+    const y = HEIGHT / 2 + Math.sin(t * Math.PI * 3) * (HEIGHT / 2 - 8);
     return {
       x,
       y,
@@ -131,6 +126,23 @@ function Garland() {
         />
       ))}
     </div>
+  );
+}
+
+function Footer() {
+  return (
+    <footer className="footer">
+      <p>
+        Deadlock Builds — сделан фанатом для фанатов ·{' '}
+        <a
+          href="https://github.com/streemden17-svg/deadlock-builds"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          GitHub
+        </a>
+      </p>
+    </footer>
   );
 }
 
@@ -254,7 +266,6 @@ function App() {
 
   const roles = ['All', 'Tank', 'Carry', 'Mage', 'Support', 'Assassin'];
 
-  // Определяем текущий шаг для фона
   const step = !myHero ? 1 : showBuild ? 3 : 2;
 
   const filteredHeroes = heroes.filter((hero) => {
@@ -307,7 +318,6 @@ function App() {
   };
 
   const renderScreen = () => {
-    // ЭКРАН 1: выбор героя
     if (!myHero) {
       return (
         <>
@@ -359,7 +369,6 @@ function App() {
       );
     }
 
-    // ЭКРАН 3: результат
     if (showBuild) {
       const buildData = getBuildForHero(myHero);
       const baseBuild = buildData.core;
@@ -416,7 +425,6 @@ function App() {
       );
     }
 
-    // ЭКРАН 2: выбор врагов
     return (
       <>
         <header className="header">

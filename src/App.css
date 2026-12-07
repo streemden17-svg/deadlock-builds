@@ -1,0 +1,441 @@
+.app {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+.header {
+  text-align: center;
+  padding: 40px 20px 20px;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 2.5rem;
+  background: linear-gradient(90deg, #ffae3c, #ff6b3c);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: 800;
+  letter-spacing: 1px;
+}
+
+.header p {
+  margin: 8px 0 0;
+  color: #8b8b9a;
+  font-size: 1rem;
+}
+
+.hero-name {
+  color: #ffae3c;
+  font-weight: 800;
+}
+
+.hero-role {
+  color: #8b8b9a;
+  font-size: 0.9em;
+  font-weight: 500;
+}
+
+.content {
+  flex: 1;
+  padding: 20px;
+  max-width: 1200px;
+  margin: 0 auto;
+  width: 100%;
+}
+
+/* ===== Сетка и карточки героев ===== */
+.hero-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(105px, 1fr));
+  gap: 10px;
+}
+
+.hero-card {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  padding: 0;
+  background: linear-gradient(145deg, #1a1a24, #14141c);
+  border: 1px solid #2a2a38;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.15s ease;
+  font-family: inherit;
+  color: #e8e8ef;
+}
+
+.hero-card-img-wrap {
+  width: 100%;
+  aspect-ratio: 3 / 4;
+  overflow: hidden;
+  background: #0d0d14;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.hero-card-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transition: transform 0.2s ease;
+  display: block;
+}
+
+.hero-card:hover .hero-card-img {
+  transform: scale(1.06);
+}
+
+.hero-card-fallback {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(145deg, #2a2a38, #1a1a24);
+  color: #ffae3c;
+  font-size: 2rem;
+  font-weight: 800;
+  opacity: 0.55;
+}
+
+.hero-card-name {
+  padding: 8px 4px;
+  text-align: center;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: #e8e8ef;
+  background: #14141c;
+  border-top: 1px solid #2a2a38;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.hero-card:hover {
+  border-color: #ffae3c;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 16px rgba(255, 174, 60, 0.15);
+}
+
+.hero-card.selected-card {
+  background: linear-gradient(145deg, #3a1a1a, #2a1414);
+  border-color: #ff4d4d;
+}
+
+.hero-card.selected-card .hero-card-name {
+  color: #ff8b8b;
+  background: #2a1414;
+}
+
+.hero-card.selected-card:hover {
+  border-color: #ffae3c;
+}
+
+.hero-card.disabled-card {
+  opacity: 0.3;
+  cursor: not-allowed;
+}
+
+.hero-card.disabled-card:hover {
+  transform: none;
+  border-color: #2a2a38;
+  box-shadow: none;
+}
+
+/* ===== Панель "твой герой" ===== */
+.my-hero-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #14141c;
+  border: 1px solid #2a2a38;
+  border-radius: 10px;
+  padding: 14px 18px;
+  margin-bottom: 16px;
+  font-size: 1rem;
+}
+
+.my-hero-bar strong {
+  color: #ffae3c;
+}
+
+.btn-small {
+  background: transparent;
+  color: #8b8b9a;
+  border: 1px solid #2a2a38;
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 0.85rem;
+  cursor: pointer;
+  font-family: inherit;
+}
+
+.btn-small:hover {
+  color: #ffae3c;
+  border-color: #ffae3c;
+}
+
+/* ===== Слоты врагов ===== */
+.enemy-slots {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.enemy-slot {
+  position: relative;
+  overflow: hidden;
+  padding: 0;
+  aspect-ratio: 1 / 1;
+  background: #0d0d14;
+  border: 2px dashed #2a2a38;
+  border-radius: 10px;
+  color: #55556a;
+  font-size: 0.8rem;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.15s ease;
+}
+
+.enemy-slot.filled {
+  border: 2px solid #ff4d4d;
+  cursor: pointer;
+  align-items: stretch;
+  justify-content: stretch;
+}
+
+.enemy-slot.filled:hover {
+  border-color: #ffae3c;
+}
+
+.enemy-slot-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  opacity: 0.85;
+  display: block;
+}
+
+.enemy-slot-fallback {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(145deg, #3a1a1a, #2a1414);
+  color: #ff8b8b;
+  font-size: 1.6rem;
+  font-weight: 800;
+  opacity: 0.75;
+}
+
+.enemy-slot-name {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  background: linear-gradient(to top, rgba(0, 0, 0, 0.95), transparent);
+  padding: 16px 4px 4px;
+  font-size: 0.7rem;
+  color: #ff8b8b;
+  text-align: center;
+  z-index: 2;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.hint {
+  text-align: center;
+  color: #8b8b9a;
+  font-size: 0.85rem;
+  margin: 0 0 20px;
+}
+
+/* ===== Кнопка "Показать сборку" ===== */
+.build-button-wrap {
+  text-align: center;
+  padding: 24px 0 40px;
+}
+
+.btn-primary {
+  background: linear-gradient(90deg, #ffae3c, #ff6b3c);
+  color: #0d0d14;
+  border: none;
+  padding: 16px 40px;
+  border-radius: 10px;
+  font-size: 1.1rem;
+  font-weight: 800;
+  cursor: pointer;
+  font-family: inherit;
+  letter-spacing: 0.5px;
+  transition: all 0.15s ease;
+}
+
+.btn-primary:hover:not(:disabled) {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(255, 140, 60, 0.35);
+}
+
+.btn-primary:disabled {
+  background: #2a2a38;
+  color: #55556a;
+  cursor: not-allowed;
+}
+
+/* ===== Секции сборки ===== */
+.section-title {
+  color: #e8e8ef;
+  font-size: 1.1rem;
+  margin: 28px 0 12px;
+  padding-left: 12px;
+  border-left: 3px solid #ffae3c;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.build-list {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  max-width: 700px;
+  margin: 0 auto 24px;
+}
+
+.build-item {
+  background: linear-gradient(145deg, #1a1a24, #14141c);
+  border: 1px solid #2a2a38;
+  border-radius: 10px;
+  padding: 14px 18px;
+}
+
+.build-item-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 6px;
+}
+
+.build-item-name {
+  font-weight: 700;
+  font-size: 1.05rem;
+  color: #ffae3c;
+}
+
+.build-item-tier {
+  font-size: 0.75rem;
+  font-weight: 700;
+  padding: 2px 8px;
+  border-radius: 4px;
+  background: #2a2a38;
+  color: #8b8b9a;
+}
+
+.tier-3 { background: #3a2a10; color: #ffae3c; }
+.tier-4 { background: #3a1030; color: #ff6bd6; }
+
+.build-item-meta {
+  display: flex;
+  gap: 14px;
+  font-size: 0.85rem;
+  color: #8b8b9a;
+  margin-bottom: 8px;
+}
+
+.build-item-counters {
+  font-size: 0.85rem;
+  color: #ff8b8b;
+}
+
+.build-actions {
+  text-align: center;
+  padding-bottom: 40px;
+}
+
+.btn-back {
+  background: transparent;
+  color: #e8e8ef;
+  border: 1px solid #2a2a38;
+  padding: 10px 20px;
+  border-radius: 8px;
+  font-weight: 600;
+  cursor: pointer;
+  font-family: inherit;
+  margin: 0 6px;
+}
+
+.btn-back:hover {
+  border-color: #ffae3c;
+  color: #ffae3c;
+}
+
+/* ===== Адаптив ===== */
+@media (max-width: 700px) {
+  .enemy-slots {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .header h1 {
+    font-size: 1.8rem;
+  }
+}
+
+.build-item-desc {
+  font-size: 0.88rem;
+  color: #c8c8d4;
+  line-height: 1.4;
+  margin: 6px 0 4px;
+  padding-left: 10px;
+  border-left: 2px solid #2a2a38;
+}
+
+/* --- Стили для иконок предметов --- */
+
+.build-item-main {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+}
+
+.build-item-img-wrap {
+  width: 48px;
+  height: 48px;
+  flex-shrink: 0;
+  background: #0d0d14;
+  border-radius: 6px;
+  border: 1px solid #2a2a38;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.build-item-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  padding: 4px;
+}
+
+.build-item-text {
+  flex: 1;
+  min-width: 0;
+}
+
+.build-item-img-fallback {
+  width: 100%;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(145deg, #2a2a38, #1a1a24);
+  color: #ffae3c;
+  font-size: 1.4rem;
+  font-weight: 800;
+  opacity: 0.7;
+}

@@ -82,41 +82,55 @@ function Snowfall() {
   );
 }
 
-// Гирлянда из цветных лампочек
 function Garland() {
   const colors = ['#ff4d4d', '#ffae3c', '#ffe14d', '#4dff7a', '#4d9dff', '#c94dff'];
-  const bulbs = Array.from({ length: 30 });
+  const count = 26;
+  const HEIGHT = 48; // высота «полотна» гирлянды в пикселях
+
+  // Раскладываем лампочки по синусоиде
+  const bulbs = Array.from({ length: count }).map((_, i) => {
+    const t = i / (count - 1); // 0..1
+    const x = 4 + t * 92; // 4%..96% — с отступами от краёв
+    const y = HEIGHT / 2 + Math.sin(t * Math.PI * 3) * (HEIGHT / 2 - 8); // 3 волны
+    return {
+      x,
+      y,
+      color: colors[i % colors.length],
+      delay: (i % 6) * 0.25,
+    };
+  });
+
+  const wirePoints = bulbs.map((b) => `${b.x},${b.y}`).join(' ');
 
   return (
     <div className="garland" aria-hidden="true">
-      {bulbs.map((_, i) => (
+      <svg
+        className="garland-wire"
+        viewBox={`0 0 100 ${HEIGHT}`}
+        preserveAspectRatio="none"
+      >
+        <polyline
+          points={wirePoints}
+          fill="none"
+          stroke="rgba(255,255,255,0.3)"
+          strokeWidth="1"
+          vectorEffect="non-scaling-stroke"
+        />
+      </svg>
+      {bulbs.map((b, i) => (
         <span
           key={i}
           className="garland-bulb"
           style={{
-            backgroundColor: colors[i % colors.length],
-            animationDelay: `${(i % 6) * 0.25}s`,
+            left: `${b.x}%`,
+            top: `${b.y}px`,
+            backgroundColor: b.color,
+            color: b.color,
+            animationDelay: `${b.delay}s`,
           }}
         />
       ))}
     </div>
-  );
-}
-
-function Footer() {
-  return (
-    <footer className="footer">
-      <p>
-        Deadlock Builds — сделан фанатом для фанатов ·{' '}
-        <a
-          href="https://github.com/streemden17-svg/deadlock-builds"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          GitHub
-        </a>
-      </p>
-    </footer>
   );
 }
 

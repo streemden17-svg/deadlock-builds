@@ -35,6 +35,13 @@ const roleNamesPlural = {
   Assassin: 'Убийцы',
 };
 
+// Цвета категорий предметов
+const categoryColors = {
+  Weapon: '#ff9e3c',    // оранжевый
+  Vitality: '#8ee0a0',  // светло-зелёный
+  Spirit: '#c9a0ff',    // светло-фиолетовый
+};
+
 function AnimatedBackground({ step }) {
   return (
     <div className="animated-background" aria-hidden="true">
@@ -215,44 +222,43 @@ function EnemySlot({ heroName }) {
 
 function BuildItem({ name, item, counters }) {
   if (!item) return null;
-  const desc = itemDescriptions[name];
   const image = itemImages[name];
+  const russianName = itemNames[name];
+  const desc = itemDescriptions[name];
   const [imgFailed, setImgFailed] = useState(false);
 
+  const color = categoryColors[item.category] || '#e8e8ef';
+
+  const tooltipParts = [];
+  if (russianName) tooltipParts.push(russianName);
+  if (desc) tooltipParts.push(desc);
+  if (counters && counters.length > 0) {
+    tooltipParts.push(`Контрит: ${counters.join(', ')}`);
+  }
+  const tooltip = tooltipParts.join('\n');
+
   return (
-    <div className="build-item">
-      <div className="build-item-main">
-        <div className="build-item-img-wrap">
-          {image && !imgFailed ? (
-            <img
-              src={image}
-              alt={name}
-              className="build-item-img"
-              onError={() => setImgFailed(true)}
-            />
-          ) : (
-            <div className="build-item-img-fallback">{name.charAt(0)}</div>
-          )}
-        </div>
-        <div className="build-item-text">
-          <div className="build-item-header">
-            <span className="build-item-name">
-              {name} {itemNames[name] ? `/ ${itemNames[name]}` : ''}
-            </span>
-            <span className={`build-item-tier tier-${item.tier}`}>T{item.tier}</span>
-          </div>
-          <div className="build-item-meta">
-            <span>{item.category}</span>
-            <span>{item.cost} souls</span>
-          </div>
-          {desc && <div className="build-item-desc">{desc}</div>}
-          {counters && counters.length > 0 && (
-            <div className="build-item-counters">
-              Контрит: {counters.join(', ')}
-            </div>
-          )}
-        </div>
+    <div
+      className="build-card"
+      style={{ '--category-color': color }}
+      title={tooltip}
+    >
+      <div className="build-card-cost">{item.cost}</div>
+      <div className="build-card-img-wrap">
+        {image && !imgFailed ? (
+          <img
+            src={image}
+            alt={name}
+            className="build-card-img"
+            onError={() => setImgFailed(true)}
+            loading="lazy"
+          />
+        ) : (
+          <div className="build-card-fallback">{name.charAt(0)}</div>
+        )}
       </div>
+      <div className="build-card-name">{russianName || name}</div>
+      {russianName && <div className="build-card-name-en">{name}</div>}
     </div>
   );
 }
@@ -388,8 +394,8 @@ function App() {
           </header>
           <main className="content">
             <section>
-              <h2 className="section-title">Базовое ядро</h2>
-              <div className="build-list">
+              <h2 className="section-title">Основные предметы</h2>
+              <div className="build-cards">
                 {baseBuild.map((name) => (
                   <BuildItem key={name} name={name} item={items[name]} />
                 ))}
@@ -398,8 +404,8 @@ function App() {
 
             {counterItems.length > 0 && (
               <section>
-                <h2 className="section-title">Контр-предметы под врагов</h2>
-                <div className="build-list">
+                <h2 className="section-title">Ситуативно</h2>
+                <div className="build-cards">
                   {counterItems.map((it) => (
                     <BuildItem
                       key={it.name}

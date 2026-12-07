@@ -757,3 +757,140 @@
     box-shadow: 0 0 14px currentColor, 0 0 24px currentColor, 0 0 36px currentColor;
   }
 }
+
+/* ===== Экран сборки — квадратные карточки ===== */
+.build-cards {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 12px;
+  max-width: 760px;
+  margin: 0 auto 32px;
+}
+
+.build-card {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: flex-end;
+  aspect-ratio: 1 / 1;
+  background: linear-gradient(145deg, #1a1a24, #14141c);
+  border: 1px solid #2a2a38;
+  border-radius: 10px;
+  padding: 10px 6px 10px;
+  transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+  cursor: default;
+  z-index: 1;
+}
+
+.build-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--category-color, #ffae3c);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.5);
+  z-index: 5;
+}
+
+/* Стоимость — наклонённая, справа сверху, выходит за грань */
+.build-card-cost {
+  position: absolute;
+  top: -6px;
+  right: -6px;
+  background: #0d0d14;
+  border: 1px solid var(--category-color, #ffae3c);
+  color: var(--category-color, #ffae3c);
+  padding: 2px 8px;
+  border-radius: 6px;
+  font-size: 0.7rem;
+  font-weight: 800;
+  transform: rotate(10deg);
+  z-index: 3;
+  white-space: nowrap;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+}
+
+.build-card-img-wrap {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  min-height: 0;
+  margin-bottom: 4px;
+  overflow: hidden;
+}
+
+.build-card-img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  transition: transform 0.2s ease;
+}
+
+.build-card:hover .build-card-img {
+  transform: scale(1.06);
+}
+
+.build-card-fallback {
+  width: 55%;
+  height: 55%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(145deg, #2a2a38, #1a1a24);
+  color: var(--category-color, #ffae3c);
+  font-size: 1.6rem;
+  font-weight: 800;
+  border-radius: 8px;
+  opacity: 0.7;
+}
+
+.build-card-name {
+  font-size: 0.72rem;
+  font-weight: 700;
+  color: var(--category-color, #e8e8ef);
+  line-height: 1.2;
+  text-align: center;
+  width: 100%;
+  overflow: hidden;
+  display: -webkit-box;
+  -webkit-line-clamp: 2;
+  -webkit-box-orient: vertical;
+}
+
+.build-card-name-en {
+  font-size: 0.58rem;
+  font-weight: 500;
+  color: #6b6b7a;
+  margin-top: 1px;
+  text-align: center;
+  width: 100%;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+/* Адаптив */
+@media (max-width: 900px) {
+  .build-cards {
+    grid-template-columns: repeat(4, 1fr);
+  }
+}
+
+@media (max-width: 600px) {
+  .build-cards {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+  }
+  .build-card-name {
+    font-size: 0.65rem;
+  }
+  .build-card-name-en {
+    font-size: 0.52rem;
+  }
+}
+
+@media (max-width: 400px) {
+  .build-cards {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}

@@ -10,6 +10,34 @@ import { itemImages } from './data/itemImages';
 import { heroNames } from './data/heroNames';
 import './App.css';
 
+// Цвета ролей
+const roleColors = {
+  Tank: '#4a90d9',
+  Carry: '#e05c5c',
+  Mage: '#9b59b6',
+  Support: '#2ecc71',
+  Assassin: '#ff8c3c',
+};
+
+// Русские названия ролей (единственное число — для значков)
+const roleNames = {
+  Tank: 'Танк',
+  Carry: 'Керри',
+  Mage: 'Маг',
+  Support: 'Поддержка',
+  Assassin: 'Убийца',
+};
+
+// Русские названия ролей (множественное — для фильтров)
+const roleNamesPlural = {
+  All: 'Все',
+  Tank: 'Танки',
+  Carry: 'Керри',
+  Mage: 'Маги',
+  Support: 'Поддержка',
+  Assassin: 'Убийцы',
+};
+
 function Footer() {
   return (
     <footer className="footer">
@@ -32,6 +60,9 @@ function HeroCard({ name, isSelected, disabled, onClick }) {
   const image = heroImages[name];
   const showImg = image && !imgFailed;
   const russianName = heroNames[name] || name;
+  const role = heroRoles[name];
+  const roleColor = role ? roleColors[role] : '#6b6b7a';
+  const roleRu = role ? roleNames[role] : '';
 
   return (
     <button
@@ -40,6 +71,7 @@ function HeroCard({ name, isSelected, disabled, onClick }) {
       }`}
       onClick={onClick}
       disabled={disabled}
+      style={{ '--role-color': roleColor }}
     >
       <div className="hero-card-img-wrap">
         {showImg ? (
@@ -52,6 +84,12 @@ function HeroCard({ name, isSelected, disabled, onClick }) {
           />
         ) : (
           <div className="hero-card-fallback">{name.charAt(0)}</div>
+        )}
+        {role && (
+          <span className="role-badge">
+            <span className="role-badge-ru">{roleRu}</span>
+            <span className="role-badge-en">{role}</span>
+          </span>
         )}
       </div>
       <div className="hero-card-names">
@@ -209,12 +247,10 @@ function App() {
                   key={role}
                   className={`role-filter-btn ${roleFilter === role ? 'active' : ''}`}
                   onClick={() => setRoleFilter(role)}
+                  style={{ '--filter-color': role === 'All' ? '#ffae3c' : roleColors[role] }}
                 >
-                  {role === 'All' ? 'Все' :
-                   role === 'Tank' ? 'Танки' :
-                   role === 'Carry' ? 'Керри' :
-                   role === 'Mage' ? 'Маги' :
-                   role === 'Support' ? 'Поддержка' : 'Убийцы'}
+                  <span className="role-filter-ru">{roleNamesPlural[role]}</span>
+                  <span className="role-filter-en">{role}</span>
                 </button>
               ))}
             </div>
@@ -305,7 +341,9 @@ function App() {
           <span>
             Твой герой: <strong>{myHero}</strong>
             {heroRoles[myHero] && (
-              <span className="hero-role"> ({heroRoles[myHero]})</span>
+              <span className="hero-role">
+                {' '}({roleNames[heroRoles[myHero]]} / {heroRoles[myHero]})
+              </span>
             )}
           </span>
           <button className="btn-small" onClick={resetAll}>
@@ -329,6 +367,18 @@ function App() {
           Выбрано: {enemies.length} / 6. Кликни по герою, чтобы добавить или убрать.
         </p>
 
+        <div className="build-button-wrap">
+          <button
+            className="btn-primary"
+            disabled={enemies.length !== 6}
+            onClick={() => setShowBuild(true)}
+          >
+            {enemies.length === 6
+              ? 'Показать сборку →'
+              : `Выбери ещё ${6 - enemies.length}`}
+          </button>
+        </div>
+
         <div className="hero-grid">
           {heroes
             .filter((h) => h !== myHero)
@@ -345,18 +395,6 @@ function App() {
                 />
               );
             })}
-        </div>
-
-        <div className="build-button-wrap">
-          <button
-            className="btn-primary"
-            disabled={enemies.length !== 6}
-            onClick={() => setShowBuild(true)}
-          >
-            {enemies.length === 6
-              ? 'Показать сборку →'
-              : `Выбери ещё ${6 - enemies.length}`}
-          </button>
         </div>
       </main>
       <Footer />

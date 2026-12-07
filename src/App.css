@@ -67,6 +67,7 @@
 }
 
 .hero-card-img-wrap {
+  position: relative;      /* ← эта строчка решает проблему */
   width: 100%;
   aspect-ratio: 3 / 4;
   overflow: hidden;
@@ -505,13 +506,31 @@
   font-size: 0.85rem;
   font-weight: 600;
   transition: all 0.15s ease;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  line-height: 1.15;
+  gap: 1px;
 }
 
 .role-filter-btn:hover,
 .role-filter-btn.active {
-  background: #ffae3c;
-  border-color: #ffae3c;
+  background: var(--filter-color, #ffae3c);
+  border-color: var(--filter-color, #ffae3c);
   color: #0d0d14;
+}
+
+.role-filter-ru {
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.role-filter-en {
+  font-size: 0.6rem;
+  font-weight: 600;
+  opacity: 0.7;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
 }
 
 /* Стили для имен на карточке */
@@ -538,4 +557,43 @@
   font-size: 0.7rem;
   font-weight: 500;
   color: #6b6b7a;
+}
+
+/* Значок роли на карточке героя */
+.role-badge {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  padding: 4px 9px;
+  border-radius: 6px;
+  color: #0d0d14;
+  background: color-mix(in srgb, var(--role-color, #6b6b7a) 60%, transparent);
+  backdrop-filter: blur(3px);
+  -webkit-backdrop-filter: blur(3px);
+  z-index: 2;
+  pointer-events: none;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  line-height: 1.1;
+  gap: 1px;
+  opacity: 0;
+  transition: opacity 0.15s ease;
+  -webkit-mask-image: radial-gradient(ellipse at center, black 65%, transparent 100%);
+  mask-image: radial-gradient(ellipse at center, black 65%, transparent 100%);
+}
+
+.hero-card:hover .role-badge {
+  opacity: 1;
+}
+
+/* Свечение при наведении в цвет роли */
+.hero-card:hover {
+  border-color: var(--role-color, #ffae3c);
+  box-shadow: 0 4px 20px var(--role-color, rgba(255, 174, 60, 0.35));
+}
+
+/* Сдвигаем сетку немного вниз, чтобы кнопка не прилипала к героям */
+.build-button-wrap {
+  padding: 8px 0 28px;
 }

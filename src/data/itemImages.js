@@ -1,7 +1,7 @@
 // Ссылки на иконки предметов из Deadlock.
 // Источник: CDN проекта deadlock-api.com
 
-const CDN_BASE = 'https://assets-bucket.deadlock-api.com/assets-api-res/images/items/';
+const CDN_BASE = '/items/';
 
 export const itemImages = {
   // --- Weapon (Оружие) ---

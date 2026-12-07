@@ -1,7 +1,7 @@
 // Ссылки на официальные портреты героев (в формате PNG).
 // Источник: CDN проекта deadlock-api.com
 
-const CDN_BASE = 'https://assets-bucket.deadlock-api.com/assets-api-res/images/heroes/';
+const CDN_BASE = '/heroes/';
 
 export const heroImages = {
   "Abrams": CDN_BASE + "bull_card.png",

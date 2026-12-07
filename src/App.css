@@ -597,3 +597,181 @@
 .build-button-wrap {
   padding: 8px 0 28px;
 }
+
+/* ===== Анимированный фон ===== */
+.animated-background {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  overflow: hidden;
+  pointer-events: none;
+}
+
+.bg-layer {
+  position: absolute;
+  inset: 0;
+  background-size: 140% 100%;
+  background-position: 100% center;
+  background-repeat: no-repeat;
+  opacity: 0;
+  transition: opacity 1.8s ease-in-out;
+  filter: blur(3px) brightness(0.4) saturate(0.85);
+  -webkit-mask-image: linear-gradient(
+    to right,
+    transparent 0%,
+    black 12%,
+    black 88%,
+    transparent 100%
+  );
+  mask-image: linear-gradient(
+    to right,
+    transparent 0%,
+    black 12%,
+    black 88%,
+    transparent 100%
+  );
+  animation: bg-pan 40s linear infinite;
+}
+
+.bg-layer.active {
+  opacity: 0.5;
+}
+
+.bg-step-1 {
+  background-image: url('/backgrounds/step1.webp');
+}
+.bg-step-2 {
+  background-image: url('/backgrounds/step2.webp');
+}
+.bg-step-3 {
+  background-image: url('/backgrounds/step3.jpg');
+}
+
+@keyframes bg-pan {
+  0% {
+    background-position: 100% center;
+  }
+  100% {
+    background-position: 0% center;
+  }
+}
+
+/* ===== Новогодняя шапка ===== */
+.header {
+  position: relative;
+  text-align: center;
+  padding: 60px 20px 20px;
+  overflow: hidden;
+}
+
+.deadlock-title {
+  position: relative;
+  z-index: 3;
+  margin: 0;
+  font-family: 'Arial Black', 'Impact', sans-serif;
+  font-size: 3.2rem;
+  font-weight: 900;
+  letter-spacing: 4px;
+  background: linear-gradient(180deg, #ffffff 0%, #ffae3c 60%, #ff6b3c 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  text-shadow: 0 0 30px rgba(255, 174, 60, 0.35);
+  filter: drop-shadow(0 2px 6px rgba(0, 0, 0, 0.6));
+}
+
+.header > p {
+  position: relative;
+  z-index: 3;
+  margin: 10px 0 0;
+}
+
+/* ===== Снег ===== */
+.snowfall {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 1;
+}
+
+.snowflake {
+  position: absolute;
+  top: -10vh;
+  color: #ffffff;
+  animation-name: snow-fall;
+  animation-timing-function: linear;
+  animation-iteration-count: infinite;
+  will-change: transform;
+}
+
+@keyframes snow-fall {
+  0% {
+    transform: translateY(0) translateX(0) rotate(0deg);
+  }
+  50% {
+    transform: translateY(50vh) translateX(15px) rotate(180deg);
+  }
+  100% {
+    transform: translateY(110vh) translateX(-15px) rotate(360deg);
+  }
+}
+
+/* ===== Гирлянда ===== */
+.garland {
+  position: absolute;
+  top: 8px;
+  left: 0;
+  right: 0;
+  display: flex;
+  justify-content: space-around;
+  align-items: flex-start;
+  pointer-events: none;
+  z-index: 4;
+  padding: 0 6%;
+  height: 26px;
+}
+
+/* Провод гирлянды */
+.garland::before {
+  content: '';
+  position: absolute;
+  top: 8px;
+  left: 6%;
+  right: 6%;
+  height: 2px;
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 2px;
+}
+
+.garland-bulb {
+  width: 11px;
+  height: 11px;
+  border-radius: 50%;
+  position: relative;
+  margin-top: 6px;
+  box-shadow: 0 0 8px currentColor, 0 0 14px currentColor;
+  animation: bulb-glow 1.6s ease-in-out infinite alternate;
+}
+
+@keyframes bulb-glow {
+  0% {
+    filter: brightness(0.7);
+    box-shadow: 0 0 6px currentColor;
+  }
+  100% {
+    filter: brightness(1.4);
+    box-shadow: 0 0 12px currentColor, 0 0 20px currentColor;
+  }
+}
+
+/* ===== Адаптив для мобильных ===== */
+@media (max-width: 600px) {
+  .deadlock-title {
+    font-size: 1.9rem;
+    letter-spacing: 2px;
+  }
+  .header {
+    padding: 50px 16px 16px;
+  }
+}

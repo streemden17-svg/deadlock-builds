@@ -10,7 +10,6 @@ import { itemImages } from './data/itemImages';
 import { heroNames } from './data/heroNames';
 import './App.css';
 
-// Цвета ролей
 const roleColors = {
   Tank: '#4a90d9',
   Carry: '#e05c5c',
@@ -19,7 +18,6 @@ const roleColors = {
   Assassin: '#ff8c3c',
 };
 
-// Русские названия ролей (единственное число — для значков)
 const roleNames = {
   Tank: 'Танк',
   Carry: 'Керри',
@@ -28,7 +26,6 @@ const roleNames = {
   Assassin: 'Убийца',
 };
 
-// Русские названия ролей (множественное — для фильтров)
 const roleNamesPlural = {
   All: 'Все',
   Tank: 'Танки',
@@ -37,6 +34,74 @@ const roleNamesPlural = {
   Support: 'Поддержка',
   Assassin: 'Убийцы',
 };
+
+// Анимированный фон: три слоя, каждый со своей картинкой.
+// Активный слой проявляется плавно, остальные скрыты.
+function AnimatedBackground({ step }) {
+  return (
+    <div className="animated-background" aria-hidden="true">
+      <div className={`bg-layer bg-step-1 ${step === 1 ? 'active' : ''}`} />
+      <div className={`bg-layer bg-step-2 ${step === 2 ? 'active' : ''}`} />
+      <div className={`bg-layer bg-step-3 ${step === 3 ? 'active' : ''}`} />
+    </div>
+  );
+}
+
+// Новогодний снег
+function Snowfall() {
+  // Создаём снежинки один раз при загрузке, чтобы не пересоздавались при рендерах
+  const [flakes] = useState(() =>
+    Array.from({ length: 40 }).map((_, i) => ({
+      id: i,
+      left: Math.random() * 100,
+      delay: Math.random() * 8,
+      duration: 8 + Math.random() * 10,
+      size: 0.6 + Math.random() * 0.9,
+      opacity: 0.4 + Math.random() * 0.5,
+    }))
+  );
+
+  return (
+    <div className="snowfall" aria-hidden="true">
+      {flakes.map((f) => (
+        <span
+          key={f.id}
+          className="snowflake"
+          style={{
+            left: `${f.left}%`,
+            animationDelay: `${f.delay}s`,
+            animationDuration: `${f.duration}s`,
+            fontSize: `${f.size}em`,
+            opacity: f.opacity,
+          }}
+        >
+          ❅
+        </span>
+      ))}
+    </div>
+  );
+}
+
+// Гирлянда из цветных лампочек
+function Garland() {
+  const colors = ['#ff4d4d', '#ffae3c', '#ffe14d', '#4dff7a', '#4d9dff', '#c94dff'];
+  const bulbs = Array.from({ length: 30 });
+
+  return (
+    <div className="garland" aria-hidden="true">
+      {bulbs.map((_, i) => (
+        <span
+          key={i}
+          className="garland-bulb"
+          style={{
+            backgroundColor: colors[i % colors.length],
+            animationDelay: `${(i % 6) * 0.25}s`,
+          }}
+        />
+      ))}
+    </div>
+  );
+}
 
 function Footer() {
   return (
@@ -175,6 +240,9 @@ function App() {
 
   const roles = ['All', 'Tank', 'Carry', 'Mage', 'Support', 'Assassin'];
 
+  // Определяем текущий шаг для фона
+  const step = !myHero ? 1 : showBuild ? 3 : 2;
+
   const filteredHeroes = heroes.filter((hero) => {
     const russianName = heroNames[hero] || hero;
     const q = searchQuery.toLowerCase();
@@ -224,179 +292,194 @@ function App() {
       .sort((a, b) => b.count - a.count);
   };
 
-  // ЭКРАН 1: выбор героя
-  if (!myHero) {
-    return (
-      <div className="app">
-        <header className="header">
-          <h1>Deadlock Builds</h1>
-          <p>Шаг 1 — выбери своего героя</p>
-        </header>
-        <main className="content">
-          <div className="search-filter-bar">
-            <input
-              type="text"
-              className="search-input"
-              placeholder="Поиск героя (например, Haze или Пелена)..."
-              value={searchQuery}
-              onChange={(e) => setSearchQuery(e.target.value)}
-            />
-            <div className="role-filters">
-              {roles.map((role) => (
-                <button
-                  key={role}
-                  className={`role-filter-btn ${roleFilter === role ? 'active' : ''}`}
-                  onClick={() => setRoleFilter(role)}
-                  style={{ '--filter-color': role === 'All' ? '#ffae3c' : roleColors[role] }}
-                >
-                  <span className="role-filter-ru">{roleNamesPlural[role]}</span>
-                  <span className="role-filter-en">{role}</span>
-                </button>
-              ))}
-            </div>
-          </div>
-          <div className="hero-grid">
-            {filteredHeroes.map((hero) => (
-              <HeroCard
-                key={hero}
-                name={hero}
-                onClick={() => setMyHero(hero)}
+  const renderScreen = () => {
+    // ЭКРАН 1: выбор героя
+    if (!myHero) {
+      return (
+        <>
+          <header className="header">
+            <Garland />
+            <Snowfall />
+            <h1 className="deadlock-title">DEADLOCK BUILDS</h1>
+            <p>Шаг 1 — выбери своего героя</p>
+          </header>
+          <main className="content">
+            <div className="search-filter-bar">
+              <input
+                type="text"
+                className="search-input"
+                placeholder="Поиск героя (например, Haze или Пелена)..."
+                value={searchQuery}
+                onChange={(e) => setSearchQuery(e.target.value)}
               />
-            ))}
-          </div>
-          {filteredHeroes.length === 0 && (
-            <p className="hint">По вашему запросу ничего не найдено.</p>
-          )}
-        </main>
-        <Footer />
-      </div>
-    );
-  }
-
-  // ЭКРАН 3: результат
-  if (showBuild) {
-    const buildData = getBuildForHero(myHero);
-    const baseBuild = buildData.core;
-    const counterItems = buildRecommendation();
-
-    return (
-      <div className="app">
-        <header className="header">
-          <h1>Твоя сборка</h1>
-          <p>
-            <strong className="hero-name">{myHero}</strong>{' '}
-            <span className="hero-role">({buildData.role})</span>
-            {' '}против: {enemies.join(', ')}
-          </p>
-        </header>
-        <main className="content">
-          <section>
-            <h2 className="section-title">Базовое ядро</h2>
-            <div className="build-list">
-              {baseBuild.map((name) => (
-                <BuildItem key={name} name={name} item={items[name]} />
-              ))}
-            </div>
-          </section>
-
-          {counterItems.length > 0 && (
-            <section>
-              <h2 className="section-title">Контр-предметы под врагов</h2>
-              <div className="build-list">
-                {counterItems.map((it) => (
-                  <BuildItem
-                    key={it.name}
-                    name={it.name}
-                    item={it}
-                    counters={it.counters}
-                  />
+              <div className="role-filters">
+                {roles.map((role) => (
+                  <button
+                    key={role}
+                    className={`role-filter-btn ${roleFilter === role ? 'active' : ''}`}
+                    onClick={() => setRoleFilter(role)}
+                    style={{
+                      '--filter-color': role === 'All' ? '#ffae3c' : roleColors[role],
+                    }}
+                  >
+                    <span className="role-filter-ru">{roleNamesPlural[role]}</span>
+                    <span className="role-filter-en">{role}</span>
+                  </button>
                 ))}
               </div>
-            </section>
-          )}
-
-          <div className="build-actions">
-            <button className="btn-back" onClick={() => setShowBuild(false)}>
-              ← Назад к выбору врагов
-            </button>
-            <button className="btn-back" onClick={resetAll}>
-              Начать заново
-            </button>
-          </div>
-        </main>
-        <Footer />
-      </div>
-    );
-  }
-
-  // ЭКРАН 2: выбор врагов
-  return (
-    <div className="app">
-      <header className="header">
-        <h1>Deadlock Builds</h1>
-        <p>Шаг 2 — выбери 6 противников</p>
-      </header>
-      <main className="content">
-        <div className="my-hero-bar">
-          <span>
-            Твой герой: <strong>{myHero}</strong>
-            {heroRoles[myHero] && (
-              <span className="hero-role">
-                {' '}({roleNames[heroRoles[myHero]]} / {heroRoles[myHero]})
-              </span>
-            )}
-          </span>
-          <button className="btn-small" onClick={resetAll}>
-            Сменить
-          </button>
-        </div>
-
-        <div className="enemy-slots">
-          {Array.from({ length: 6 }).map((_, i) => (
-            <div
-              key={i}
-              className={`enemy-slot ${enemies[i] ? 'filled' : ''}`}
-              onClick={() => enemies[i] && toggleEnemy(enemies[i])}
-            >
-              {enemies[i] ? <EnemySlot heroName={enemies[i]} /> : `Слот ${i + 1}`}
             </div>
-          ))}
-        </div>
-
-        <p className="hint">
-          Выбрано: {enemies.length} / 6. Кликни по герою, чтобы добавить или убрать.
-        </p>
-
-        <div className="build-button-wrap">
-          <button
-            className="btn-primary"
-            disabled={enemies.length !== 6}
-            onClick={() => setShowBuild(true)}
-          >
-            {enemies.length === 6
-              ? 'Показать сборку →'
-              : `Выбери ещё ${6 - enemies.length}`}
-          </button>
-        </div>
-
-        <div className="hero-grid">
-          {heroes
-            .filter((h) => h !== myHero)
-            .map((hero) => {
-              const isSelected = enemies.includes(hero);
-              const isFull = enemies.length >= 6 && !isSelected;
-              return (
+            <div className="hero-grid">
+              {filteredHeroes.map((hero) => (
                 <HeroCard
                   key={hero}
                   name={hero}
-                  isSelected={isSelected}
-                  disabled={isFull}
-                  onClick={() => toggleEnemy(hero)}
+                  onClick={() => setMyHero(hero)}
                 />
-              );
-            })}
-        </div>
-      </main>
+              ))}
+            </div>
+            {filteredHeroes.length === 0 && (
+              <p className="hint">По вашему запросу ничего не найдено.</p>
+            )}
+          </main>
+        </>
+      );
+    }
+
+    // ЭКРАН 3: результат
+    if (showBuild) {
+      const buildData = getBuildForHero(myHero);
+      const baseBuild = buildData.core;
+      const counterItems = buildRecommendation();
+
+      return (
+        <>
+          <header className="header">
+            <Garland />
+            <Snowfall />
+            <h1 className="deadlock-title">DEADLOCK BUILDS</h1>
+            <p>
+              <strong className="hero-name">{myHero}</strong>{' '}
+              <span className="hero-role">({buildData.role})</span>{' '}
+              против: {enemies.join(', ')}
+            </p>
+          </header>
+          <main className="content">
+            <section>
+              <h2 className="section-title">Базовое ядро</h2>
+              <div className="build-list">
+                {baseBuild.map((name) => (
+                  <BuildItem key={name} name={name} item={items[name]} />
+                ))}
+              </div>
+            </section>
+
+            {counterItems.length > 0 && (
+              <section>
+                <h2 className="section-title">Контр-предметы под врагов</h2>
+                <div className="build-list">
+                  {counterItems.map((it) => (
+                    <BuildItem
+                      key={it.name}
+                      name={it.name}
+                      item={it}
+                      counters={it.counters}
+                    />
+                  ))}
+                </div>
+              </section>
+            )}
+
+            <div className="build-actions">
+              <button className="btn-back" onClick={() => setShowBuild(false)}>
+                ← Назад к выбору врагов
+              </button>
+              <button className="btn-back" onClick={resetAll}>
+                Начать заново
+              </button>
+            </div>
+          </main>
+        </>
+      );
+    }
+
+    // ЭКРАН 2: выбор врагов
+    return (
+      <>
+        <header className="header">
+          <Garland />
+          <Snowfall />
+          <h1 className="deadlock-title">DEADLOCK BUILDS</h1>
+          <p>Шаг 2 — выбери 6 противников</p>
+        </header>
+        <main className="content">
+          <div className="my-hero-bar">
+            <span>
+              Твой герой: <strong>{myHero}</strong>
+              {heroRoles[myHero] && (
+                <span className="hero-role">
+                  {' '}({roleNames[heroRoles[myHero]]} / {heroRoles[myHero]})
+                </span>
+              )}
+            </span>
+            <button className="btn-small" onClick={resetAll}>
+              Сменить
+            </button>
+          </div>
+
+          <div className="enemy-slots">
+            {Array.from({ length: 6 }).map((_, i) => (
+              <div
+                key={i}
+                className={`enemy-slot ${enemies[i] ? 'filled' : ''}`}
+                onClick={() => enemies[i] && toggleEnemy(enemies[i])}
+              >
+                {enemies[i] ? <EnemySlot heroName={enemies[i]} /> : `Слот ${i + 1}`}
+              </div>
+            ))}
+          </div>
+
+          <p className="hint">
+            Выбрано: {enemies.length} / 6. Кликни по герою, чтобы добавить или убрать.
+          </p>
+
+          <div className="build-button-wrap">
+            <button
+              className="btn-primary"
+              disabled={enemies.length !== 6}
+              onClick={() => setShowBuild(true)}
+            >
+              {enemies.length === 6
+                ? 'Показать сборку →'
+                : `Выбери ещё ${6 - enemies.length}`}
+            </button>
+          </div>
+
+          <div className="hero-grid">
+            {heroes
+              .filter((h) => h !== myHero)
+              .map((hero) => {
+                const isSelected = enemies.includes(hero);
+                const isFull = enemies.length >= 6 && !isSelected;
+                return (
+                  <HeroCard
+                    key={hero}
+                    name={hero}
+                    isSelected={isSelected}
+                    disabled={isFull}
+                    onClick={() => toggleEnemy(hero)}
+                  />
+                );
+              })}
+          </div>
+        </main>
+      </>
+    );
+  };
+
+  return (
+    <div className="app">
+      <AnimatedBackground step={step} />
+      {renderScreen()}
       <Footer />
     </div>
   );

@@ -4,6 +4,7 @@ import { items } from './data/items';
 import { heroCounters } from './data/counterRules';
 import { getBuildForHero, heroRoles } from './data/heroBuilds';
 import { heroThreats } from './data/heroThreats';
+import { utilityItems } from './data/utilityItems';
 import { heroImages } from './data/heroImages';
 import { itemDescriptions } from './data/itemDescriptions';
 import { itemNames } from './data/itemNames';
@@ -177,7 +178,6 @@ function EnemySlot({ heroName }) {
   );
 }
 
-// Карточка предмета с пометкой-причиной
 function BuildItem({ name, item, counters, reason }) {
   if (!item) return null;
   const image = itemImages[name];
@@ -198,7 +198,7 @@ function BuildItem({ name, item, counters, reason }) {
       </div>
       <div className="build-card-name">{russianName || name}</div>
       {russianName && <div className="build-card-name-en">{name}</div>}
-      {reason && <div className="build-card-reason">{reason}</div>}
+      
       {counters && counters.length > 0 && (
         <div className="build-card-counters">
           {counters.map((h) => (
@@ -272,7 +272,6 @@ function App() {
     setMyHero(null); setEnemies([]); setShowBuild(false);
   };
 
-  // Новая логика сборки с адаптацией под врагов
   const buildRecommendation = () => {
     const buildData = getBuildForHero(myHero);
     const threatsSet = new Set();
@@ -280,31 +279,29 @@ function App() {
       (heroThreats[enemy] || []).forEach((t) => threatsSet.add(t));
     });
 
-    const mainItems = [];
-    const used = new Set();
+    // OFFENSE — усиление героя, по возрастанию цены
+    const offenseItems = (buildData.offense || [])
+      .filter((name) => items[name])
+      .map((name) => ({ name, item: items[name] }))
+      .sort((a, b) => a.item.cost - b.item.cost);
 
-    // 1. Core — всегда
-    buildData.core.forEach((name) => {
-      if (items[name] && !used.has(name)) {
-        mainItems.push({ name, reason: 'базовый', priority: 3 });
-        used.add(name);
-      }
-    });
-
-    // 2. Flex — по угрозам врагов
-    (buildData.flex || []).forEach((group) => {
-      if (threatsSet.has(group.vsThreat)) {
-        for (const itemName of group.items) {
-          if (items[itemName] && !used.has(itemName)) {
-            mainItems.push({ name: itemName, reason: group.label, priority: 2 });
-            used.add(itemName);
+    // DEFENSE — защита под врагов + универсальные, до 10
+    const usedDefense = new Set();
+    const defenseItems = [];
+    (buildData.defense || []).forEach((group) => {
+      if (defenseItems.length >= 10) return;
+      if (group.vsThreat === 'any' || threatsSet.has(group.vsThreat)) {
+        for (const name of group.items) {
+          if (items[name] && !usedDefense.has(name) && defenseItems.length < 10) {
+            defenseItems.push({ name, item: items[name], reason: group.label });
+            usedDefense.add(name);
             break;
           }
         }
       }
     });
 
-    // 3. Counter items из counterRules — против конкретных врагов
+    // COUNTER — контр-предметы против конкретных врагов
     const counterScores = {};
     enemies.forEach((enemy) => {
       (heroCounters[enemy] || []).forEach((itemName) => {
@@ -313,19 +310,19 @@ function App() {
         counterScores[itemName].enemies.push(enemy);
       });
     });
-
+    
     const counterItems = Object.entries(counterScores)
-      .map(([name, data]) => ({
-        name, ...items[name], count: data.count, counters: data.enemies,
-      }))
-      .filter((it) => it.category && !used.has(it.name))
+      .map(([name, data]) => ({ name, ...items[name], count: data.count, counters: data.enemies }))
+      .filter((it) => it.category && !usedDefense.has(it.name))
       .sort((a, b) => b.count - a.count)
       .slice(0, 10);
 
-    // Сортируем основные: сначала базовые (priority 3), потом flex (priority 2)
-    mainItems.sort((a, b) => b.priority - a.priority);
+    // UTILITY — редко берут
+    const utilityList = utilityItems
+      .filter((name) => items[name] && !usedDefense.has(name))
+      .map((name) => ({ name, item: items[name] }));
 
-    return { mainItems, counterItems };
+    return { offenseItems, defenseItems, counterItems, utilityList };
   };
 
   const renderScreen = () => {
@@ -368,7 +365,7 @@ function App() {
     }
 
     if (showBuild) {
-      const { mainItems, counterItems } = buildRecommendation();
+      const { offenseItems, defenseItems, counterItems, utilityList } = buildRecommendation();
 
       return (
         <>
@@ -385,23 +382,47 @@ function App() {
 
             <section>
               <h2 className="section-title">Основные предметы</h2>
-              <div className="build-cards">
-                {mainItems.map((it) => (
-                  <BuildItem key={it.name} name={it.name} item={items[it.name]} reason={it.reason} />
-                ))}
+              <div className="build-section">
+                <div className="build-column">
+                  <h3 className="build-column-title">Усиление твоего героя</h3>
+                  <div className="build-column-grid">
+                    {offenseItems.map((it) => (
+                      <BuildItem key={it.name} name={it.name} item={it.item} />
+                    ))}
+                  </div>
+                </div>
+                <div className="build-column">
+                  <h3 className="build-column-title">Защита</h3>
+                  <div className="build-column-grid">
+                    {defenseItems.map((it) => (
+                      <BuildItem key={it.name} name={it.name} item={it.item} />
+                    ))}
+                  </div>
+                </div>
               </div>
             </section>
 
-            {counterItems.length > 0 && (
-              <section>
-                <h2 className="section-title">Ситуативно</h2>
-                <div className="build-cards">
-                  {counterItems.map((it) => (
-                    <BuildItem key={it.name} name={it.name} item={it} counters={it.counters} />
-                  ))}
+            <section>
+              <h2 className="section-title">Ситуативно</h2>
+              <div className="build-section">
+                <div className="build-column">
+                  <h3 className="build-column-title">Контр-предметы</h3>
+                  <div className="build-column-grid">
+                    {counterItems.map((it) => (
+                      <BuildItem key={it.name} name={it.name} item={it} counters={it.counters} />
+                    ))}
+                  </div>
                 </div>
-              </section>
-            )}
+                <div className="build-column">
+                  <h3 className="build-column-title">Редко берут</h3>
+                  <div className="build-column-grid">
+                    {utilityList.map((it) => (
+                      <BuildItem key={it.name} name={it.name} item={it.item} />
+                    ))}
+                  </div>
+                </div>
+              </div>
+            </section>
           </main>
         </>
       );

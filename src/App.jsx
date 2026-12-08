@@ -197,7 +197,7 @@ function BuildItem({ name, item, counters, reason }) {
         )}
       </div>
       <div className="build-card-name">{russianName || name}</div>
-      {russianName && <div className="build-card-name-en">{name}</div>}
+      
       
       {counters && counters.length > 0 && (
         <div className="build-card-counters">
@@ -360,6 +360,17 @@ function App() {
               <p className="hint">По вашему запросу ничего не найдено.</p>
             )}
           </main>
+          <aside className="mission-block">
+            <p>Этот сайт разработан для новых игроков в Deadlock,</p>
+            <p>чтобы новичкам было проще начать играть и осваиваться в игре,</p>
+            <p>не теряя время на раздумья что и когда покупать,</p>
+            <p>сайт делает сборку операясь на тип вашего героя,</p>
+            <p>тип врагов которые играют против вас</p>
+            <p>и популярные сборки из интернета,</p>
+            <p>понятное дело что вариаций и ситуация очень много,</p>
+            <p>я столкнулся с этой проблемой когда начал играть в дедлок</p>
+            <p>и решил помочь остальным, чтобы им не казалось это сложным.</p>
+          </aside>
         </>
       );
     }
@@ -384,7 +395,7 @@ function App() {
               <h2 className="section-title">Основные предметы</h2>
               <div className="build-section">
                 <div className="build-column">
-                  <h3 className="build-column-title">Усиление твоего героя</h3>
+                  <h3 className="build-column-title buff">Усиление твоего героя</h3>
                   <div className="build-column-grid">
                     {offenseItems.map((it) => (
                       <BuildItem key={it.name} name={it.name} item={it.item} />
@@ -392,7 +403,7 @@ function App() {
                   </div>
                 </div>
                 <div className="build-column">
-                  <h3 className="build-column-title">Защита</h3>
+                  <h3 className="build-column-title def">Защита</h3>
                   <div className="build-column-grid">
                     {defenseItems.map((it) => (
                       <BuildItem key={it.name} name={it.name} item={it.item} />

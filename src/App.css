@@ -759,15 +759,6 @@
 }
 
 /* ===== Экран сборки — квадратные карточки ===== */
-/* ===== Экран сборки — квадратные карточки ===== */
-.build-cards {
-  display: grid;
-  grid-template-columns: repeat(5, 1fr);
-  gap: 12px;
-  max-width: 760px;
-  margin: 0 auto 32px;
-}
-
 .build-card {
   position: relative;
   display: flex;
@@ -778,7 +769,7 @@
   border: 1px solid #2a2a38;
   border-radius: 10px;
   padding: 8px 4px 6px;
-  transition: transform 0.15s ease, border-color 0.15s ease, box-shadow 0.15s ease;
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
   cursor: default;
   z-index: 1;
   overflow: hidden;
@@ -786,9 +777,8 @@
 }
 
 .build-card:hover {
-  transform: translateY(-4px);
   border-color: var(--category-color, #ffae3c);
-  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.5);
+  box-shadow: 0 0 20px rgba(0, 0, 0, 0.6);
   z-index: 20;
   overflow: visible;
 }
@@ -829,12 +819,7 @@
   max-width: 85%;
   max-height: 100%;
   object-fit: contain;
-  transition: transform 0.2s ease;
   display: block;
-}
-
-.build-card:hover .build-card-img {
-  transform: scale(1.06);
 }
 
 .build-card-fallback {
@@ -922,11 +907,9 @@
   position: absolute;
   bottom: calc(100% + 8px);
   left: 50%;
-  transform: translateX(-50%) translateY(4px);
+  transform: translateX(-50%);
   width: 220px;
-  background: rgba(20, 20, 28, 0.85);
-  backdrop-filter: blur(14px) saturate(1.3);
-  -webkit-backdrop-filter: blur(14px) saturate(1.3);
+  background: rgba(20, 20, 28, 0.95);
   border: 1px solid rgba(255, 255, 255, 0.12);
   border-radius: 10px;
   padding: 10px 14px;
@@ -935,10 +918,14 @@
   line-height: 1.4;
   opacity: 0;
   pointer-events: none;
-  transition: opacity 0.15s ease, transform 0.15s ease;
+  transition: opacity 0.15s ease;
   z-index: 100;
   box-shadow: 0 12px 32px rgba(0, 0, 0, 0.6);
   text-align: center;
+}
+
+.build-card:hover .build-card-tooltip {
+  opacity: 1;
 }
 
 .build-card:hover .build-card-tooltip {
@@ -1296,5 +1283,57 @@
   }
   .section-title {
     font-size: 1.2rem;
+  }
+}
+
+/* Цветовые акценты для колонок */
+.build-column-title.buff {
+  color: #ffae3c; /* Оранжевый — усиление */
+  border-bottom-color: #ffae3c;
+}
+
+.build-column-title.def {
+  color: #8ee0a0; /* Зелёный — защита */
+  border-bottom-color: #8ee0a0;
+}
+
+/* Цветовые акценты для колонок */
+.build-column-title.buff {
+  color: #ffae3c;
+  border-bottom-color: #ffae3c;
+}
+
+.build-column-title.def {
+  color: #8ee0a0;
+  border-bottom-color: #8ee0a0;
+}
+
+/* Блок с описанием сайта — фиксирован слева, не двигается при прокрутке */
+.mission-block {
+  position: fixed;
+  top: 120px;
+  left: 20px;
+  width: 260px;
+  text-align: left;
+  font-size: 0.8rem;
+  line-height: 1.8;
+  color: #8b8b9a;
+  font-style: italic;
+  opacity: 0.6;
+  pointer-events: none;
+  z-index: 5;
+}
+
+/* На экранах уже 1400px блок прячем — иначе он налезает на карточки */
+@media (max-width: 1400px) {
+  .mission-block {
+    display: none;
+  }
+}
+
+/* На широких экранах освобождаем место под блок */
+@media (max-width: 1800px) {
+  .mission-block {
+    display: none;
   }
 }

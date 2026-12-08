@@ -1182,3 +1182,19 @@
     gap: 4px;
   }
 }
+
+/* Пометка-причина на карточке предмета в «Основных» */
+.build-card-reason {
+  margin-top: 4px;
+  font-size: 0.6rem;
+  font-weight: 600;
+  color: #8b8b9a;
+  text-align: center;
+  padding: 2px 6px;
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 4px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  max-width: 100%;
+}

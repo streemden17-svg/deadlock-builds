@@ -272,30 +272,41 @@ function App() {
     setMyHero(null); setEnemies([]); setShowBuild(false);
   };
 
-  const buildRecommendation = () => {
+    const buildRecommendation = () => {
     const buildData = getBuildForHero(myHero);
     const threatsSet = new Set();
     enemies.forEach((enemy) => {
       (heroThreats[enemy] || []).forEach((t) => threatsSet.add(t));
     });
 
-    // OFFENSE — усиление героя, по возрастанию цены
-    const offenseItems = (buildData.offense || [])
-      .filter((name) => items[name])
-      .map((name) => ({ name, item: items[name] }))
-      .sort((a, b) => a.item.cost - b.item.cost);
+    // Универсальная обработка: поддерживаем и старый формат (offense[]), и новый (offenseEarly/offenseLate)
+    const toItem = (name) => (items[name] ? { name, item: items[name] } : null);
+    const byCost = (a, b) => a.item.cost - b.item.cost;
 
-    // DEFENSE — защита под врагов + универсальные, до 10
+    let offenseEarly = [];
+    let offenseLate = [];
+
+    if (buildData.offenseEarly || buildData.offenseLate) {
+      // Новый формат
+      offenseEarly = (buildData.offenseEarly || []).map(toItem).filter(Boolean).sort(byCost);
+      offenseLate = (buildData.offenseLate || []).map(toItem).filter(Boolean).sort(byCost);
+    } else if (Array.isArray(buildData.offense)) {
+      // Старый формат: делим offense по цене пополам
+      const mapped = buildData.offense.map(toItem).filter(Boolean);
+      offenseEarly = mapped.filter((x) => x.item.cost <= 1600).sort(byCost);
+      offenseLate = mapped.filter((x) => x.item.cost > 1600).sort(byCost);
+    }
+
+    // DEFENSE — фильтруем группы по угрозам врагов
     const usedDefense = new Set();
     const defenseItems = [];
     (buildData.defense || []).forEach((group) => {
-      if (defenseItems.length >= 10) return;
+      if (defenseItems.length >= 12) return;
       if (group.vsThreat === 'any' || threatsSet.has(group.vsThreat)) {
         for (const name of group.items) {
-          if (items[name] && !usedDefense.has(name) && defenseItems.length < 10) {
-            defenseItems.push({ name, item: items[name], reason: group.label });
+          if (items[name] && !usedDefense.has(name) && defenseItems.length < 12) {
+            defenseItems.push({ name, item: items[name] });
             usedDefense.add(name);
-            break;
           }
         }
       }
@@ -310,7 +321,6 @@ function App() {
         counterScores[itemName].enemies.push(enemy);
       });
     });
-    
     const counterItems = Object.entries(counterScores)
       .map(([name, data]) => ({ name, ...items[name], count: data.count, counters: data.enemies }))
       .filter((it) => it.category && !usedDefense.has(it.name))
@@ -322,7 +332,7 @@ function App() {
       .filter((name) => items[name] && !usedDefense.has(name))
       .map((name) => ({ name, item: items[name] }));
 
-    return { offenseItems, defenseItems, counterItems, utilityList };
+    return { offenseEarly, offenseLate, defenseItems, counterItems, utilityList };
   };
 
   const renderScreen = () => {
@@ -376,7 +386,7 @@ function App() {
     }
 
     if (showBuild) {
-      const { offenseItems, defenseItems, counterItems, utilityList } = buildRecommendation();
+            const { offenseEarly, offenseLate, defenseItems, counterItems, utilityList } = buildRecommendation();
 
       return (
         <>
@@ -391,13 +401,22 @@ function App() {
           <main className="content">
             <VersusHeader myHero={myHero} enemies={enemies} />
 
-            <section>
+                        <section>
               <h2 className="section-title">Основные предметы</h2>
               <div className="build-section">
                 <div className="build-column">
                   <h3 className="build-column-title buff">Усиление твоего героя</h3>
+
+                  <h4 className="build-subtitle">Начальные</h4>
                   <div className="build-column-grid">
-                    {offenseItems.map((it) => (
+                    {offenseEarly.map((it) => (
+                      <BuildItem key={it.name} name={it.name} item={it.item} />
+                    ))}
+                  </div>
+
+                  <h4 className="build-subtitle">Лейт</h4>
+                  <div className="build-column-grid">
+                    {offenseLate.map((it) => (
                       <BuildItem key={it.name} name={it.name} item={it.item} />
                     ))}
                   </div>

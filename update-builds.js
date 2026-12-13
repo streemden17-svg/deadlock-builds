@@ -9,21 +9,31 @@ import { heroes as heroesList } from './src/data/heroes.js';
 dns.setDefaultResultOrder('ipv4first');
 
 const API_HOST = 'api.deadlock-api.com';
-const MIN_MATCHES = 50;
+const MIN_MATCHES = 30;
 const DELAY_BETWEEN_REQUESTS = 1500;
 const MAX_RETRIES = 4;
 
-// Сколько брать из каждого тира (по цене)
-// T1 = 800, T2 = 1600, T3 = 3200, T4 = 6400
-const TIER_PLAN_OFFENSE = { 1: 3, 2: 3, 3: 3, 4: 2 }; // 11 предметов
-const TIER_PLAN_DEFENSE = { 1: 3, 2: 3, 3: 2, 4: 1 }; // 9 предметов
+const TOP_OFFENSE_EARLY = 6; // T1+T2
+const TOP_OFFENSE_LATE = 6;  // T3+T4
+const TOP_DEFENSE_PER_THREAT = 3;
 
+// Расширенный маппинг ВСЕХ Vitality-предметов на угрозы
 const VITALITY_THREATS = {
+  // heal
   'Healbane': 'heal', 'Decay': 'heal', 'Inhibitor': 'heal',
+  // spirit
   'Spirit Resilience': 'spirit', 'Spirit Shielding': 'spirit', 'Witchmail': 'spirit',
-  'Bullet Resilience': 'bullet', 'Metal Skin': 'bullet', 'Return Fire': 'bullet', 'Battle Vest': 'bullet',
-  'Unstoppable': 'control', 'Reactive Barrier': 'control', 'Debuff Reducer': 'control', 'Dispel Magic': 'control',
-  'Fortitude': 'burst', 'Healing Booster': 'burst', 'Healing Nova': 'burst', 'Divine Barrier': 'burst',
+  'Enchanter\'s Emblem': 'spirit', 'Spirit Lifesteal': 'spirit',
+  // bullet
+  'Bullet Resilience': 'bullet', 'Metal Skin': 'bullet', 'Return Fire': 'bullet',
+  'Battle Vest': 'bullet', 'Weapon Shielding': 'bullet', 'Bullet Lifesteal': 'bullet',
+  // control
+  'Unstoppable': 'control', 'Reactive Barrier': 'control', 'Debuff Reducer': 'control',
+  'Dispel Magic': 'control', 'Restorative Locket': 'control', 'Counterspell': 'control',
+  // burst
+  'Fortitude': 'burst', 'Healing Booster': 'burst', 'Healing Nova': 'burst',
+  'Divine Barrier': 'burst', 'Cheat Death': 'burst', 'Infuser': 'burst',
+  // прочее универсальное (Extra Health, Extra Regen, Leech, Plated Armor и т.п.) → any
 };
 
 const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
@@ -31,13 +41,8 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 function httpsGetJson(pathname) {
   return new Promise((resolve, reject) => {
     const options = {
-      hostname: API_HOST,
-      path: pathname,
-      method: 'GET',
-      headers: {
-        'User-Agent': 'DeadlockBuilds/1.0 (fan site)',
-        'Accept': 'application/json',
-      },
+      hostname: API_HOST, path: pathname, method: 'GET',
+      headers: { 'User-Agent': 'DeadlockBuilds/1.0 (fan site)', 'Accept': 'application/json' },
       timeout: 20000,
     };
     const req = https.request(options, (res) => {
@@ -47,13 +52,10 @@ function httpsGetJson(pathname) {
       }
       let data = '';
       res.setEncoding('utf8');
-      res.on('data', (chunk) => { data += chunk; });
-      res.on('end', () => {
-        try { resolve(JSON.parse(data)); }
-        catch { reject(new Error('Ошибка парсинга JSON')); }
-      });
+      res.on('data', (c) => { data += c; });
+      res.on('end', () => { try { resolve(JSON.parse(data)); } catch { reject(new Error('JSON parse error')); } });
     });
-    req.on('timeout', () => { req.destroy(new Error('Timeout')); });
+    req.on('timeout', () => req.destroy(new Error('Timeout')));
     req.on('error', (err) => reject(err));
     req.end();
   });
@@ -72,26 +74,11 @@ async function fetchJsonWithRetry(pathname, attempt = 1) {
   }
 }
 
-// Определяем тир по цене
 function getTier(cost) {
   if (cost <= 800) return 1;
   if (cost <= 1600) return 2;
   if (cost <= 3200) return 3;
   return 4;
-}
-
-// Отбор по тирам: в каждом тире сортируем по винрейту и берём N
-function pickByTiers(pool, tierPlan, used) {
-  const result = [];
-  for (const tier of [1, 2, 3, 4]) {
-    const count = tierPlan[tier] || 0;
-    const tierItems = pool
-      .filter((it) => it.tier === tier && !used.has(it.name))
-      .sort((a, b) => b.winRate - a.winRate)
-      .slice(0, count);
-    tierItems.forEach((it) => { result.push(it); used.add(it.name); });
-  }
-  return result;
 }
 
 async function main() {
@@ -144,41 +131,51 @@ async function main() {
       const wins = stat.wins || 0;
       if (matches < MIN_MATCHES) continue;
       enriched.push({
-        name,
-        category: ourItem.category,
-        cost: ourItem.cost,
+        name, category: ourItem.category, cost: ourItem.cost,
         tier: getTier(ourItem.cost),
         winRate: matches > 0 ? wins / matches : 0,
       });
     }
 
-    // Offense: Weapon + Spirit, балансируем по тирам
-    const offensePool = enriched.filter((it) => it.category === 'Weapon' || it.category === 'Spirit');
-    const offenseUsed = new Set();
-    const offense = pickByTiers(offensePool, TIER_PLAN_OFFENSE, offenseUsed).map((it) => it.name);
+    // ===== OFFENSE =====
+    // Early: только T1+T2, сортируем по винрейту
+    const offenseEarlyPool = enriched
+      .filter((it) => (it.category === 'Weapon' || it.category === 'Spirit') && it.tier <= 2)
+      .sort((a, b) => b.winRate - a.winRate);
+    const offenseEarly = offenseEarlyPool.slice(0, TOP_OFFENSE_EARLY).map((it) => it.name);
 
-    // Defense: Vitality, балансируем по тирам + группируем по угрозам
+    // Late: только T3+T4
+    const offenseLatePool = enriched
+      .filter((it) => (it.category === 'Weapon' || it.category === 'Spirit') && it.tier >= 3)
+      .sort((a, b) => b.winRate - a.winRate);
+    const offenseLate = offenseLatePool.slice(0, TOP_OFFENSE_LATE).map((it) => it.name);
+
+    // ===== DEFENSE по УГРОЗАМ =====
     const defensePool = enriched.filter((it) => it.category === 'Vitality');
-    const defensePicked = pickByTiers(defensePool, TIER_PLAN_DEFENSE, new Set());
-
-    // Группируем подобранные defense по угрозам
     const defense = [];
     const usedDefense = new Set();
+
     for (const threat of ['heal', 'spirit', 'bullet', 'control', 'burst']) {
-      const group = defensePicked
-        .filter((it) => VITALITY_THREATS[it.name] === threat && !usedDefense.has(it.name));
+      const group = defensePool
+        .filter((it) => VITALITY_THREATS[it.name] === threat && !usedDefense.has(it.name))
+        .sort((a, b) => b.winRate - a.winRate)
+        .slice(0, TOP_DEFENSE_PER_THREAT);
       if (group.length > 0) {
         defense.push({ items: group.map((it) => it.name), vsThreat: threat, label: threat });
         group.forEach((it) => usedDefense.add(it.name));
       }
     }
-    const anyItems = defensePicked.filter((it) => !usedDefense.has(it.name));
+
+    // Оставшиеся Vitality (не попавшие ни в одну группу) → any
+    const anyItems = defensePool
+      .filter((it) => !usedDefense.has(it.name))
+      .sort((a, b) => b.winRate - a.winRate)
+      .slice(0, 8);
     if (anyItems.length > 0) {
       defense.push({ items: anyItems.map((it) => it.name), vsThreat: 'any', label: 'универсально' });
     }
 
-    newHeroBuilds[heroName] = { offense, defense };
-
+    newHeroBuilds[heroName] = { offenseEarly, offenseLate, defense };
     await sleep(DELAY_BETWEEN_REQUESTS);
   }
 
@@ -199,11 +196,26 @@ async function main() {
   };
 
   const roleTemplates = {
-    Tank: { role: "Tank / Brawler", offense: ["Melee Lifesteal","Mystic Burst","Bullet Lifesteal","Spirit Lifesteal","Mystic Shot","Escalating Exposure","Surge of Power","Tankbuster","Leech","Colossus"], defense: [{ items: ["Extra Health","Extra Regen","Leech","Plated Armor","Healing Booster"], vsThreat: "any", label: "универсально" }] },
-    Carry: { role: "Carry / DPS", offense: ["Rapid Rounds","Swift Striker","Active Reload","Bullet Lifesteal","Slowing Bullets","Spirit Shredder","Burst Fire","Titanic Magazine","Siphon Bullets","Mystic Shot"], defense: [{ items: ["Extra Health","Extra Regen","Leech","Plated Armor","Healing Booster"], vsThreat: "any", label: "универсально" }] },
-    Mage: { role: "Mage / Spirit", offense: ["Extra Spirit","Mystic Burst","Duration Extender","Compress Cooldown","Improved Spirit","Surge of Power","Escalating Exposure","Mystic Reverb","Refresher","Boundless Spirit"], defense: [{ items: ["Extra Health","Extra Regen","Leech","Plated Armor","Healing Booster"], vsThreat: "any", label: "универсально" }] },
-    Support: { role: "Support / Utility", offense: ["Extra Spirit","Mystic Burst","Duration Extender","Compress Cooldown","Improved Spirit","Surge of Power","Mystic Slow","Escalating Exposure","Refresher","Boundless Spirit"], defense: [{ items: ["Extra Health","Extra Regen","Leech","Plated Armor","Healing Booster"], vsThreat: "any", label: "универсально" }] },
-    Assassin: { role: "Assassin / Burst", offense: ["Extra Spirit","Spirit Strike","Spirit Lifesteal","Mystic Burst","Slowing Hex","Surge of Power","Escalating Exposure","Tankbuster","Refresher","Boundless Spirit"], defense: [{ items: ["Extra Health","Extra Regen","Leech","Plated Armor","Healing Booster"], vsThreat: "any", label: "универсально" }] },
+    Tank: { role: "Tank / Brawler",
+      offenseEarly: ["Extra Health","Extra Regen","Melee Lifesteal","Spirit Lifesteal","Mystic Shot","Bullet Lifesteal"],
+      offenseLate: ["Tankbuster","Escalating Exposure","Surge of Power","Leech","Colossus","Boundless Spirit"],
+      defense: [{ items: ["Extra Health","Extra Regen","Leech","Plated Armor","Healing Booster"], vsThreat: "any", label: "универсально" }] },
+    Carry: { role: "Carry / DPS",
+      offenseEarly: ["Basic Magazine","Rapid Rounds","Swift Striker","Active Reload","Bullet Lifesteal","Slowing Bullets"],
+      offenseLate: ["Spirit Shredder","Burst Fire","Titanic Magazine","Siphon Bullets","Capacitor","Ricochet"],
+      defense: [{ items: ["Extra Health","Extra Regen","Leech","Plated Armor","Healing Booster"], vsThreat: "any", label: "универсально" }] },
+    Mage: { role: "Mage / Spirit",
+      offenseEarly: ["Extra Spirit","Mystic Burst","Duration Extender","Compress Cooldown","Improved Spirit","Mystic Shot"],
+      offenseLate: ["Surge of Power","Escalating Exposure","Mystic Reverb","Refresher","Boundless Spirit","Mystic Vulnerability"],
+      defense: [{ items: ["Extra Health","Extra Regen","Leech","Plated Armor","Healing Booster"], vsThreat: "any", label: "универсально" }] },
+    Support: { role: "Support / Utility",
+      offenseEarly: ["Extra Spirit","Mystic Burst","Duration Extender","Compress Cooldown","Improved Spirit","Sprint Boots"],
+      offenseLate: ["Surge of Power","Mystic Slow","Escalating Exposure","Refresher","Boundless Spirit","Healing Nova"],
+      defense: [{ items: ["Extra Health","Extra Regen","Leech","Plated Armor","Healing Booster"], vsThreat: "any", label: "универсально" }] },
+    Assassin: { role: "Assassin / Burst",
+      offenseEarly: ["Extra Spirit","Spirit Strike","Spirit Lifesteal","Mystic Burst","Slowing Hex","Melee Lifesteal"],
+      offenseLate: ["Surge of Power","Escalating Exposure","Tankbuster","Refresher","Boundless Spirit","Spirit Snatch"],
+      defense: [{ items: ["Extra Health","Extra Regen","Leech","Plated Armor","Healing Booster"], vsThreat: "any", label: "универсально" }] },
   };
 
   const fileContent = `// АВТОМАТИЧЕСКИ СГЕНЕРИРОВАНО ${new Date().toISOString().slice(0, 10)} (UTC)

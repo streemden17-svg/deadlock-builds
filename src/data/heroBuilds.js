@@ -1,4 +1,4 @@
-// АВТОМАТИЧЕСКИ СГЕНЕРИРОВАНО 2026-12-13
+// АВТОМАТИЧЕСКИ СГЕНЕРИРОВАНО 2026-12-13 (UTC)
 // Данные: Deadlock API. Не редактировать вручную — запустите update-builds.js.
 
 export const heroRoles = {
@@ -51,74 +51,36 @@ export const heroRoles = {
 export const heroBuilds = {
   "Abrams": {
     "offense": [
+      "Mystic Regeneration",
+      "Spirit Strike",
+      "Close Quarters",
+      "Slowing Bullets",
+      "Duration Extender",
+      "Mystic Vulnerability",
+      "Weighted Shots",
+      "Superior Duration",
+      "Berserker",
       "Scourge",
-      "Magic Carpet",
-      "Glass Cannon",
-      "Echo Shard",
-      "Crippling Headshot",
-      "Escalating Exposure",
-      "Silencer",
-      "Transcendent Cooldown",
-      "Ethereal Shift",
-      "Spirit Burn"
+      "Magic Carpet"
     ],
     "defense": [
       {
         "items": [
-          "Inhibitor",
-          "Healbane"
-        ],
-        "vsThreat": "heal",
-        "label": "heal"
-      },
-      {
-        "items": [
-          "Witchmail",
-          "Spirit Resilience",
-          "Spirit Shielding"
-        ],
-        "vsThreat": "spirit",
-        "label": "spirit"
-      },
-      {
-        "items": [
-          "Battle Vest",
-          "Bullet Resilience",
-          "Return Fire"
-        ],
-        "vsThreat": "bullet",
-        "label": "bullet"
-      },
-      {
-        "items": [
-          "Unstoppable",
-          "Debuff Reducer",
-          "Dispel Magic"
+          "Debuff Reducer"
         ],
         "vsThreat": "control",
         "label": "control"
       },
       {
         "items": [
-          "Divine Barrier",
-          "Healing Booster",
-          "Fortitude"
-        ],
-        "vsThreat": "burst",
-        "label": "burst"
-      },
-      {
-        "items": [
-          "Colossus",
-          "Diviner's Kevlar",
-          "Juggernaut",
-          "Healing Tempo",
-          "Phantom Strike",
-          "Indomitable",
-          "Spellbreaker",
-          "Cheat Death",
-          "Infuser",
-          "Plated Armor"
+          "Sprint Boots",
+          "Extra Health",
+          "Grit",
+          "Trophy Collector",
+          "Enduring Speed",
+          "Majestic Leap",
+          "Lifestrike",
+          "Colossus"
         ],
         "vsThreat": "any",
         "label": "универсально"
@@ -127,74 +89,36 @@ export const heroBuilds = {
   },
   "Apollo": {
     "offense": [
+      "Mystic Expansion",
+      "Extra Spirit",
+      "Mystic Burst",
+      "Slowing Bullets",
+      "Bullet Resist Shredder",
+      "Stalker",
+      "Berserker",
+      "Hollow Point",
+      "Weighted Shots",
       "Lucky Shot",
-      "Glass Cannon",
-      "Frenzy",
-      "Silencer",
-      "Mystic Reverb",
-      "Spellslinger",
-      "Echo Shard",
-      "Spirit Burn",
-      "Scourge",
-      "Ethereal Shift"
+      "Glass Cannon"
     ],
     "defense": [
       {
         "items": [
-          "Healbane",
-          "Inhibitor"
-        ],
-        "vsThreat": "heal",
-        "label": "heal"
-      },
-      {
-        "items": [
-          "Witchmail",
-          "Spirit Resilience",
-          "Spirit Shielding"
-        ],
-        "vsThreat": "spirit",
-        "label": "spirit"
-      },
-      {
-        "items": [
-          "Battle Vest",
-          "Bullet Resilience",
-          "Return Fire"
-        ],
-        "vsThreat": "bullet",
-        "label": "bullet"
-      },
-      {
-        "items": [
-          "Unstoppable",
-          "Dispel Magic",
-          "Reactive Barrier"
+          "Dispel Magic"
         ],
         "vsThreat": "control",
         "label": "control"
       },
       {
         "items": [
-          "Divine Barrier",
-          "Fortitude",
-          "Healing Booster"
-        ],
-        "vsThreat": "burst",
-        "label": "burst"
-      },
-      {
-        "items": [
-          "Colossus",
-          "Diviner's Kevlar",
-          "Phantom Strike",
-          "Indomitable",
-          "Siphon Bullets",
-          "Cheat Death",
-          "Healing Tempo",
-          "Juggernaut",
-          "Spellbreaker",
-          "Infuser"
+          "Grit",
+          "Extra Health",
+          "Sprint Boots",
+          "Bullet Lifesteal",
+          "Trophy Collector",
+          "Spirit Lifesteal",
+          "Warp Stone",
+          "Colossus"
         ],
         "vsThreat": "any",
         "label": "универсально"
@@ -203,74 +127,54 @@ export const heroBuilds = {
   },
   "Baba": {
     "offense": [
-      "Scourge",
-      "Escalating Exposure",
-      "Spirit Burn",
+      "Mystic Expansion",
+      "Spirit Strike",
+      "Extra Charge",
+      "Duration Extender",
+      "Compress Cooldown",
+      "Mystic Vulnerability",
       "Alchemical Fire",
-      "Boundless Spirit",
       "Greater Expansion",
       "Torment Pulse",
-      "Superior Duration",
-      "Transcendent Cooldown",
-      "Duration Extender"
+      "Scourge",
+      "Escalating Exposure"
     ],
     "defense": [
       {
         "items": [
-          "Healbane",
-          "Inhibitor"
+          "Healbane"
         ],
         "vsThreat": "heal",
         "label": "heal"
       },
       {
         "items": [
-          "Witchmail",
-          "Spirit Shielding",
-          "Spirit Resilience"
+          "Witchmail"
         ],
         "vsThreat": "spirit",
         "label": "spirit"
       },
       {
         "items": [
-          "Bullet Resilience",
-          "Battle Vest",
-          "Metal Skin"
+          "Bullet Resilience"
         ],
         "vsThreat": "bullet",
         "label": "bullet"
       },
       {
         "items": [
-          "Debuff Reducer",
-          "Unstoppable",
-          "Reactive Barrier"
+          "Debuff Reducer"
         ],
         "vsThreat": "control",
         "label": "control"
       },
       {
         "items": [
-          "Divine Barrier",
-          "Healing Nova",
-          "Fortitude"
-        ],
-        "vsThreat": "burst",
-        "label": "burst"
-      },
-      {
-        "items": [
-          "Weapon Shielding",
-          "Diviner's Kevlar",
-          "Indomitable",
-          "Colossus",
-          "Infuser",
-          "Juggernaut",
-          "Spellbreaker",
-          "Plated Armor",
           "Grit",
-          "Phantom Strike"
+          "Sprint Boots",
+          "Extra Health",
+          "Weapon Shielding",
+          "Veil Walker"
         ],
         "vsThreat": "any",
         "label": "универсально"
@@ -279,74 +183,42 @@ export const heroBuilds = {
   },
   "Bebop": {
     "offense": [
+      "Rapid Rounds",
+      "Headshot Booster",
+      "Spirit Strike",
+      "Weakening Headshot",
+      "Bullet Resist Shredder",
+      "Fleetfoot",
+      "Heroic Aura",
+      "Hunter's Aura",
+      "Shadow Weave",
       "Spellslinger",
-      "Magic Carpet",
-      "Frenzy",
-      "Mystic Reverb",
-      "Silencer",
-      "Spirit Burn",
-      "Lucky Shot",
-      "Crippling Headshot",
-      "Escalating Exposure",
-      "Arctic Blast"
+      "Magic Carpet"
     ],
     "defense": [
       {
         "items": [
-          "Inhibitor",
-          "Healbane"
-        ],
-        "vsThreat": "heal",
-        "label": "heal"
-      },
-      {
-        "items": [
-          "Witchmail",
-          "Spirit Resilience",
-          "Spirit Shielding"
+          "Witchmail"
         ],
         "vsThreat": "spirit",
         "label": "spirit"
       },
       {
         "items": [
-          "Battle Vest",
-          "Bullet Resilience",
-          "Return Fire"
+          "Battle Vest"
         ],
         "vsThreat": "bullet",
         "label": "bullet"
       },
       {
         "items": [
-          "Unstoppable",
-          "Debuff Reducer",
-          "Reactive Barrier"
-        ],
-        "vsThreat": "control",
-        "label": "control"
-      },
-      {
-        "items": [
-          "Divine Barrier",
-          "Fortitude",
-          "Healing Booster"
-        ],
-        "vsThreat": "burst",
-        "label": "burst"
-      },
-      {
-        "items": [
-          "Colossus",
-          "Phantom Strike",
-          "Siphon Bullets",
-          "Diviner's Kevlar",
-          "Cheat Death",
-          "Healing Tempo",
-          "Infuser",
-          "Vampiric Burst",
-          "Juggernaut",
-          "Leech"
+          "Melee Lifesteal",
+          "Extra Health",
+          "Sprint Boots",
+          "Enduring Speed",
+          "Enchanter's Emblem",
+          "Lifestrike",
+          "Majestic Leap"
         ],
         "vsThreat": "any",
         "label": "универсально"
@@ -355,74 +227,42 @@ export const heroBuilds = {
   },
   "Billy": {
     "offense": [
+      "Mystic Expansion",
+      "Extra Charge",
+      "Spirit Strike",
+      "Bullet Resist Shredder",
+      "Melee Charge",
+      "Duration Extender",
+      "Greater Expansion",
+      "Berserker",
+      "Superior Duration",
       "Frenzy",
-      "Silencer",
-      "Spellslinger",
-      "Scourge",
-      "Echo Shard",
-      "Lucky Shot",
-      "Mystic Reverb",
-      "Glass Cannon",
-      "Escalating Exposure",
-      "Mercurial Magnum"
+      "Silencer"
     ],
     "defense": [
       {
         "items": [
-          "Inhibitor",
-          "Healbane"
-        ],
-        "vsThreat": "heal",
-        "label": "heal"
-      },
-      {
-        "items": [
-          "Witchmail",
-          "Spirit Resilience",
-          "Spirit Shielding"
+          "Spirit Resilience"
         ],
         "vsThreat": "spirit",
         "label": "spirit"
       },
       {
         "items": [
-          "Battle Vest",
-          "Bullet Resilience",
-          "Return Fire"
-        ],
-        "vsThreat": "bullet",
-        "label": "bullet"
-      },
-      {
-        "items": [
-          "Unstoppable",
-          "Debuff Reducer",
-          "Reactive Barrier"
+          "Debuff Reducer"
         ],
         "vsThreat": "control",
         "label": "control"
       },
       {
         "items": [
-          "Divine Barrier",
-          "Fortitude",
-          "Healing Booster"
-        ],
-        "vsThreat": "burst",
-        "label": "burst"
-      },
-      {
-        "items": [
-          "Phantom Strike",
-          "Colossus",
-          "Siphon Bullets",
-          "Juggernaut",
-          "Diviner's Kevlar",
-          "Indomitable",
-          "Spellbreaker",
-          "Cheat Death",
-          "Healing Tempo",
-          "Plated Armor"
+          "Sprint Boots",
+          "Extra Health",
+          "Melee Lifesteal",
+          "Trophy Collector",
+          "Enduring Speed",
+          "Warp Stone",
+          "Phantom Strike"
         ],
         "vsThreat": "any",
         "label": "универсально"
@@ -431,47 +271,21 @@ export const heroBuilds = {
   },
   "Calico": {
     "offense": [
+      "Extra Spirit",
+      "Close Quarters",
+      "Mystic Expansion",
+      "Weakening Headshot",
+      "Spirit Sap",
+      "Compress Cooldown",
+      "Blood Tribute",
+      "Berserker",
+      "Superior Cooldown",
       "Frenzy",
-      "Silencer",
-      "Spellslinger",
-      "Armor Piercer",
-      "Lucky Shot",
-      "Crippling Headshot",
-      "Ethereal Shift",
-      "Spirit Burn",
-      "Spiritual Overflow",
-      "Scourge"
+      "Silencer"
     ],
     "defense": [
       {
         "items": [
-          "Inhibitor",
-          "Healbane"
-        ],
-        "vsThreat": "heal",
-        "label": "heal"
-      },
-      {
-        "items": [
-          "Witchmail",
-          "Spirit Resilience",
-          "Spirit Shielding"
-        ],
-        "vsThreat": "spirit",
-        "label": "spirit"
-      },
-      {
-        "items": [
-          "Battle Vest",
-          "Bullet Resilience",
-          "Return Fire"
-        ],
-        "vsThreat": "bullet",
-        "label": "bullet"
-      },
-      {
-        "items": [
-          "Unstoppable",
           "Debuff Reducer",
           "Reactive Barrier"
         ],
@@ -480,25 +294,19 @@ export const heroBuilds = {
       },
       {
         "items": [
-          "Divine Barrier",
-          "Fortitude",
-          "Healing Booster"
+          "Fortitude"
         ],
         "vsThreat": "burst",
         "label": "burst"
       },
       {
         "items": [
-          "Diviner's Kevlar",
-          "Healing Tempo",
-          "Colossus",
-          "Cheat Death",
-          "Indomitable",
-          "Infuser",
-          "Juggernaut",
-          "Phantom Strike",
-          "Spellbreaker",
-          "Siphon Bullets"
+          "Grit",
+          "Extra Health",
+          "Melee Lifesteal",
+          "Guardian Ward",
+          "Warp Stone",
+          "Diviner's Kevlar"
         ],
         "vsThreat": "any",
         "label": "универсально"
@@ -507,74 +315,36 @@ export const heroBuilds = {
   },
   "Celeste": {
     "offense": [
+      "Mystic Burst",
+      "High-Velocity Rounds",
+      "Mystic Expansion",
+      "Spirit Shredder",
+      "Mystic Vulnerability",
+      "Opening Rounds",
+      "Alchemical Fire",
+      "Torment Pulse",
+      "Greater Expansion",
       "Ethereal Shift",
-      "Spirit Burn",
-      "Scourge",
-      "Spellslinger",
-      "Silencer",
-      "Mystic Reverb",
-      "Armor Piercer",
-      "Refresher",
-      "Escalating Exposure",
-      "Alchemical Fire"
+      "Spirit Burn"
     ],
     "defense": [
       {
         "items": [
-          "Inhibitor",
-          "Healbane"
-        ],
-        "vsThreat": "heal",
-        "label": "heal"
-      },
-      {
-        "items": [
-          "Witchmail",
-          "Spirit Shielding",
-          "Spirit Resilience"
+          "Spirit Shielding"
         ],
         "vsThreat": "spirit",
         "label": "spirit"
       },
       {
         "items": [
-          "Bullet Resilience",
-          "Battle Vest",
-          "Metal Skin"
-        ],
-        "vsThreat": "bullet",
-        "label": "bullet"
-      },
-      {
-        "items": [
-          "Unstoppable",
-          "Reactive Barrier",
-          "Dispel Magic"
-        ],
-        "vsThreat": "control",
-        "label": "control"
-      },
-      {
-        "items": [
-          "Divine Barrier",
-          "Healing Booster",
-          "Fortitude"
-        ],
-        "vsThreat": "burst",
-        "label": "burst"
-      },
-      {
-        "items": [
-          "Diviner's Kevlar",
+          "Grit",
+          "Extra Regen",
+          "Sprint Boots",
           "Bullet Lifesteal",
-          "Cheat Death",
-          "Leech",
-          "Colossus",
-          "Indomitable",
-          "Spellbreaker",
-          "Juggernaut",
-          "Phantom Strike",
-          "Infuser"
+          "Weapon Shielding",
+          "Warp Stone",
+          "Counterspell",
+          "Diviner's Kevlar"
         ],
         "vsThreat": "any",
         "label": "универсально"
@@ -583,21 +353,21 @@ export const heroBuilds = {
   },
   "Deadman Danny": {
     "offense": [
+      "Mystic Expansion",
+      "High-Velocity Rounds",
+      "Mystic Burst",
+      "Intensifying Magazine",
+      "Long Range",
+      "Opening Rounds",
+      "Greater Expansion",
+      "Superior Cooldown",
+      "Sharpshooter",
       "Mystic Reverb",
-      "Spirit Burn",
-      "Spellslinger",
-      "Escalating Exposure",
-      "Silencer",
-      "Glass Cannon",
-      "Frenzy",
-      "Spiritual Overflow",
-      "Lucky Shot",
-      "Ethereal Shift"
+      "Spirit Burn"
     ],
     "defense": [
       {
         "items": [
-          "Inhibitor",
           "Healbane"
         ],
         "vsThreat": "heal",
@@ -605,52 +375,26 @@ export const heroBuilds = {
       },
       {
         "items": [
-          "Witchmail",
-          "Spirit Resilience",
-          "Spirit Shielding"
-        ],
-        "vsThreat": "spirit",
-        "label": "spirit"
-      },
-      {
-        "items": [
-          "Battle Vest",
-          "Bullet Resilience",
-          "Metal Skin"
-        ],
-        "vsThreat": "bullet",
-        "label": "bullet"
-      },
-      {
-        "items": [
-          "Dispel Magic",
           "Reactive Barrier",
-          "Unstoppable"
+          "Dispel Magic"
         ],
         "vsThreat": "control",
         "label": "control"
       },
       {
         "items": [
-          "Fortitude",
-          "Divine Barrier",
-          "Healing Booster"
+          "Fortitude"
         ],
         "vsThreat": "burst",
         "label": "burst"
       },
       {
         "items": [
-          "Diviner's Kevlar",
-          "Cheat Death",
+          "Grit",
+          "Extra Regen",
+          "Sprint Boots",
           "Enchanter's Emblem",
-          "Leech",
-          "Indomitable",
-          "Phantom Strike",
-          "Healing Tempo",
-          "Siphon Bullets",
-          "Infuser",
-          "Spirit Lifesteal"
+          "Diviner's Kevlar"
         ],
         "vsThreat": "any",
         "label": "универсально"
@@ -659,74 +403,42 @@ export const heroBuilds = {
   },
   "Drifter": {
     "offense": [
+      "Headshot Booster",
+      "Close Quarters",
+      "Rapid Rounds",
+      "Weakening Headshot",
+      "Duration Extender",
+      "Slowing Bullets",
+      "Blood Tribute",
+      "Superior Duration",
+      "Torment Pulse",
       "Glass Cannon",
-      "Spellslinger",
-      "Frenzy",
-      "Lucky Shot",
-      "Silencer",
-      "Crippling Headshot",
-      "Armor Piercer",
-      "Ricochet",
-      "Mystic Reverb",
-      "Ethereal Shift"
+      "Spellslinger"
     ],
     "defense": [
       {
         "items": [
-          "Inhibitor",
-          "Healbane"
-        ],
-        "vsThreat": "heal",
-        "label": "heal"
-      },
-      {
-        "items": [
-          "Witchmail",
-          "Spirit Resilience",
-          "Spirit Shielding"
-        ],
-        "vsThreat": "spirit",
-        "label": "spirit"
-      },
-      {
-        "items": [
-          "Battle Vest",
-          "Bullet Resilience",
-          "Return Fire"
-        ],
-        "vsThreat": "bullet",
-        "label": "bullet"
-      },
-      {
-        "items": [
-          "Unstoppable",
-          "Debuff Reducer",
-          "Dispel Magic"
+          "Debuff Reducer"
         ],
         "vsThreat": "control",
         "label": "control"
       },
       {
         "items": [
-          "Divine Barrier",
-          "Fortitude",
-          "Healing Booster"
+          "Fortitude"
         ],
         "vsThreat": "burst",
         "label": "burst"
       },
       {
         "items": [
-          "Phantom Strike",
-          "Siphon Bullets",
-          "Colossus",
-          "Cheat Death",
-          "Diviner's Kevlar",
-          "Indomitable",
-          "Juggernaut",
-          "Spellbreaker",
-          "Vampiric Burst",
-          "Healing Tempo"
+          "Grit",
+          "Sprint Boots",
+          "Extra Health",
+          "Spirit Lifesteal",
+          "Trophy Collector",
+          "Warp Stone",
+          "Phantom Strike"
         ],
         "vsThreat": "any",
         "label": "универсально"
@@ -735,47 +447,21 @@ export const heroBuilds = {
   },
   "Dynamo": {
     "offense": [
+      "Extended Magazine",
+      "High-Velocity Rounds",
+      "Rapid Rounds",
+      "Fleetfoot",
+      "Weakening Headshot",
+      "Titanic Magazine",
+      "Berserker",
+      "Blood Tribute",
+      "Heroic Aura",
       "Magic Carpet",
-      "Frenzy",
-      "Spellslinger",
-      "Silencer",
-      "Lucky Shot",
-      "Spiritual Overflow",
-      "Crippling Headshot",
-      "Spirit Burn",
-      "Scourge",
-      "Mystic Reverb"
+      "Frenzy"
     ],
     "defense": [
       {
         "items": [
-          "Inhibitor",
-          "Healbane"
-        ],
-        "vsThreat": "heal",
-        "label": "heal"
-      },
-      {
-        "items": [
-          "Witchmail",
-          "Spirit Resilience",
-          "Spirit Shielding"
-        ],
-        "vsThreat": "spirit",
-        "label": "spirit"
-      },
-      {
-        "items": [
-          "Battle Vest",
-          "Return Fire",
-          "Bullet Resilience"
-        ],
-        "vsThreat": "bullet",
-        "label": "bullet"
-      },
-      {
-        "items": [
-          "Unstoppable",
           "Debuff Reducer",
           "Reactive Barrier"
         ],
@@ -784,25 +470,13 @@ export const heroBuilds = {
       },
       {
         "items": [
-          "Divine Barrier",
-          "Healing Nova",
-          "Healing Booster"
-        ],
-        "vsThreat": "burst",
-        "label": "burst"
-      },
-      {
-        "items": [
-          "Siphon Bullets",
-          "Diviner's Kevlar",
-          "Cheat Death",
-          "Indomitable",
-          "Vampiric Burst",
-          "Healing Tempo",
-          "Phantom Strike",
-          "Juggernaut",
-          "Spellbreaker",
-          "Colossus"
+          "Grit",
+          "Sprint Boots",
+          "Extra Stamina",
+          "Enchanter's Emblem",
+          "Majestic Leap",
+          "Warp Stone",
+          "Siphon Bullets"
         ],
         "vsThreat": "any",
         "label": "универсально"
@@ -811,74 +485,36 @@ export const heroBuilds = {
   },
   "Graves": {
     "offense": [
-      "Magic Carpet",
-      "Ethereal Shift",
-      "Silencer",
-      "Spirit Burn",
-      "Spiritual Overflow",
-      "Mystic Reverb",
-      "Escalating Exposure",
-      "Scourge",
+      "Spirit Strike",
+      "Restorative Shot",
+      "Extra Spirit",
+      "Mystic Vulnerability",
+      "Mystic Shot",
+      "Improved Spirit",
       "Torment Pulse",
-      "Lucky Shot"
+      "Spirit Snatch",
+      "Toxic Bullets",
+      "Magic Carpet",
+      "Ethereal Shift"
     ],
     "defense": [
       {
         "items": [
-          "Inhibitor",
-          "Healbane"
-        ],
-        "vsThreat": "heal",
-        "label": "heal"
-      },
-      {
-        "items": [
-          "Witchmail",
-          "Spirit Resilience",
-          "Spirit Shielding"
+          "Spirit Resilience"
         ],
         "vsThreat": "spirit",
         "label": "spirit"
       },
       {
         "items": [
-          "Bullet Resilience",
-          "Battle Vest",
-          "Metal Skin"
-        ],
-        "vsThreat": "bullet",
-        "label": "bullet"
-      },
-      {
-        "items": [
-          "Reactive Barrier",
-          "Unstoppable",
-          "Debuff Reducer"
-        ],
-        "vsThreat": "control",
-        "label": "control"
-      },
-      {
-        "items": [
-          "Divine Barrier",
-          "Fortitude",
-          "Healing Booster"
-        ],
-        "vsThreat": "burst",
-        "label": "burst"
-      },
-      {
-        "items": [
-          "Siphon Bullets",
-          "Diviner's Kevlar",
-          "Phantom Strike",
+          "Grit",
+          "Extra Stamina",
+          "Extra Health",
           "Weapon Shielding",
           "Enchanter's Emblem",
           "Spirit Lifesteal",
-          "Juggernaut",
-          "Grit",
-          "Infuser",
-          "Cheat Death"
+          "Stamina Mastery",
+          "Siphon Bullets"
         ],
         "vsThreat": "any",
         "label": "универсально"
@@ -887,74 +523,42 @@ export const heroBuilds = {
   },
   "Grey Talon": {
     "offense": [
+      "High-Velocity Rounds",
+      "Extra Spirit",
+      "Mystic Burst",
+      "Duration Extender",
+      "Mystic Vulnerability",
+      "Mystic Slow",
+      "Blood Tribute",
+      "Express Shot",
+      "Hollow Point",
       "Lucky Shot",
-      "Armor Piercer",
-      "Mystic Reverb",
-      "Spellslinger",
-      "Spiritual Overflow",
-      "Frenzy",
-      "Escalating Exposure",
-      "Silencer",
-      "Spirit Burn",
-      "Mercurial Magnum"
+      "Armor Piercer"
     ],
     "defense": [
       {
         "items": [
-          "Inhibitor",
-          "Healbane"
-        ],
-        "vsThreat": "heal",
-        "label": "heal"
-      },
-      {
-        "items": [
-          "Witchmail",
-          "Spirit Resilience",
-          "Spirit Shielding"
-        ],
-        "vsThreat": "spirit",
-        "label": "spirit"
-      },
-      {
-        "items": [
-          "Battle Vest",
-          "Bullet Resilience",
-          "Metal Skin"
-        ],
-        "vsThreat": "bullet",
-        "label": "bullet"
-      },
-      {
-        "items": [
-          "Unstoppable",
-          "Reactive Barrier",
-          "Debuff Reducer"
+          "Reactive Barrier"
         ],
         "vsThreat": "control",
         "label": "control"
       },
       {
         "items": [
-          "Divine Barrier",
-          "Fortitude",
-          "Healing Booster"
+          "Fortitude"
         ],
         "vsThreat": "burst",
         "label": "burst"
       },
       {
         "items": [
-          "Infuser",
-          "Diviner's Kevlar",
-          "Cheat Death",
-          "Siphon Bullets",
-          "Healing Tempo",
-          "Indomitable",
-          "Vampiric Burst",
+          "Grit",
+          "Extra Regen",
+          "Extra Stamina",
           "Spirit Lifesteal",
-          "Juggernaut",
-          "Leech"
+          "Guardian Ward",
+          "Stamina Mastery",
+          "Infuser"
         ],
         "vsThreat": "any",
         "label": "универсально"
@@ -963,57 +567,29 @@ export const heroBuilds = {
   },
   "Haze": {
     "offense": [
+      "Extra Charge",
+      "High-Velocity Rounds",
+      "Extra Spirit",
+      "Quicksilver Reload",
+      "Weakening Headshot",
+      "Bullet Resist Shredder",
+      "Rapid Recharge",
+      "Blood Tribute",
+      "Hollow Point",
       "Frenzy",
-      "Mercurial Magnum",
-      "Silencer",
-      "Boundless Spirit",
-      "Spiritual Overflow",
-      "Lucky Shot",
-      "Glass Cannon",
-      "Spellslinger",
-      "Crippling Headshot",
-      "Escalating Exposure"
+      "Mercurial Magnum"
     ],
     "defense": [
       {
         "items": [
-          "Inhibitor",
-          "Healbane"
-        ],
-        "vsThreat": "heal",
-        "label": "heal"
-      },
-      {
-        "items": [
-          "Witchmail",
-          "Spirit Resilience",
-          "Spirit Shielding"
+          "Spirit Resilience"
         ],
         "vsThreat": "spirit",
         "label": "spirit"
       },
       {
         "items": [
-          "Battle Vest",
-          "Bullet Resilience",
-          "Metal Skin"
-        ],
-        "vsThreat": "bullet",
-        "label": "bullet"
-      },
-      {
-        "items": [
-          "Unstoppable",
-          "Debuff Reducer",
-          "Reactive Barrier"
-        ],
-        "vsThreat": "control",
-        "label": "control"
-      },
-      {
-        "items": [
           "Healing Booster",
-          "Divine Barrier",
           "Fortitude"
         ],
         "vsThreat": "burst",
@@ -1021,16 +597,12 @@ export const heroBuilds = {
       },
       {
         "items": [
-          "Healing Tempo",
-          "Siphon Bullets",
-          "Cheat Death",
-          "Indomitable",
-          "Diviner's Kevlar",
-          "Leech",
-          "Spellbreaker",
-          "Juggernaut",
+          "Sprint Boots",
+          "Extra Health",
+          "Grit",
           "Spirit Lifesteal",
-          "Phantom Strike"
+          "Enchanter's Emblem",
+          "Healing Tempo"
         ],
         "vsThreat": "any",
         "label": "универсально"
@@ -1039,56 +611,28 @@ export const heroBuilds = {
   },
   "Holliday": {
     "offense": [
+      "Extended Magazine",
+      "Spirit Strike",
+      "Rapid Rounds",
+      "Mystic Vulnerability",
+      "Weakening Headshot",
+      "Melee Charge",
+      "Blood Tribute",
+      "Hollow Point",
+      "Spirit Snatch",
       "Frenzy",
-      "Spellslinger",
-      "Silencer",
-      "Mystic Reverb",
-      "Lucky Shot",
-      "Armor Piercer",
-      "Magic Carpet",
-      "Spiritual Overflow",
-      "Escalating Exposure",
-      "Scourge"
+      "Spellslinger"
     ],
     "defense": [
       {
         "items": [
-          "Inhibitor",
-          "Healbane"
-        ],
-        "vsThreat": "heal",
-        "label": "heal"
-      },
-      {
-        "items": [
-          "Witchmail",
-          "Spirit Resilience",
-          "Spirit Shielding"
-        ],
-        "vsThreat": "spirit",
-        "label": "spirit"
-      },
-      {
-        "items": [
-          "Battle Vest",
-          "Bullet Resilience",
-          "Metal Skin"
-        ],
-        "vsThreat": "bullet",
-        "label": "bullet"
-      },
-      {
-        "items": [
-          "Debuff Reducer",
-          "Dispel Magic",
-          "Reactive Barrier"
+          "Dispel Magic"
         ],
         "vsThreat": "control",
         "label": "control"
       },
       {
         "items": [
-          "Divine Barrier",
           "Healing Booster",
           "Fortitude"
         ],
@@ -1097,16 +641,12 @@ export const heroBuilds = {
       },
       {
         "items": [
-          "Diviner's Kevlar",
-          "Healing Tempo",
-          "Cheat Death",
-          "Colossus",
-          "Vampiric Burst",
-          "Leech",
-          "Siphon Bullets",
-          "Indomitable",
+          "Grit",
+          "Extra Health",
+          "Sprint Boots",
           "Bullet Lifesteal",
-          "Spellbreaker"
+          "Spirit Lifesteal",
+          "Diviner's Kevlar"
         ],
         "vsThreat": "any",
         "label": "универсально"
@@ -1115,74 +655,36 @@ export const heroBuilds = {
   },
   "Infernus": {
     "offense": [
+      "Mystic Expansion",
+      "Mystic Regeneration",
+      "Extra Charge",
+      "Weakening Headshot",
+      "Compress Cooldown",
+      "Mystic Slow",
+      "Greater Expansion",
+      "Torment Pulse",
+      "Superior Cooldown",
       "Mystic Reverb",
-      "Arctic Blast",
-      "Lightning Scroll",
-      "Spirit Burn",
-      "Spellslinger",
-      "Mercurial Magnum",
-      "Frenzy",
-      "Ethereal Shift",
-      "Scourge",
-      "Silencer"
+      "Arctic Blast"
     ],
     "defense": [
       {
         "items": [
-          "Inhibitor",
-          "Healbane"
-        ],
-        "vsThreat": "heal",
-        "label": "heal"
-      },
-      {
-        "items": [
-          "Witchmail",
-          "Spirit Resilience",
-          "Spirit Shielding"
-        ],
-        "vsThreat": "spirit",
-        "label": "spirit"
-      },
-      {
-        "items": [
-          "Battle Vest",
-          "Bullet Resilience",
-          "Return Fire"
-        ],
-        "vsThreat": "bullet",
-        "label": "bullet"
-      },
-      {
-        "items": [
-          "Unstoppable",
-          "Dispel Magic",
-          "Reactive Barrier"
-        ],
-        "vsThreat": "control",
-        "label": "control"
-      },
-      {
-        "items": [
-          "Divine Barrier",
-          "Healing Booster",
-          "Fortitude"
+          "Healing Booster"
         ],
         "vsThreat": "burst",
         "label": "burst"
       },
       {
         "items": [
-          "Diviner's Kevlar",
-          "Healing Tempo",
-          "Cheat Death",
-          "Infuser",
-          "Indomitable",
-          "Juggernaut",
-          "Colossus",
-          "Spellbreaker",
-          "Phantom Strike",
-          "Siphon Bullets"
+          "Sprint Boots",
+          "Grit",
+          "Extra Stamina",
+          "Bullet Lifesteal",
+          "Trophy Collector",
+          "Warp Stone",
+          "Veil Walker",
+          "Diviner's Kevlar"
         ],
         "vsThreat": "any",
         "label": "универсально"
@@ -1191,74 +693,30 @@ export const heroBuilds = {
   },
   "Ivy": {
     "offense": [
+      "Extra Spirit",
+      "Spirit Strike",
+      "Mystic Expansion",
+      "Mystic Vulnerability",
+      "Duration Extender",
+      "Weakening Headshot",
+      "Torment Pulse",
+      "Superior Duration",
+      "Blood Tribute",
       "Scourge",
-      "Spirit Burn",
-      "Mystic Reverb",
-      "Echo Shard",
-      "Ethereal Shift",
-      "Silencer",
-      "Lucky Shot",
-      "Crippling Headshot",
-      "Escalating Exposure",
-      "Frenzy"
+      "Spirit Burn"
     ],
     "defense": [
       {
         "items": [
-          "Inhibitor",
-          "Healbane"
-        ],
-        "vsThreat": "heal",
-        "label": "heal"
-      },
-      {
-        "items": [
-          "Witchmail",
-          "Spirit Resilience",
-          "Spirit Shielding"
-        ],
-        "vsThreat": "spirit",
-        "label": "spirit"
-      },
-      {
-        "items": [
-          "Battle Vest",
-          "Bullet Resilience",
-          "Return Fire"
-        ],
-        "vsThreat": "bullet",
-        "label": "bullet"
-      },
-      {
-        "items": [
-          "Dispel Magic",
-          "Debuff Reducer",
-          "Unstoppable"
-        ],
-        "vsThreat": "control",
-        "label": "control"
-      },
-      {
-        "items": [
-          "Divine Barrier",
-          "Healing Booster",
-          "Healing Nova"
-        ],
-        "vsThreat": "burst",
-        "label": "burst"
-      },
-      {
-        "items": [
-          "Diviner's Kevlar",
-          "Infuser",
-          "Healing Tempo",
-          "Colossus",
-          "Siphon Bullets",
-          "Cheat Death",
-          "Phantom Strike",
-          "Leech",
-          "Indomitable",
-          "Spirit Lifesteal"
+          "Sprint Boots",
+          "Melee Lifesteal",
+          "Grit",
+          "Spirit Lifesteal",
+          "Trophy Collector",
+          "Enchanter's Emblem",
+          "Lifestrike",
+          "Warp Stone",
+          "Diviner's Kevlar"
         ],
         "vsThreat": "any",
         "label": "универсально"
@@ -1267,74 +725,48 @@ export const heroBuilds = {
   },
   "Kelvin": {
     "offense": [
-      "Mystic Reverb",
-      "Spirit Burn",
-      "Scourge",
-      "Escalating Exposure",
-      "Echo Shard",
-      "Boundless Spirit",
+      "Mystic Expansion",
+      "Extra Charge",
+      "Extra Spirit",
+      "Duration Extender",
+      "Mystic Vulnerability",
+      "Compress Cooldown",
       "Torment Pulse",
-      "Transcendent Cooldown",
-      "Refresher",
-      "Superior Duration"
+      "Superior Duration",
+      "Greater Expansion",
+      "Mystic Reverb",
+      "Spirit Burn"
     ],
     "defense": [
       {
         "items": [
-          "Healbane",
-          "Inhibitor"
-        ],
-        "vsThreat": "heal",
-        "label": "heal"
-      },
-      {
-        "items": [
-          "Witchmail",
-          "Spirit Resilience",
-          "Spirit Shielding"
+          "Witchmail"
         ],
         "vsThreat": "spirit",
         "label": "spirit"
       },
       {
         "items": [
-          "Battle Vest",
-          "Bullet Resilience",
-          "Return Fire"
-        ],
-        "vsThreat": "bullet",
-        "label": "bullet"
-      },
-      {
-        "items": [
-          "Reactive Barrier",
-          "Unstoppable",
-          "Debuff Reducer"
+          "Reactive Barrier"
         ],
         "vsThreat": "control",
         "label": "control"
       },
       {
         "items": [
-          "Divine Barrier",
-          "Fortitude",
-          "Healing Booster"
+          "Fortitude"
         ],
         "vsThreat": "burst",
         "label": "burst"
       },
       {
         "items": [
-          "Indomitable",
-          "Infuser",
-          "Diviner's Kevlar",
-          "Cheat Death",
-          "Healing Tempo",
-          "Juggernaut",
-          "Leech",
-          "Spellbreaker",
+          "Sprint Boots",
+          "Grit",
+          "Extra Health",
           "Enchanter's Emblem",
-          "Spirit Lifesteal"
+          "Spirit Lifesteal",
+          "Rescue Beam"
         ],
         "vsThreat": "any",
         "label": "универсально"
@@ -1343,74 +775,42 @@ export const heroBuilds = {
   },
   "Lady Geist": {
     "offense": [
-      "Spirit Burn",
-      "Mystic Reverb",
-      "Boundless Spirit",
-      "Refresher",
-      "Escalating Exposure",
-      "Alchemical Fire",
+      "Monster Rounds",
+      "Mystic Expansion",
+      "Mystic Burst",
       "Suppressor",
       "Mystic Vulnerability",
-      "Monster Rounds",
-      "Echo Shard"
+      "Compress Cooldown",
+      "Alchemical Fire",
+      "Greater Expansion",
+      "Tankbuster",
+      "Spirit Burn",
+      "Mystic Reverb"
     ],
     "defense": [
       {
         "items": [
-          "Healbane",
-          "Inhibitor"
+          "Healbane"
         ],
         "vsThreat": "heal",
         "label": "heal"
       },
       {
         "items": [
-          "Witchmail",
-          "Spirit Resilience",
-          "Spirit Shielding"
+          "Spirit Resilience"
         ],
         "vsThreat": "spirit",
         "label": "spirit"
       },
       {
         "items": [
-          "Bullet Resilience",
-          "Battle Vest",
-          "Return Fire"
-        ],
-        "vsThreat": "bullet",
-        "label": "bullet"
-      },
-      {
-        "items": [
-          "Debuff Reducer",
-          "Dispel Magic",
-          "Reactive Barrier"
-        ],
-        "vsThreat": "control",
-        "label": "control"
-      },
-      {
-        "items": [
-          "Divine Barrier",
-          "Healing Booster",
-          "Fortitude"
-        ],
-        "vsThreat": "burst",
-        "label": "burst"
-      },
-      {
-        "items": [
-          "Cheat Death",
-          "Enchanter's Emblem",
-          "Warp Stone",
-          "Diviner's Kevlar",
-          "Restorative Locket",
-          "Phantom Strike",
           "Extra Regen",
-          "Infuser",
-          "Spirit Lifesteal",
-          "Bullet Lifesteal"
+          "Extra Stamina",
+          "Sprint Boots",
+          "Enchanter's Emblem",
+          "Restorative Locket",
+          "Warp Stone",
+          "Cheat Death"
         ],
         "vsThreat": "any",
         "label": "универсально"
@@ -1419,74 +819,42 @@ export const heroBuilds = {
   },
   "Lash": {
     "offense": [
-      "Spellslinger",
-      "Magic Carpet",
-      "Lucky Shot",
-      "Crippling Headshot",
-      "Silencer",
-      "Mystic Reverb",
-      "Spirit Burn",
-      "Glass Cannon",
+      "High-Velocity Rounds",
+      "Mystic Expansion",
+      "Extra Charge",
       "Weakening Headshot",
-      "High-Velocity Rounds"
+      "Long Range",
+      "Bullet Resist Shredder",
+      "Sharpshooter",
+      "Hollow Point",
+      "Heroic Aura",
+      "Spellslinger",
+      "Magic Carpet"
     ],
     "defense": [
       {
         "items": [
-          "Inhibitor",
-          "Healbane"
-        ],
-        "vsThreat": "heal",
-        "label": "heal"
-      },
-      {
-        "items": [
-          "Witchmail",
-          "Spirit Resilience",
-          "Spirit Shielding"
-        ],
-        "vsThreat": "spirit",
-        "label": "spirit"
-      },
-      {
-        "items": [
-          "Battle Vest",
-          "Bullet Resilience",
-          "Return Fire"
+          "Battle Vest"
         ],
         "vsThreat": "bullet",
         "label": "bullet"
       },
       {
         "items": [
-          "Unstoppable",
-          "Debuff Reducer",
-          "Dispel Magic"
+          "Debuff Reducer"
         ],
         "vsThreat": "control",
         "label": "control"
       },
       {
         "items": [
-          "Divine Barrier",
-          "Fortitude",
-          "Healing Nova"
-        ],
-        "vsThreat": "burst",
-        "label": "burst"
-      },
-      {
-        "items": [
-          "Siphon Bullets",
-          "Diviner's Kevlar",
-          "Healing Tempo",
-          "Indomitable",
-          "Cheat Death",
-          "Infuser",
-          "Juggernaut",
-          "Spellbreaker",
-          "Leech",
-          "Majestic Leap"
+          "Sprint Boots",
+          "Grit",
+          "Extra Stamina",
+          "Trophy Collector",
+          "Majestic Leap",
+          "Warp Stone",
+          "Siphon Bullets"
         ],
         "vsThreat": "any",
         "label": "универсально"
@@ -1495,57 +863,28 @@ export const heroBuilds = {
   },
   "McGinnis": {
     "offense": [
+      "Mystic Expansion",
+      "Extra Spirit",
+      "Extra Charge",
+      "Duration Extender",
+      "Mystic Slow",
+      "Arcane Surge",
+      "Superior Duration",
+      "Heroic Aura",
+      "Greater Expansion",
       "Spirit Burn",
-      "Magic Carpet",
-      "Mystic Reverb",
-      "Refresher",
-      "Lightning Scroll",
-      "Echo Shard",
-      "Escalating Exposure",
-      "Spellslinger",
-      "Boundless Spirit",
-      "Superior Duration"
+      "Magic Carpet"
     ],
     "defense": [
       {
         "items": [
-          "Healbane",
-          "Inhibitor"
-        ],
-        "vsThreat": "heal",
-        "label": "heal"
-      },
-      {
-        "items": [
-          "Witchmail",
-          "Spirit Resilience",
-          "Spirit Shielding"
-        ],
-        "vsThreat": "spirit",
-        "label": "spirit"
-      },
-      {
-        "items": [
-          "Battle Vest",
-          "Bullet Resilience",
-          "Metal Skin"
-        ],
-        "vsThreat": "bullet",
-        "label": "bullet"
-      },
-      {
-        "items": [
-          "Unstoppable",
-          "Reactive Barrier",
-          "Debuff Reducer"
+          "Reactive Barrier"
         ],
         "vsThreat": "control",
         "label": "control"
       },
       {
         "items": [
-          "Divine Barrier",
-          "Healing Booster",
           "Healing Nova"
         ],
         "vsThreat": "burst",
@@ -1553,16 +892,13 @@ export const heroBuilds = {
       },
       {
         "items": [
-          "Diviner's Kevlar",
-          "Indomitable",
-          "Cheat Death",
-          "Healing Tempo",
-          "Infuser",
+          "Grit",
+          "Extra Stamina",
+          "Sprint Boots",
           "Trophy Collector",
           "Enchanter's Emblem",
-          "Juggernaut",
           "Stamina Mastery",
-          "Grit"
+          "Diviner's Kevlar"
         ],
         "vsThreat": "any",
         "label": "универсально"
@@ -1571,48 +907,23 @@ export const heroBuilds = {
   },
   "Mina": {
     "offense": [
+      "Extra Charge",
+      "Mystic Expansion",
+      "Mystic Burst",
+      "Weakening Headshot",
+      "Mystic Vulnerability",
+      "Compress Cooldown",
+      "Greater Expansion",
+      "Superior Cooldown",
+      "Torment Pulse",
       "Spellslinger",
-      "Mystic Reverb",
-      "Ethereal Shift",
-      "Crippling Headshot",
-      "Silencer",
-      "Spiritual Overflow",
-      "Escalating Exposure",
-      "Frenzy",
-      "Lightning Scroll",
-      "Echo Shard"
+      "Mystic Reverb"
     ],
     "defense": [
       {
         "items": [
-          "Inhibitor",
-          "Healbane"
-        ],
-        "vsThreat": "heal",
-        "label": "heal"
-      },
-      {
-        "items": [
-          "Witchmail",
-          "Spirit Shielding",
-          "Spirit Resilience"
-        ],
-        "vsThreat": "spirit",
-        "label": "spirit"
-      },
-      {
-        "items": [
-          "Battle Vest",
-          "Bullet Resilience",
-          "Metal Skin"
-        ],
-        "vsThreat": "bullet",
-        "label": "bullet"
-      },
-      {
-        "items": [
-          "Unstoppable",
           "Debuff Reducer",
+          "Reactive Barrier",
           "Dispel Magic"
         ],
         "vsThreat": "control",
@@ -1620,25 +931,12 @@ export const heroBuilds = {
       },
       {
         "items": [
-          "Divine Barrier",
-          "Healing Booster",
-          "Healing Nova"
-        ],
-        "vsThreat": "burst",
-        "label": "burst"
-      },
-      {
-        "items": [
-          "Cheat Death",
-          "Diviner's Kevlar",
-          "Siphon Bullets",
-          "Spellbreaker",
-          "Indomitable",
-          "Healing Tempo",
-          "Colossus",
-          "Infuser",
-          "Phantom Strike",
-          "Juggernaut"
+          "Grit",
+          "Extra Stamina",
+          "Extra Health",
+          "Spirit Lifesteal",
+          "Veil Walker",
+          "Cheat Death"
         ],
         "vsThreat": "any",
         "label": "универсально"
@@ -1647,74 +945,36 @@ export const heroBuilds = {
   },
   "Mirage": {
     "offense": [
-      "Silencer",
-      "Crippling Headshot",
-      "Spellslinger",
+      "Extended Magazine",
+      "Mystic Regeneration",
+      "Spirit Strike",
+      "Weakening Headshot",
+      "Spirit Shredder",
+      "Melee Charge",
       "Blood Tribute",
-      "Spiritual Overflow",
-      "Refresher",
-      "Spirit Burn",
-      "Glass Cannon",
-      "Mystic Reverb",
-      "Echo Shard"
+      "Torment Pulse",
+      "Spirit Rend",
+      "Silencer",
+      "Crippling Headshot"
     ],
     "defense": [
       {
         "items": [
-          "Inhibitor",
-          "Healbane"
-        ],
-        "vsThreat": "heal",
-        "label": "heal"
-      },
-      {
-        "items": [
-          "Witchmail",
-          "Spirit Resilience",
-          "Spirit Shielding"
-        ],
-        "vsThreat": "spirit",
-        "label": "spirit"
-      },
-      {
-        "items": [
-          "Battle Vest",
-          "Bullet Resilience",
-          "Return Fire"
-        ],
-        "vsThreat": "bullet",
-        "label": "bullet"
-      },
-      {
-        "items": [
-          "Dispel Magic",
-          "Unstoppable",
-          "Reactive Barrier"
+          "Dispel Magic"
         ],
         "vsThreat": "control",
         "label": "control"
       },
       {
         "items": [
-          "Divine Barrier",
-          "Healing Booster",
-          "Fortitude"
-        ],
-        "vsThreat": "burst",
-        "label": "burst"
-      },
-      {
-        "items": [
-          "Diviner's Kevlar",
-          "Siphon Bullets",
-          "Healing Tempo",
-          "Colossus",
-          "Juggernaut",
-          "Leech",
-          "Indomitable",
-          "Phantom Strike",
-          "Cheat Death",
-          "Spellbreaker"
+          "Grit",
+          "Melee Lifesteal",
+          "Extra Regen",
+          "Spirit Lifesteal",
+          "Restorative Locket",
+          "Bullet Lifesteal",
+          "Majestic Leap",
+          "Diviner's Kevlar"
         ],
         "vsThreat": "any",
         "label": "универсально"
@@ -1723,74 +983,42 @@ export const heroBuilds = {
   },
   "Mo & Krill": {
     "offense": [
+      "Mystic Expansion",
+      "Mystic Burst",
+      "Extra Spirit",
+      "Mystic Vulnerability",
+      "Duration Extender",
+      "Compress Cooldown",
+      "Greater Expansion",
+      "Superior Duration",
+      "Superior Cooldown",
       "Spirit Burn",
-      "Mystic Reverb",
-      "Escalating Exposure",
-      "Scourge",
-      "Spellslinger",
-      "Refresher",
-      "Ethereal Shift",
-      "Magic Carpet",
-      "Boundless Spirit",
-      "Spiritual Overflow"
+      "Mystic Reverb"
     ],
     "defense": [
       {
         "items": [
-          "Healbane",
-          "Inhibitor"
+          "Healbane"
         ],
         "vsThreat": "heal",
         "label": "heal"
       },
       {
         "items": [
-          "Witchmail",
-          "Spirit Resilience",
-          "Spirit Shielding"
-        ],
-        "vsThreat": "spirit",
-        "label": "spirit"
-      },
-      {
-        "items": [
-          "Bullet Resilience",
-          "Battle Vest",
-          "Return Fire"
-        ],
-        "vsThreat": "bullet",
-        "label": "bullet"
-      },
-      {
-        "items": [
-          "Unstoppable",
-          "Debuff Reducer",
-          "Dispel Magic"
-        ],
-        "vsThreat": "control",
-        "label": "control"
-      },
-      {
-        "items": [
-          "Divine Barrier",
-          "Fortitude",
-          "Healing Booster"
+          "Fortitude"
         ],
         "vsThreat": "burst",
         "label": "burst"
       },
       {
         "items": [
-          "Colossus",
-          "Cheat Death",
-          "Diviner's Kevlar",
-          "Phantom Strike",
-          "Infuser",
-          "Healing Tempo",
-          "Juggernaut",
-          "Indomitable",
-          "Spellbreaker",
-          "Leech"
+          "Sprint Boots",
+          "Extra Health",
+          "Grit",
+          "Trophy Collector",
+          "Enchanter's Emblem",
+          "Warp Stone",
+          "Colossus"
         ],
         "vsThreat": "any",
         "label": "универсально"
@@ -1799,74 +1027,36 @@ export const heroBuilds = {
   },
   "Nurse Harrow": {
     "offense": [
+      "Extra Spirit",
+      "Monster Rounds",
+      "Mystic Expansion",
+      "Mystic Vulnerability",
+      "Mystic Slow",
+      "Spirit Shredder",
+      "Berserker",
+      "Torment Pulse",
+      "Heroic Aura",
       "Spirit Burn",
-      "Magic Carpet",
-      "Ethereal Shift",
-      "Scourge",
-      "Lightning Scroll",
-      "Crippling Headshot",
-      "Mystic Reverb",
-      "Escalating Exposure",
-      "Echo Shard",
-      "Arctic Blast"
+      "Magic Carpet"
     ],
     "defense": [
       {
         "items": [
-          "Inhibitor",
-          "Healbane"
-        ],
-        "vsThreat": "heal",
-        "label": "heal"
-      },
-      {
-        "items": [
-          "Witchmail",
-          "Spirit Shielding",
-          "Spirit Resilience"
-        ],
-        "vsThreat": "spirit",
-        "label": "spirit"
-      },
-      {
-        "items": [
-          "Battle Vest",
-          "Bullet Resilience",
-          "Return Fire"
-        ],
-        "vsThreat": "bullet",
-        "label": "bullet"
-      },
-      {
-        "items": [
-          "Debuff Reducer",
-          "Unstoppable",
-          "Reactive Barrier"
+          "Debuff Reducer"
         ],
         "vsThreat": "control",
         "label": "control"
       },
       {
         "items": [
-          "Divine Barrier",
-          "Healing Booster",
-          "Fortitude"
-        ],
-        "vsThreat": "burst",
-        "label": "burst"
-      },
-      {
-        "items": [
-          "Diviner's Kevlar",
-          "Cheat Death",
-          "Infuser",
-          "Leech",
-          "Siphon Bullets",
-          "Indomitable",
+          "Sprint Boots",
+          "Grit",
+          "Extra Stamina",
           "Spirit Lifesteal",
           "Bullet Lifesteal",
-          "Juggernaut",
-          "Trophy Collector"
+          "Majestic Leap",
+          "Warp Stone",
+          "Diviner's Kevlar"
         ],
         "vsThreat": "any",
         "label": "универсально"
@@ -1875,74 +1065,36 @@ export const heroBuilds = {
   },
   "Paige": {
     "offense": [
+      "Mystic Burst",
+      "Mystic Expansion",
+      "Extra Spirit",
+      "Mystic Vulnerability",
+      "Duration Extender",
+      "Compress Cooldown",
+      "Superior Duration",
+      "Greater Expansion",
+      "Heroic Aura",
       "Mystic Reverb",
-      "Spirit Burn",
-      "Frenzy",
-      "Scourge",
-      "Refresher",
-      "Escalating Exposure",
-      "Echo Shard",
-      "Magic Carpet",
-      "Lightning Scroll",
-      "Boundless Spirit"
+      "Spirit Burn"
     ],
     "defense": [
       {
         "items": [
-          "Healbane",
-          "Inhibitor"
-        ],
-        "vsThreat": "heal",
-        "label": "heal"
-      },
-      {
-        "items": [
-          "Witchmail",
-          "Spirit Shielding",
-          "Spirit Resilience"
-        ],
-        "vsThreat": "spirit",
-        "label": "spirit"
-      },
-      {
-        "items": [
-          "Battle Vest",
-          "Bullet Resilience",
-          "Metal Skin"
-        ],
-        "vsThreat": "bullet",
-        "label": "bullet"
-      },
-      {
-        "items": [
-          "Reactive Barrier",
-          "Debuff Reducer",
-          "Unstoppable"
-        ],
-        "vsThreat": "control",
-        "label": "control"
-      },
-      {
-        "items": [
-          "Divine Barrier",
-          "Healing Nova",
-          "Healing Booster"
+          "Healing Nova"
         ],
         "vsThreat": "burst",
         "label": "burst"
       },
       {
         "items": [
-          "Diviner's Kevlar",
-          "Cheat Death",
-          "Healing Tempo",
-          "Infuser",
-          "Indomitable",
-          "Siphon Bullets",
+          "Grit",
+          "Sprint Boots",
+          "Extra Stamina",
           "Spirit Lifesteal",
           "Trophy Collector",
-          "Colossus",
-          "Enchanter's Emblem"
+          "Enchanter's Emblem",
+          "Majestic Leap",
+          "Diviner's Kevlar"
         ],
         "vsThreat": "any",
         "label": "универсально"
@@ -1951,74 +1103,36 @@ export const heroBuilds = {
   },
   "Paradox": {
     "offense": [
+      "Extra Spirit",
+      "Mystic Expansion",
+      "Mystic Burst",
+      "Mystic Vulnerability",
+      "Weakening Headshot",
+      "Mystic Slow",
+      "Heroic Aura",
+      "Greater Expansion",
+      "Superior Duration",
       "Magic Carpet",
-      "Lightning Scroll",
-      "Lucky Shot",
-      "Spirit Burn",
-      "Glass Cannon",
-      "Crippling Headshot",
-      "Spiritual Overflow",
-      "Escalating Exposure",
-      "Silencer",
-      "Spellslinger"
+      "Lightning Scroll"
     ],
     "defense": [
       {
         "items": [
-          "Inhibitor",
-          "Healbane"
-        ],
-        "vsThreat": "heal",
-        "label": "heal"
-      },
-      {
-        "items": [
-          "Witchmail",
-          "Spirit Resilience",
-          "Spirit Shielding"
-        ],
-        "vsThreat": "spirit",
-        "label": "spirit"
-      },
-      {
-        "items": [
-          "Battle Vest",
-          "Bullet Resilience",
-          "Metal Skin"
-        ],
-        "vsThreat": "bullet",
-        "label": "bullet"
-      },
-      {
-        "items": [
-          "Unstoppable",
-          "Debuff Reducer",
-          "Dispel Magic"
-        ],
-        "vsThreat": "control",
-        "label": "control"
-      },
-      {
-        "items": [
-          "Divine Barrier",
-          "Fortitude",
-          "Healing Booster"
+          "Fortitude"
         ],
         "vsThreat": "burst",
         "label": "burst"
       },
       {
         "items": [
-          "Diviner's Kevlar",
-          "Infuser",
-          "Colossus",
-          "Cheat Death",
-          "Siphon Bullets",
-          "Phantom Strike",
-          "Juggernaut",
-          "Leech",
-          "Indomitable",
-          "Spellbreaker"
+          "Extra Health",
+          "Grit",
+          "Extra Stamina",
+          "Spirit Lifesteal",
+          "Enchanter's Emblem",
+          "Trophy Collector",
+          "Stamina Mastery",
+          "Diviner's Kevlar"
         ],
         "vsThreat": "any",
         "label": "универсально"
@@ -2027,74 +1141,36 @@ export const heroBuilds = {
   },
   "Pocket": {
     "offense": [
+      "Extra Spirit",
+      "Mystic Regeneration",
+      "Mystic Expansion",
+      "Improved Spirit",
+      "Mystic Vulnerability",
+      "Mystic Slow",
+      "Torment Pulse",
+      "Alchemical Fire",
+      "Heroic Aura",
       "Mystic Reverb",
-      "Ethereal Shift",
-      "Spiritual Overflow",
-      "Frenzy",
-      "Scourge",
-      "Escalating Exposure",
-      "Echo Shard",
-      "Spellslinger",
-      "Boundless Spirit",
-      "Arctic Blast"
+      "Ethereal Shift"
     ],
     "defense": [
       {
         "items": [
-          "Inhibitor",
-          "Healbane"
-        ],
-        "vsThreat": "heal",
-        "label": "heal"
-      },
-      {
-        "items": [
-          "Witchmail",
-          "Spirit Shielding",
-          "Spirit Resilience"
-        ],
-        "vsThreat": "spirit",
-        "label": "spirit"
-      },
-      {
-        "items": [
-          "Battle Vest",
-          "Bullet Resilience",
-          "Return Fire"
-        ],
-        "vsThreat": "bullet",
-        "label": "bullet"
-      },
-      {
-        "items": [
-          "Unstoppable",
-          "Debuff Reducer",
-          "Reactive Barrier"
-        ],
-        "vsThreat": "control",
-        "label": "control"
-      },
-      {
-        "items": [
-          "Divine Barrier",
-          "Fortitude",
-          "Healing Nova"
+          "Fortitude"
         ],
         "vsThreat": "burst",
         "label": "burst"
       },
       {
         "items": [
-          "Cheat Death",
-          "Diviner's Kevlar",
-          "Phantom Strike",
-          "Infuser",
-          "Indomitable",
-          "Leech",
-          "Siphon Bullets",
-          "Healing Tempo",
-          "Spellbreaker",
-          "Spirit Lifesteal"
+          "Grit",
+          "Sprint Boots",
+          "Extra Health",
+          "Spirit Lifesteal",
+          "Trophy Collector",
+          "Guardian Ward",
+          "Veil Walker",
+          "Cheat Death"
         ],
         "vsThreat": "any",
         "label": "универсально"
@@ -2103,74 +1179,42 @@ export const heroBuilds = {
   },
   "Rat King": {
     "offense": [
-      "Mystic Reverb",
-      "Echo Shard",
-      "Spellslinger",
-      "Frenzy",
-      "Lucky Shot",
+      "Mystic Expansion",
+      "High-Velocity Rounds",
+      "Monster Rounds",
       "Long Range",
-      "Glass Cannon",
+      "Compress Cooldown",
+      "Fleetfoot",
       "Greater Expansion",
       "Sharpshooter",
-      "Magic Carpet"
+      "Hollow Point",
+      "Mystic Reverb",
+      "Echo Shard"
     ],
     "defense": [
       {
         "items": [
-          "Inhibitor",
-          "Healbane"
-        ],
-        "vsThreat": "heal",
-        "label": "heal"
-      },
-      {
-        "items": [
-          "Witchmail",
-          "Spirit Resilience",
-          "Spirit Shielding"
-        ],
-        "vsThreat": "spirit",
-        "label": "spirit"
-      },
-      {
-        "items": [
-          "Battle Vest",
-          "Return Fire",
-          "Bullet Resilience"
+          "Battle Vest"
         ],
         "vsThreat": "bullet",
         "label": "bullet"
       },
       {
         "items": [
-          "Debuff Reducer",
-          "Unstoppable",
-          "Reactive Barrier"
-        ],
-        "vsThreat": "control",
-        "label": "control"
-      },
-      {
-        "items": [
-          "Fortitude",
-          "Divine Barrier",
-          "Healing Nova"
+          "Fortitude"
         ],
         "vsThreat": "burst",
         "label": "burst"
       },
       {
         "items": [
-          "Siphon Bullets",
-          "Colossus",
-          "Diviner's Kevlar",
-          "Juggernaut",
-          "Trophy Collector",
-          "Vampiric Burst",
-          "Enduring Speed",
           "Extra Health",
-          "Cheat Death",
-          "Sprint Boots"
+          "Sprint Boots",
+          "Extra Regen",
+          "Trophy Collector",
+          "Enduring Speed",
+          "Warp Stone",
+          "Siphon Bullets"
         ],
         "vsThreat": "any",
         "label": "универсально"
@@ -2179,74 +1223,42 @@ export const heroBuilds = {
   },
   "Rem": {
     "offense": [
+      "Mystic Burst",
+      "Mystic Expansion",
+      "Extra Spirit",
+      "Weakening Headshot",
+      "Mystic Slow",
+      "Mystic Vulnerability",
+      "Torment Pulse",
+      "Hollow Point",
+      "Hunter's Aura",
       "Frenzy",
-      "Armor Piercer",
-      "Lucky Shot",
-      "Silencer",
-      "Spellslinger",
-      "Crippling Headshot",
-      "Mystic Reverb",
-      "Spirit Burn",
-      "Spiritual Overflow",
-      "Escalating Exposure"
+      "Armor Piercer"
     ],
     "defense": [
       {
         "items": [
-          "Inhibitor",
-          "Healbane"
+          "Inhibitor"
         ],
         "vsThreat": "heal",
         "label": "heal"
       },
       {
         "items": [
-          "Witchmail",
-          "Spirit Shielding",
-          "Spirit Resilience"
-        ],
-        "vsThreat": "spirit",
-        "label": "spirit"
-      },
-      {
-        "items": [
-          "Battle Vest",
-          "Bullet Resilience",
-          "Metal Skin"
-        ],
-        "vsThreat": "bullet",
-        "label": "bullet"
-      },
-      {
-        "items": [
-          "Unstoppable",
-          "Debuff Reducer",
-          "Reactive Barrier"
-        ],
-        "vsThreat": "control",
-        "label": "control"
-      },
-      {
-        "items": [
-          "Divine Barrier",
-          "Healing Nova",
-          "Healing Booster"
+          "Healing Booster",
+          "Healing Nova"
         ],
         "vsThreat": "burst",
         "label": "burst"
       },
       {
         "items": [
-          "Diviner's Kevlar",
-          "Cheat Death",
-          "Colossus",
-          "Infuser",
-          "Juggernaut",
-          "Indomitable",
-          "Healing Tempo",
-          "Phantom Strike",
-          "Spellbreaker",
-          "Vampiric Burst"
+          "Grit",
+          "Healing Rite",
+          "Sprint Boots",
+          "Spirit Lifesteal",
+          "Trophy Collector",
+          "Stamina Mastery"
         ],
         "vsThreat": "any",
         "label": "универсально"
@@ -2255,74 +1267,36 @@ export const heroBuilds = {
   },
   "Seven": {
     "offense": [
-      "Spirit Burn",
-      "Lightning Scroll",
-      "Mystic Reverb",
-      "Magic Carpet",
-      "Mercurial Magnum",
-      "Boundless Spirit",
+      "Mystic Expansion",
+      "Extra Charge",
+      "Extra Spirit",
       "Mystic Slow",
-      "Spiritual Overflow",
-      "Refresher",
-      "Transcendent Cooldown"
+      "Bullet Resist Shredder",
+      "Compress Cooldown",
+      "Greater Expansion",
+      "Superior Duration",
+      "Superior Cooldown",
+      "Spirit Burn",
+      "Lightning Scroll"
     ],
     "defense": [
       {
         "items": [
-          "Healbane",
-          "Inhibitor"
-        ],
-        "vsThreat": "heal",
-        "label": "heal"
-      },
-      {
-        "items": [
-          "Witchmail",
-          "Spirit Shielding",
-          "Spirit Resilience"
-        ],
-        "vsThreat": "spirit",
-        "label": "spirit"
-      },
-      {
-        "items": [
-          "Battle Vest",
-          "Bullet Resilience",
-          "Metal Skin"
-        ],
-        "vsThreat": "bullet",
-        "label": "bullet"
-      },
-      {
-        "items": [
-          "Unstoppable",
-          "Reactive Barrier",
-          "Debuff Reducer"
+          "Reactive Barrier"
         ],
         "vsThreat": "control",
         "label": "control"
       },
       {
         "items": [
-          "Divine Barrier",
-          "Fortitude",
-          "Healing Booster"
-        ],
-        "vsThreat": "burst",
-        "label": "burst"
-      },
-      {
-        "items": [
-          "Diviner's Kevlar",
-          "Indomitable",
-          "Infuser",
+          "Grit",
+          "Extra Stamina",
+          "Sprint Boots",
           "Trophy Collector",
           "Bullet Lifesteal",
-          "Leech",
-          "Juggernaut",
-          "Spellbreaker",
-          "Cheat Death",
-          "Grit"
+          "Majestic Leap",
+          "Stamina Mastery",
+          "Diviner's Kevlar"
         ],
         "vsThreat": "any",
         "label": "универсально"
@@ -2331,48 +1305,28 @@ export const heroBuilds = {
   },
   "Shiv": {
     "offense": [
+      "Mystic Burst",
+      "Mystic Expansion",
+      "Spirit Strike",
+      "Compress Cooldown",
+      "Mystic Vulnerability",
+      "Weakening Headshot",
+      "Greater Expansion",
+      "Torment Pulse",
+      "Superior Cooldown",
       "Ethereal Shift",
-      "Scourge",
-      "Spirit Burn",
-      "Mystic Reverb",
-      "Spellslinger",
-      "Frenzy",
-      "Armor Piercer",
-      "Crippling Headshot",
-      "Lucky Shot",
-      "Echo Shard"
+      "Scourge"
     ],
     "defense": [
       {
         "items": [
-          "Inhibitor",
-          "Healbane"
-        ],
-        "vsThreat": "heal",
-        "label": "heal"
-      },
-      {
-        "items": [
-          "Witchmail",
-          "Spirit Resilience",
-          "Spirit Shielding"
+          "Witchmail"
         ],
         "vsThreat": "spirit",
         "label": "spirit"
       },
       {
         "items": [
-          "Battle Vest",
-          "Bullet Resilience",
-          "Return Fire"
-        ],
-        "vsThreat": "bullet",
-        "label": "bullet"
-      },
-      {
-        "items": [
-          "Unstoppable",
-          "Debuff Reducer",
           "Dispel Magic"
         ],
         "vsThreat": "control",
@@ -2380,25 +1334,13 @@ export const heroBuilds = {
       },
       {
         "items": [
-          "Divine Barrier",
-          "Fortitude",
-          "Healing Booster"
-        ],
-        "vsThreat": "burst",
-        "label": "burst"
-      },
-      {
-        "items": [
-          "Diviner's Kevlar",
-          "Juggernaut",
-          "Phantom Strike",
-          "Colossus",
-          "Cheat Death",
-          "Healing Tempo",
-          "Infuser",
-          "Siphon Bullets",
-          "Indomitable",
-          "Spellbreaker"
+          "Sprint Boots",
+          "Grit",
+          "Melee Lifesteal",
+          "Guardian Ward",
+          "Bullet Lifesteal",
+          "Enduring Speed",
+          "Lifestrike"
         ],
         "vsThreat": "any",
         "label": "универсально"
@@ -2407,74 +1349,42 @@ export const heroBuilds = {
   },
   "Silver": {
     "offense": [
+      "Mystic Expansion",
+      "Restorative Shot",
+      "Mystic Burst",
+      "Duration Extender",
+      "Compress Cooldown",
+      "Bullet Resist Shredder",
+      "Greater Expansion",
+      "Blood Tribute",
+      "Superior Duration",
       "Silencer",
-      "Frenzy",
-      "Spellslinger",
-      "Ricochet",
-      "Glass Cannon",
-      "Lucky Shot",
-      "Scourge",
-      "Lightning Scroll",
-      "Transcendent Cooldown",
-      "Mystic Reverb"
+      "Frenzy"
     ],
     "defense": [
       {
         "items": [
-          "Inhibitor",
-          "Healbane"
-        ],
-        "vsThreat": "heal",
-        "label": "heal"
-      },
-      {
-        "items": [
-          "Witchmail",
-          "Spirit Resilience",
-          "Spirit Shielding"
+          "Spirit Resilience"
         ],
         "vsThreat": "spirit",
         "label": "spirit"
       },
       {
         "items": [
-          "Battle Vest",
-          "Bullet Resilience",
-          "Return Fire"
-        ],
-        "vsThreat": "bullet",
-        "label": "bullet"
-      },
-      {
-        "items": [
-          "Unstoppable",
-          "Debuff Reducer",
-          "Dispel Magic"
+          "Debuff Reducer"
         ],
         "vsThreat": "control",
         "label": "control"
       },
       {
         "items": [
-          "Divine Barrier",
-          "Fortitude",
-          "Healing Booster"
-        ],
-        "vsThreat": "burst",
-        "label": "burst"
-      },
-      {
-        "items": [
-          "Phantom Strike",
-          "Siphon Bullets",
-          "Diviner's Kevlar",
-          "Colossus",
-          "Healing Tempo",
-          "Juggernaut",
-          "Spellbreaker",
-          "Cheat Death",
-          "Indomitable",
-          "Leech"
+          "Sprint Boots",
+          "Melee Lifesteal",
+          "Grit",
+          "Enduring Speed",
+          "Trophy Collector",
+          "Warp Stone",
+          "Phantom Strike"
         ],
         "vsThreat": "any",
         "label": "универсально"
@@ -2483,74 +1393,36 @@ export const heroBuilds = {
   },
   "Sinclair": {
     "offense": [
+      "Mystic Burst",
+      "Extended Magazine",
+      "Close Quarters",
+      "Fleetfoot",
+      "Mystic Slow",
+      "Mystic Vulnerability",
+      "Hunter's Aura",
+      "Heroic Aura",
+      "Blood Tribute",
       "Spellslinger",
-      "Magic Carpet",
-      "Mystic Reverb",
-      "Frenzy",
-      "Spiritual Overflow",
-      "Scourge",
-      "Spirit Burn",
-      "Crippling Headshot",
-      "Mercurial Magnum",
-      "Lucky Shot"
+      "Magic Carpet"
     ],
     "defense": [
       {
         "items": [
-          "Inhibitor",
-          "Healbane"
-        ],
-        "vsThreat": "heal",
-        "label": "heal"
-      },
-      {
-        "items": [
-          "Witchmail",
-          "Spirit Resilience",
-          "Spirit Shielding"
-        ],
-        "vsThreat": "spirit",
-        "label": "spirit"
-      },
-      {
-        "items": [
-          "Battle Vest",
-          "Bullet Resilience",
-          "Return Fire"
-        ],
-        "vsThreat": "bullet",
-        "label": "bullet"
-      },
-      {
-        "items": [
-          "Unstoppable",
-          "Reactive Barrier",
-          "Debuff Reducer"
-        ],
-        "vsThreat": "control",
-        "label": "control"
-      },
-      {
-        "items": [
-          "Divine Barrier",
-          "Fortitude",
-          "Healing Nova"
+          "Fortitude"
         ],
         "vsThreat": "burst",
         "label": "burst"
       },
       {
         "items": [
-          "Cheat Death",
-          "Colossus",
-          "Diviner's Kevlar",
-          "Healing Tempo",
-          "Phantom Strike",
-          "Juggernaut",
-          "Indomitable",
-          "Infuser",
-          "Leech",
-          "Spellbreaker"
+          "Grit",
+          "Extra Health",
+          "Extra Stamina",
+          "Spirit Lifesteal",
+          "Trophy Collector",
+          "Enchanter's Emblem",
+          "Veil Walker",
+          "Cheat Death"
         ],
         "vsThreat": "any",
         "label": "универсально"
@@ -2560,73 +1432,35 @@ export const heroBuilds = {
   "Solomon": {
     "offense": [
       "Extra Charge",
+      "Mystic Burst",
+      "Mystic Regeneration",
+      "Mystic Vulnerability",
+      "Mystic Slow",
+      "Suppressor",
+      "Greater Expansion",
+      "Radiant Regeneration",
+      "Torment Pulse",
       "Mystic Reverb",
-      "Magic Carpet",
-      "Scourge",
-      "Silencer",
-      "Spirit Burn",
-      "Ethereal Shift",
-      "Escalating Exposure",
-      "Lightning Scroll",
-      "Spiritual Overflow"
+      "Magic Carpet"
     ],
     "defense": [
       {
         "items": [
-          "Healbane",
-          "Inhibitor"
-        ],
-        "vsThreat": "heal",
-        "label": "heal"
-      },
-      {
-        "items": [
-          "Witchmail",
-          "Spirit Resilience",
-          "Spirit Shielding"
+          "Witchmail"
         ],
         "vsThreat": "spirit",
         "label": "spirit"
       },
       {
         "items": [
-          "Bullet Resilience",
-          "Battle Vest",
-          "Return Fire"
-        ],
-        "vsThreat": "bullet",
-        "label": "bullet"
-      },
-      {
-        "items": [
-          "Unstoppable",
-          "Debuff Reducer",
-          "Reactive Barrier"
-        ],
-        "vsThreat": "control",
-        "label": "control"
-      },
-      {
-        "items": [
-          "Divine Barrier",
-          "Fortitude",
-          "Healing Nova"
-        ],
-        "vsThreat": "burst",
-        "label": "burst"
-      },
-      {
-        "items": [
-          "Diviner's Kevlar",
-          "Infuser",
-          "Cheat Death",
+          "Sprint Boots",
+          "Extra Stamina",
+          "Grit",
           "Restorative Locket",
-          "Leech",
           "Spirit Lifesteal",
-          "Siphon Bullets",
-          "Phantom Strike",
           "Enchanter's Emblem",
-          "Healing Tempo"
+          "Stamina Mastery",
+          "Veil Walker"
         ],
         "vsThreat": "any",
         "label": "универсально"
@@ -2635,74 +1469,36 @@ export const heroBuilds = {
   },
   "The Doorman": {
     "offense": [
+      "Extra Spirit",
+      "Mystic Burst",
+      "Extra Charge",
+      "Weakening Headshot",
+      "Mystic Vulnerability",
+      "Quicksilver Reload",
+      "Hunter's Aura",
+      "Blood Tribute",
+      "Heroic Aura",
       "Magic Carpet",
-      "Silencer",
-      "Frenzy",
-      "Mystic Reverb",
-      "Armor Piercer",
-      "Spellslinger",
-      "Scourge",
-      "Spirit Burn",
-      "Escalating Exposure",
-      "Spiritual Overflow"
+      "Silencer"
     ],
     "defense": [
       {
         "items": [
-          "Inhibitor",
-          "Healbane"
-        ],
-        "vsThreat": "heal",
-        "label": "heal"
-      },
-      {
-        "items": [
-          "Witchmail",
-          "Spirit Shielding",
-          "Spirit Resilience"
-        ],
-        "vsThreat": "spirit",
-        "label": "spirit"
-      },
-      {
-        "items": [
-          "Battle Vest",
-          "Bullet Resilience",
-          "Return Fire"
-        ],
-        "vsThreat": "bullet",
-        "label": "bullet"
-      },
-      {
-        "items": [
-          "Unstoppable",
-          "Reactive Barrier",
-          "Debuff Reducer"
+          "Reactive Barrier"
         ],
         "vsThreat": "control",
         "label": "control"
       },
       {
         "items": [
-          "Divine Barrier",
-          "Fortitude",
-          "Healing Nova"
-        ],
-        "vsThreat": "burst",
-        "label": "burst"
-      },
-      {
-        "items": [
-          "Diviner's Kevlar",
-          "Siphon Bullets",
-          "Colossus",
-          "Indomitable",
-          "Juggernaut",
-          "Infuser",
-          "Healing Tempo",
-          "Spellbreaker",
-          "Phantom Strike",
-          "Cheat Death"
+          "Grit",
+          "Extra Health",
+          "Sprint Boots",
+          "Spirit Lifesteal",
+          "Trophy Collector",
+          "Majestic Leap",
+          "Rescue Beam",
+          "Diviner's Kevlar"
         ],
         "vsThreat": "any",
         "label": "универсально"
@@ -2711,74 +1507,48 @@ export const heroBuilds = {
   },
   "Venator": {
     "offense": [
+      "Mystic Expansion",
+      "Extra Charge",
+      "Rapid Rounds",
+      "Fleetfoot",
+      "Swift Striker",
+      "Weakening Headshot",
+      "Hunter's Aura",
+      "Shadow Weave",
+      "Berserker",
       "Frenzy",
-      "Glass Cannon",
-      "Lucky Shot",
-      "Scourge",
-      "Silencer",
-      "Ethereal Shift",
-      "Spellslinger",
-      "Lightning Scroll",
-      "Armor Piercer",
-      "Echo Shard"
+      "Glass Cannon"
     ],
     "defense": [
       {
         "items": [
-          "Inhibitor",
-          "Healbane"
-        ],
-        "vsThreat": "heal",
-        "label": "heal"
-      },
-      {
-        "items": [
-          "Witchmail",
-          "Spirit Resilience",
-          "Spirit Shielding"
+          "Spirit Resilience"
         ],
         "vsThreat": "spirit",
         "label": "spirit"
       },
       {
         "items": [
-          "Battle Vest",
-          "Bullet Resilience",
-          "Return Fire"
-        ],
-        "vsThreat": "bullet",
-        "label": "bullet"
-      },
-      {
-        "items": [
-          "Unstoppable",
-          "Debuff Reducer",
-          "Dispel Magic"
+          "Debuff Reducer"
         ],
         "vsThreat": "control",
         "label": "control"
       },
       {
         "items": [
-          "Divine Barrier",
-          "Healing Booster",
-          "Fortitude"
+          "Healing Booster"
         ],
         "vsThreat": "burst",
         "label": "burst"
       },
       {
         "items": [
-          "Healing Tempo",
-          "Siphon Bullets",
-          "Phantom Strike",
-          "Colossus",
-          "Cheat Death",
-          "Diviner's Kevlar",
-          "Spellbreaker",
-          "Indomitable",
-          "Vampiric Burst",
-          "Juggernaut"
+          "Sprint Boots",
+          "Extra Health",
+          "Grit",
+          "Enduring Speed",
+          "Majestic Leap",
+          "Healing Tempo"
         ],
         "vsThreat": "any",
         "label": "универсально"
@@ -2787,74 +1557,42 @@ export const heroBuilds = {
   },
   "Victor": {
     "offense": [
+      "Mystic Expansion",
+      "Extra Spirit",
+      "Extra Charge",
+      "Fleetfoot",
+      "Compress Cooldown",
+      "Mystic Slow",
+      "Greater Expansion",
+      "Superior Cooldown",
+      "Torment Pulse",
       "Spirit Burn",
-      "Scourge",
-      "Ethereal Shift",
-      "Mystic Reverb",
-      "Refresher",
-      "Frenzy",
-      "Spellslinger",
-      "Lightning Scroll",
-      "Boundless Spirit",
-      "Arctic Blast"
+      "Scourge"
     ],
     "defense": [
       {
         "items": [
-          "Inhibitor",
-          "Healbane"
-        ],
-        "vsThreat": "heal",
-        "label": "heal"
-      },
-      {
-        "items": [
-          "Witchmail",
-          "Spirit Resilience",
-          "Spirit Shielding"
+          "Witchmail"
         ],
         "vsThreat": "spirit",
         "label": "spirit"
       },
       {
         "items": [
-          "Battle Vest",
-          "Bullet Resilience",
-          "Return Fire"
-        ],
-        "vsThreat": "bullet",
-        "label": "bullet"
-      },
-      {
-        "items": [
-          "Unstoppable",
-          "Debuff Reducer",
-          "Reactive Barrier"
-        ],
-        "vsThreat": "control",
-        "label": "control"
-      },
-      {
-        "items": [
-          "Divine Barrier",
-          "Healing Booster",
-          "Healing Nova"
+          "Healing Booster"
         ],
         "vsThreat": "burst",
         "label": "burst"
       },
       {
         "items": [
-          "Phantom Strike",
-          "Juggernaut",
-          "Cheat Death",
-          "Indomitable",
-          "Healing Tempo",
-          "Spellbreaker",
-          "Siphon Bullets",
-          "Diviner's Kevlar",
+          "Sprint Boots",
+          "Grit",
+          "Melee Lifesteal",
+          "Trophy Collector",
+          "Enduring Speed",
           "Warp Stone",
-          "Plated Armor"
+          "Stamina Mastery"
         ],
         "vsThreat": "any",
         "label": "универсально"
@@ -2863,74 +1601,42 @@ export const heroBuilds = {
   },
   "Vindicta": {
     "offense": [
+      "Extended Magazine",
+      "High-Velocity Rounds",
+      "Rapid Rounds",
+      "Weakening Headshot",
+      "Titanic Magazine",
+      "Duration Extender",
+      "Blood Tribute",
+      "Heroic Aura",
+      "Superior Duration",
       "Lucky Shot",
-      "Crippling Headshot",
-      "Frenzy",
-      "Spirit Burn",
-      "Silencer",
-      "Spellslinger",
-      "Spiritual Overflow",
-      "Glass Cannon",
-      "Scourge",
-      "Armor Piercer"
+      "Crippling Headshot"
     ],
     "defense": [
       {
         "items": [
-          "Inhibitor",
-          "Healbane"
-        ],
-        "vsThreat": "heal",
-        "label": "heal"
-      },
-      {
-        "items": [
-          "Witchmail",
-          "Spirit Shielding",
-          "Spirit Resilience"
-        ],
-        "vsThreat": "spirit",
-        "label": "spirit"
-      },
-      {
-        "items": [
-          "Battle Vest",
-          "Bullet Resilience",
-          "Metal Skin"
-        ],
-        "vsThreat": "bullet",
-        "label": "bullet"
-      },
-      {
-        "items": [
-          "Unstoppable",
-          "Debuff Reducer",
-          "Reactive Barrier"
+          "Debuff Reducer"
         ],
         "vsThreat": "control",
         "label": "control"
       },
       {
         "items": [
-          "Divine Barrier",
-          "Fortitude",
-          "Healing Booster"
+          "Fortitude"
         ],
         "vsThreat": "burst",
         "label": "burst"
       },
       {
         "items": [
-          "Indomitable",
-          "Cheat Death",
-          "Vampiric Burst",
-          "Siphon Bullets",
-          "Juggernaut",
-          "Leech",
-          "Diviner's Kevlar",
-          "Spellbreaker",
-          "Healing Tempo",
-          "Grit"
+          "Grit",
+          "Sprint Boots",
+          "Extra Health",
+          "Spirit Lifesteal",
+          "Bullet Lifesteal",
+          "Counterspell",
+          "Indomitable"
         ],
         "vsThreat": "any",
         "label": "универсально"
@@ -2939,74 +1645,30 @@ export const heroBuilds = {
   },
   "Violet": {
     "offense": [
+      "Mystic Burst",
+      "High-Velocity Rounds",
+      "Extra Spirit",
+      "Mystic Vulnerability",
+      "Duration Extender",
+      "Compress Cooldown",
+      "Blood Tribute",
+      "Torment Pulse",
+      "Superior Duration",
       "Mystic Reverb",
-      "Spirit Burn",
-      "Ethereal Shift",
-      "Escalating Exposure",
-      "Scourge",
-      "Silencer",
-      "Frenzy",
-      "Mercurial Magnum",
-      "Lucky Shot",
-      "Spellslinger"
+      "Spirit Burn"
     ],
     "defense": [
       {
         "items": [
-          "Inhibitor",
-          "Healbane"
-        ],
-        "vsThreat": "heal",
-        "label": "heal"
-      },
-      {
-        "items": [
-          "Witchmail",
-          "Spirit Shielding",
-          "Spirit Resilience"
-        ],
-        "vsThreat": "spirit",
-        "label": "spirit"
-      },
-      {
-        "items": [
-          "Battle Vest",
-          "Bullet Resilience",
-          "Metal Skin"
-        ],
-        "vsThreat": "bullet",
-        "label": "bullet"
-      },
-      {
-        "items": [
-          "Debuff Reducer",
-          "Unstoppable",
-          "Reactive Barrier"
-        ],
-        "vsThreat": "control",
-        "label": "control"
-      },
-      {
-        "items": [
-          "Divine Barrier",
-          "Fortitude",
-          "Healing Nova"
-        ],
-        "vsThreat": "burst",
-        "label": "burst"
-      },
-      {
-        "items": [
-          "Diviner's Kevlar",
-          "Cheat Death",
-          "Indomitable",
-          "Phantom Strike",
-          "Infuser",
-          "Juggernaut",
-          "Spellbreaker",
-          "Leech",
-          "Siphon Bullets",
-          "Healing Tempo"
+          "Sprint Boots",
+          "Grit",
+          "Extra Stamina",
+          "Enchanter's Emblem",
+          "Bullet Lifesteal",
+          "Spirit Lifesteal",
+          "Veil Walker",
+          "Stamina Mastery",
+          "Diviner's Kevlar"
         ],
         "vsThreat": "any",
         "label": "универсально"
@@ -3015,74 +1677,42 @@ export const heroBuilds = {
   },
   "Viscous": {
     "offense": [
+      "Close Quarters",
+      "Spirit Strike",
+      "Extra Charge",
+      "Melee Charge",
+      "Stalker",
+      "Weakening Headshot",
+      "Berserker",
+      "Hunter's Aura",
+      "Point Blank",
       "Spellslinger",
-      "Silencer",
-      "Frenzy",
-      "Mystic Reverb",
-      "Crippling Headshot",
-      "Scourge",
-      "Lightning Scroll",
-      "Lucky Shot",
-      "Spirit Burn",
-      "Escalating Exposure"
+      "Silencer"
     ],
     "defense": [
       {
         "items": [
-          "Inhibitor",
-          "Healbane"
-        ],
-        "vsThreat": "heal",
-        "label": "heal"
-      },
-      {
-        "items": [
-          "Witchmail",
-          "Spirit Resilience",
-          "Spirit Shielding"
+          "Witchmail"
         ],
         "vsThreat": "spirit",
         "label": "spirit"
       },
       {
         "items": [
-          "Battle Vest",
-          "Bullet Resilience",
-          "Return Fire"
-        ],
-        "vsThreat": "bullet",
-        "label": "bullet"
-      },
-      {
-        "items": [
-          "Unstoppable",
-          "Debuff Reducer",
-          "Reactive Barrier"
+          "Debuff Reducer"
         ],
         "vsThreat": "control",
         "label": "control"
       },
       {
         "items": [
-          "Divine Barrier",
-          "Fortitude",
-          "Healing Booster"
-        ],
-        "vsThreat": "burst",
-        "label": "burst"
-      },
-      {
-        "items": [
-          "Colossus",
-          "Diviner's Kevlar",
-          "Phantom Strike",
-          "Siphon Bullets",
-          "Juggernaut",
-          "Healing Tempo",
-          "Spellbreaker",
-          "Indomitable",
-          "Cheat Death",
-          "Infuser"
+          "Melee Lifesteal",
+          "Grit",
+          "Extra Health",
+          "Spirit Lifesteal",
+          "Enchanter's Emblem",
+          "Lifestrike",
+          "Stamina Mastery"
         ],
         "vsThreat": "any",
         "label": "универсально"
@@ -3091,74 +1721,48 @@ export const heroBuilds = {
   },
   "Vyper": {
     "offense": [
+      "High-Velocity Rounds",
+      "Close Quarters",
+      "Rapid Rounds",
+      "Weakening Headshot",
+      "Fleetfoot",
+      "Split Shot",
+      "Blood Tribute",
+      "Berserker",
+      "Hunter's Aura",
       "Frenzy",
-      "Spellslinger",
-      "Silencer",
-      "Lucky Shot",
-      "Glass Cannon",
-      "Spiritual Overflow",
-      "Crippling Headshot",
-      "Armor Piercer",
-      "Ricochet",
-      "Mystic Reverb"
+      "Spellslinger"
     ],
     "defense": [
       {
         "items": [
-          "Inhibitor",
-          "Healbane"
-        ],
-        "vsThreat": "heal",
-        "label": "heal"
-      },
-      {
-        "items": [
-          "Witchmail",
-          "Spirit Resilience",
-          "Spirit Shielding"
-        ],
-        "vsThreat": "spirit",
-        "label": "spirit"
-      },
-      {
-        "items": [
-          "Battle Vest",
-          "Bullet Resilience",
-          "Return Fire"
+          "Battle Vest"
         ],
         "vsThreat": "bullet",
         "label": "bullet"
       },
       {
         "items": [
-          "Unstoppable",
-          "Debuff Reducer",
-          "Dispel Magic"
+          "Debuff Reducer"
         ],
         "vsThreat": "control",
         "label": "control"
       },
       {
         "items": [
-          "Divine Barrier",
-          "Fortitude",
-          "Healing Booster"
+          "Fortitude"
         ],
         "vsThreat": "burst",
         "label": "burst"
       },
       {
         "items": [
-          "Healing Tempo",
-          "Cheat Death",
-          "Siphon Bullets",
-          "Indomitable",
-          "Spellbreaker",
-          "Vampiric Burst",
-          "Leech",
+          "Sprint Boots",
+          "Grit",
+          "Extra Stamina",
           "Spirit Lifesteal",
-          "Colossus",
-          "Juggernaut"
+          "Veil Walker",
+          "Healing Tempo"
         ],
         "vsThreat": "any",
         "label": "универсально"
@@ -3167,74 +1771,48 @@ export const heroBuilds = {
   },
   "Warden": {
     "offense": [
+      "Rapid Rounds",
+      "Extra Spirit",
+      "Extended Magazine",
+      "Mystic Vulnerability",
+      "Weakening Headshot",
+      "Improved Spirit",
+      "Blood Tribute",
+      "Toxic Bullets",
+      "Weighted Shots",
       "Escalating Exposure",
-      "Frenzy",
-      "Silencer",
-      "Crippling Headshot",
-      "Lucky Shot",
-      "Boundless Spirit",
-      "Spellslinger",
-      "Armor Piercer",
-      "Spiritual Overflow",
-      "Mystic Vulnerability"
+      "Frenzy"
     ],
     "defense": [
       {
         "items": [
-          "Inhibitor",
-          "Healbane"
-        ],
-        "vsThreat": "heal",
-        "label": "heal"
-      },
-      {
-        "items": [
-          "Witchmail",
-          "Spirit Resilience",
-          "Spirit Shielding"
+          "Spirit Resilience"
         ],
         "vsThreat": "spirit",
         "label": "spirit"
       },
       {
         "items": [
-          "Battle Vest",
-          "Bullet Resilience",
-          "Return Fire"
+          "Battle Vest"
         ],
         "vsThreat": "bullet",
         "label": "bullet"
       },
       {
         "items": [
-          "Unstoppable",
-          "Debuff Reducer",
-          "Dispel Magic"
-        ],
-        "vsThreat": "control",
-        "label": "control"
-      },
-      {
-        "items": [
-          "Divine Barrier",
-          "Fortitude",
-          "Healing Booster"
+          "Fortitude"
         ],
         "vsThreat": "burst",
         "label": "burst"
       },
       {
         "items": [
-          "Diviner's Kevlar",
-          "Siphon Bullets",
-          "Colossus",
-          "Healing Tempo",
-          "Juggernaut",
+          "Sprint Boots",
+          "Extra Health",
+          "Extra Regen",
           "Spirit Lifesteal",
-          "Leech",
-          "Phantom Strike",
-          "Spellbreaker",
-          "Vampiric Burst"
+          "Enduring Speed",
+          "Diviner's Kevlar"
         ],
         "vsThreat": "any",
         "label": "универсально"
@@ -3243,47 +1821,21 @@ export const heroBuilds = {
   },
   "Wraith": {
     "offense": [
+      "Extra Spirit",
+      "Rapid Rounds",
+      "Monster Rounds",
+      "Spirit Shredder",
+      "Weakening Headshot",
+      "Fleetfoot",
+      "Spirit Rend",
+      "Blood Tribute",
+      "Toxic Bullets",
       "Spellslinger",
-      "Silencer",
-      "Frenzy",
-      "Escalating Exposure",
-      "Crippling Headshot",
-      "Lucky Shot",
-      "Spiritual Overflow",
-      "Ethereal Shift",
-      "Lightning Scroll",
-      "Mystic Reverb"
+      "Silencer"
     ],
     "defense": [
       {
         "items": [
-          "Inhibitor",
-          "Healbane"
-        ],
-        "vsThreat": "heal",
-        "label": "heal"
-      },
-      {
-        "items": [
-          "Witchmail",
-          "Spirit Shielding",
-          "Spirit Resilience"
-        ],
-        "vsThreat": "spirit",
-        "label": "spirit"
-      },
-      {
-        "items": [
-          "Battle Vest",
-          "Bullet Resilience",
-          "Metal Skin"
-        ],
-        "vsThreat": "bullet",
-        "label": "bullet"
-      },
-      {
-        "items": [
-          "Unstoppable",
           "Debuff Reducer",
           "Dispel Magic"
         ],
@@ -3292,25 +1844,19 @@ export const heroBuilds = {
       },
       {
         "items": [
-          "Divine Barrier",
-          "Fortitude",
-          "Healing Booster"
+          "Fortitude"
         ],
         "vsThreat": "burst",
         "label": "burst"
       },
       {
         "items": [
-          "Cheat Death",
-          "Siphon Bullets",
-          "Healing Tempo",
-          "Indomitable",
-          "Juggernaut",
-          "Diviner's Kevlar",
-          "Spellbreaker",
-          "Colossus",
-          "Leech",
-          "Infuser"
+          "Grit",
+          "Sprint Boots",
+          "Extra Health",
+          "Spirit Lifesteal",
+          "Enchanter's Emblem",
+          "Cheat Death"
         ],
         "vsThreat": "any",
         "label": "универсально"
@@ -3319,74 +1865,36 @@ export const heroBuilds = {
   },
   "Yamato": {
     "offense": [
+      "Mystic Burst",
+      "Spirit Strike",
+      "Extra Spirit",
+      "Melee Charge",
+      "Mystic Vulnerability",
+      "Bullet Resist Shredder",
+      "Hollow Point",
+      "Heroic Aura",
+      "Berserker",
       "Frenzy",
-      "Refresher",
-      "Lucky Shot",
-      "Spirit Burn",
-      "Echo Shard",
-      "Silencer",
-      "Escalating Exposure",
-      "Mystic Reverb",
-      "Scourge",
-      "Armor Piercer"
+      "Refresher"
     ],
     "defense": [
       {
         "items": [
-          "Inhibitor",
-          "Healbane"
-        ],
-        "vsThreat": "heal",
-        "label": "heal"
-      },
-      {
-        "items": [
-          "Witchmail",
-          "Spirit Resilience",
-          "Spirit Shielding"
-        ],
-        "vsThreat": "spirit",
-        "label": "spirit"
-      },
-      {
-        "items": [
-          "Battle Vest",
-          "Bullet Resilience",
-          "Return Fire"
-        ],
-        "vsThreat": "bullet",
-        "label": "bullet"
-      },
-      {
-        "items": [
-          "Unstoppable",
-          "Debuff Reducer",
-          "Dispel Magic"
+          "Debuff Reducer"
         ],
         "vsThreat": "control",
         "label": "control"
       },
       {
         "items": [
-          "Divine Barrier",
-          "Fortitude",
-          "Healing Booster"
-        ],
-        "vsThreat": "burst",
-        "label": "burst"
-      },
-      {
-        "items": [
-          "Diviner's Kevlar",
-          "Siphon Bullets",
-          "Colossus",
-          "Juggernaut",
-          "Spellbreaker",
-          "Healing Tempo",
+          "Sprint Boots",
+          "Grit",
+          "Melee Lifesteal",
           "Bullet Lifesteal",
-          "Indomitable",
-          "Phantom Strike",
-          "Vampiric Burst"
+          "Trophy Collector",
+          "Veil Walker",
+          "Lifestrike",
+          "Diviner's Kevlar"
         ],
         "vsThreat": "any",
         "label": "универсально"

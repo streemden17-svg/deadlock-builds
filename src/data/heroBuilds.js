@@ -1,5 +1,5 @@
 // АВТОМАТИЧЕСКИ СГЕНЕРИРОВАНО 2026-12-13
-// На основе статистики Deadlock API. Не редактируйте вручную — запустите update-builds.js.
+// Данные: Deadlock API. Не редактировать вручную — запустите update-builds.js.
 
 export const heroRoles = {
   "Abrams": "Tank",
@@ -49,189 +49,1447 @@ export const heroRoles = {
 };
 
 export const heroBuilds = {
+  "Abrams": {
+    "offense": [
+      "Scourge",
+      "Magic Carpet",
+      "Glass Cannon",
+      "Echo Shard",
+      "Crippling Headshot",
+      "Escalating Exposure",
+      "Silencer",
+      "Transcendent Cooldown",
+      "Ethereal Shift",
+      "Spirit Burn"
+    ],
+    "defense": [
+      {
+        "items": [
+          "Inhibitor",
+          "Healbane"
+        ],
+        "vsThreat": "heal",
+        "label": "heal"
+      },
+      {
+        "items": [
+          "Witchmail",
+          "Spirit Resilience",
+          "Spirit Shielding"
+        ],
+        "vsThreat": "spirit",
+        "label": "spirit"
+      },
+      {
+        "items": [
+          "Battle Vest",
+          "Bullet Resilience",
+          "Return Fire"
+        ],
+        "vsThreat": "bullet",
+        "label": "bullet"
+      },
+      {
+        "items": [
+          "Unstoppable",
+          "Debuff Reducer",
+          "Dispel Magic"
+        ],
+        "vsThreat": "control",
+        "label": "control"
+      },
+      {
+        "items": [
+          "Divine Barrier",
+          "Healing Booster",
+          "Fortitude"
+        ],
+        "vsThreat": "burst",
+        "label": "burst"
+      },
+      {
+        "items": [
+          "Colossus",
+          "Diviner's Kevlar",
+          "Juggernaut",
+          "Healing Tempo",
+          "Phantom Strike",
+          "Indomitable",
+          "Spellbreaker",
+          "Cheat Death",
+          "Infuser",
+          "Plated Armor"
+        ],
+        "vsThreat": "any",
+        "label": "универсально"
+      }
+    ]
+  },
+  "Apollo": {
+    "offense": [
+      "Lucky Shot",
+      "Glass Cannon",
+      "Frenzy",
+      "Silencer",
+      "Mystic Reverb",
+      "Spellslinger",
+      "Echo Shard",
+      "Spirit Burn",
+      "Scourge",
+      "Ethereal Shift"
+    ],
+    "defense": [
+      {
+        "items": [
+          "Healbane",
+          "Inhibitor"
+        ],
+        "vsThreat": "heal",
+        "label": "heal"
+      },
+      {
+        "items": [
+          "Witchmail",
+          "Spirit Resilience",
+          "Spirit Shielding"
+        ],
+        "vsThreat": "spirit",
+        "label": "spirit"
+      },
+      {
+        "items": [
+          "Battle Vest",
+          "Bullet Resilience",
+          "Return Fire"
+        ],
+        "vsThreat": "bullet",
+        "label": "bullet"
+      },
+      {
+        "items": [
+          "Unstoppable",
+          "Dispel Magic",
+          "Reactive Barrier"
+        ],
+        "vsThreat": "control",
+        "label": "control"
+      },
+      {
+        "items": [
+          "Divine Barrier",
+          "Fortitude",
+          "Healing Booster"
+        ],
+        "vsThreat": "burst",
+        "label": "burst"
+      },
+      {
+        "items": [
+          "Colossus",
+          "Diviner's Kevlar",
+          "Phantom Strike",
+          "Indomitable",
+          "Siphon Bullets",
+          "Cheat Death",
+          "Healing Tempo",
+          "Juggernaut",
+          "Spellbreaker",
+          "Infuser"
+        ],
+        "vsThreat": "any",
+        "label": "универсально"
+      }
+    ]
+  },
+  "Baba": {
+    "offense": [
+      "Scourge",
+      "Escalating Exposure",
+      "Spirit Burn",
+      "Alchemical Fire",
+      "Boundless Spirit",
+      "Greater Expansion",
+      "Torment Pulse",
+      "Superior Duration",
+      "Transcendent Cooldown",
+      "Duration Extender"
+    ],
+    "defense": [
+      {
+        "items": [
+          "Healbane",
+          "Inhibitor"
+        ],
+        "vsThreat": "heal",
+        "label": "heal"
+      },
+      {
+        "items": [
+          "Witchmail",
+          "Spirit Shielding",
+          "Spirit Resilience"
+        ],
+        "vsThreat": "spirit",
+        "label": "spirit"
+      },
+      {
+        "items": [
+          "Bullet Resilience",
+          "Battle Vest",
+          "Metal Skin"
+        ],
+        "vsThreat": "bullet",
+        "label": "bullet"
+      },
+      {
+        "items": [
+          "Debuff Reducer",
+          "Unstoppable",
+          "Reactive Barrier"
+        ],
+        "vsThreat": "control",
+        "label": "control"
+      },
+      {
+        "items": [
+          "Divine Barrier",
+          "Healing Nova",
+          "Fortitude"
+        ],
+        "vsThreat": "burst",
+        "label": "burst"
+      },
+      {
+        "items": [
+          "Weapon Shielding",
+          "Diviner's Kevlar",
+          "Indomitable",
+          "Colossus",
+          "Infuser",
+          "Juggernaut",
+          "Spellbreaker",
+          "Plated Armor",
+          "Grit",
+          "Phantom Strike"
+        ],
+        "vsThreat": "any",
+        "label": "универсально"
+      }
+    ]
+  },
+  "Bebop": {
+    "offense": [
+      "Spellslinger",
+      "Magic Carpet",
+      "Frenzy",
+      "Mystic Reverb",
+      "Silencer",
+      "Spirit Burn",
+      "Lucky Shot",
+      "Crippling Headshot",
+      "Escalating Exposure",
+      "Arctic Blast"
+    ],
+    "defense": [
+      {
+        "items": [
+          "Inhibitor",
+          "Healbane"
+        ],
+        "vsThreat": "heal",
+        "label": "heal"
+      },
+      {
+        "items": [
+          "Witchmail",
+          "Spirit Resilience",
+          "Spirit Shielding"
+        ],
+        "vsThreat": "spirit",
+        "label": "spirit"
+      },
+      {
+        "items": [
+          "Battle Vest",
+          "Bullet Resilience",
+          "Return Fire"
+        ],
+        "vsThreat": "bullet",
+        "label": "bullet"
+      },
+      {
+        "items": [
+          "Unstoppable",
+          "Debuff Reducer",
+          "Reactive Barrier"
+        ],
+        "vsThreat": "control",
+        "label": "control"
+      },
+      {
+        "items": [
+          "Divine Barrier",
+          "Fortitude",
+          "Healing Booster"
+        ],
+        "vsThreat": "burst",
+        "label": "burst"
+      },
+      {
+        "items": [
+          "Colossus",
+          "Phantom Strike",
+          "Siphon Bullets",
+          "Diviner's Kevlar",
+          "Cheat Death",
+          "Healing Tempo",
+          "Infuser",
+          "Vampiric Burst",
+          "Juggernaut",
+          "Leech"
+        ],
+        "vsThreat": "any",
+        "label": "универсально"
+      }
+    ]
+  },
+  "Billy": {
+    "offense": [
+      "Frenzy",
+      "Silencer",
+      "Spellslinger",
+      "Scourge",
+      "Echo Shard",
+      "Lucky Shot",
+      "Mystic Reverb",
+      "Glass Cannon",
+      "Escalating Exposure",
+      "Mercurial Magnum"
+    ],
+    "defense": [
+      {
+        "items": [
+          "Inhibitor",
+          "Healbane"
+        ],
+        "vsThreat": "heal",
+        "label": "heal"
+      },
+      {
+        "items": [
+          "Witchmail",
+          "Spirit Resilience",
+          "Spirit Shielding"
+        ],
+        "vsThreat": "spirit",
+        "label": "spirit"
+      },
+      {
+        "items": [
+          "Battle Vest",
+          "Bullet Resilience",
+          "Return Fire"
+        ],
+        "vsThreat": "bullet",
+        "label": "bullet"
+      },
+      {
+        "items": [
+          "Unstoppable",
+          "Debuff Reducer",
+          "Reactive Barrier"
+        ],
+        "vsThreat": "control",
+        "label": "control"
+      },
+      {
+        "items": [
+          "Divine Barrier",
+          "Fortitude",
+          "Healing Booster"
+        ],
+        "vsThreat": "burst",
+        "label": "burst"
+      },
+      {
+        "items": [
+          "Phantom Strike",
+          "Colossus",
+          "Siphon Bullets",
+          "Juggernaut",
+          "Diviner's Kevlar",
+          "Indomitable",
+          "Spellbreaker",
+          "Cheat Death",
+          "Healing Tempo",
+          "Plated Armor"
+        ],
+        "vsThreat": "any",
+        "label": "универсально"
+      }
+    ]
+  },
+  "Calico": {
+    "offense": [
+      "Frenzy",
+      "Silencer",
+      "Spellslinger",
+      "Armor Piercer",
+      "Lucky Shot",
+      "Crippling Headshot",
+      "Ethereal Shift",
+      "Spirit Burn",
+      "Spiritual Overflow",
+      "Scourge"
+    ],
+    "defense": [
+      {
+        "items": [
+          "Inhibitor",
+          "Healbane"
+        ],
+        "vsThreat": "heal",
+        "label": "heal"
+      },
+      {
+        "items": [
+          "Witchmail",
+          "Spirit Resilience",
+          "Spirit Shielding"
+        ],
+        "vsThreat": "spirit",
+        "label": "spirit"
+      },
+      {
+        "items": [
+          "Battle Vest",
+          "Bullet Resilience",
+          "Return Fire"
+        ],
+        "vsThreat": "bullet",
+        "label": "bullet"
+      },
+      {
+        "items": [
+          "Unstoppable",
+          "Debuff Reducer",
+          "Reactive Barrier"
+        ],
+        "vsThreat": "control",
+        "label": "control"
+      },
+      {
+        "items": [
+          "Divine Barrier",
+          "Fortitude",
+          "Healing Booster"
+        ],
+        "vsThreat": "burst",
+        "label": "burst"
+      },
+      {
+        "items": [
+          "Diviner's Kevlar",
+          "Healing Tempo",
+          "Colossus",
+          "Cheat Death",
+          "Indomitable",
+          "Infuser",
+          "Juggernaut",
+          "Phantom Strike",
+          "Spellbreaker",
+          "Siphon Bullets"
+        ],
+        "vsThreat": "any",
+        "label": "универсально"
+      }
+    ]
+  },
+  "Celeste": {
+    "offense": [
+      "Ethereal Shift",
+      "Spirit Burn",
+      "Scourge",
+      "Spellslinger",
+      "Silencer",
+      "Mystic Reverb",
+      "Armor Piercer",
+      "Refresher",
+      "Escalating Exposure",
+      "Alchemical Fire"
+    ],
+    "defense": [
+      {
+        "items": [
+          "Inhibitor",
+          "Healbane"
+        ],
+        "vsThreat": "heal",
+        "label": "heal"
+      },
+      {
+        "items": [
+          "Witchmail",
+          "Spirit Shielding",
+          "Spirit Resilience"
+        ],
+        "vsThreat": "spirit",
+        "label": "spirit"
+      },
+      {
+        "items": [
+          "Bullet Resilience",
+          "Battle Vest",
+          "Metal Skin"
+        ],
+        "vsThreat": "bullet",
+        "label": "bullet"
+      },
+      {
+        "items": [
+          "Unstoppable",
+          "Reactive Barrier",
+          "Dispel Magic"
+        ],
+        "vsThreat": "control",
+        "label": "control"
+      },
+      {
+        "items": [
+          "Divine Barrier",
+          "Healing Booster",
+          "Fortitude"
+        ],
+        "vsThreat": "burst",
+        "label": "burst"
+      },
+      {
+        "items": [
+          "Diviner's Kevlar",
+          "Bullet Lifesteal",
+          "Cheat Death",
+          "Leech",
+          "Colossus",
+          "Indomitable",
+          "Spellbreaker",
+          "Juggernaut",
+          "Phantom Strike",
+          "Infuser"
+        ],
+        "vsThreat": "any",
+        "label": "универсально"
+      }
+    ]
+  },
+  "Deadman Danny": {
+    "offense": [
+      "Mystic Reverb",
+      "Spirit Burn",
+      "Spellslinger",
+      "Escalating Exposure",
+      "Silencer",
+      "Glass Cannon",
+      "Frenzy",
+      "Spiritual Overflow",
+      "Lucky Shot",
+      "Ethereal Shift"
+    ],
+    "defense": [
+      {
+        "items": [
+          "Inhibitor",
+          "Healbane"
+        ],
+        "vsThreat": "heal",
+        "label": "heal"
+      },
+      {
+        "items": [
+          "Witchmail",
+          "Spirit Resilience",
+          "Spirit Shielding"
+        ],
+        "vsThreat": "spirit",
+        "label": "spirit"
+      },
+      {
+        "items": [
+          "Battle Vest",
+          "Bullet Resilience",
+          "Metal Skin"
+        ],
+        "vsThreat": "bullet",
+        "label": "bullet"
+      },
+      {
+        "items": [
+          "Dispel Magic",
+          "Reactive Barrier",
+          "Unstoppable"
+        ],
+        "vsThreat": "control",
+        "label": "control"
+      },
+      {
+        "items": [
+          "Fortitude",
+          "Divine Barrier",
+          "Healing Booster"
+        ],
+        "vsThreat": "burst",
+        "label": "burst"
+      },
+      {
+        "items": [
+          "Diviner's Kevlar",
+          "Cheat Death",
+          "Enchanter's Emblem",
+          "Leech",
+          "Indomitable",
+          "Phantom Strike",
+          "Healing Tempo",
+          "Siphon Bullets",
+          "Infuser",
+          "Spirit Lifesteal"
+        ],
+        "vsThreat": "any",
+        "label": "универсально"
+      }
+    ]
+  },
+  "Drifter": {
+    "offense": [
+      "Glass Cannon",
+      "Spellslinger",
+      "Frenzy",
+      "Lucky Shot",
+      "Silencer",
+      "Crippling Headshot",
+      "Armor Piercer",
+      "Ricochet",
+      "Mystic Reverb",
+      "Ethereal Shift"
+    ],
+    "defense": [
+      {
+        "items": [
+          "Inhibitor",
+          "Healbane"
+        ],
+        "vsThreat": "heal",
+        "label": "heal"
+      },
+      {
+        "items": [
+          "Witchmail",
+          "Spirit Resilience",
+          "Spirit Shielding"
+        ],
+        "vsThreat": "spirit",
+        "label": "spirit"
+      },
+      {
+        "items": [
+          "Battle Vest",
+          "Bullet Resilience",
+          "Return Fire"
+        ],
+        "vsThreat": "bullet",
+        "label": "bullet"
+      },
+      {
+        "items": [
+          "Unstoppable",
+          "Debuff Reducer",
+          "Dispel Magic"
+        ],
+        "vsThreat": "control",
+        "label": "control"
+      },
+      {
+        "items": [
+          "Divine Barrier",
+          "Fortitude",
+          "Healing Booster"
+        ],
+        "vsThreat": "burst",
+        "label": "burst"
+      },
+      {
+        "items": [
+          "Phantom Strike",
+          "Siphon Bullets",
+          "Colossus",
+          "Cheat Death",
+          "Diviner's Kevlar",
+          "Indomitable",
+          "Juggernaut",
+          "Spellbreaker",
+          "Vampiric Burst",
+          "Healing Tempo"
+        ],
+        "vsThreat": "any",
+        "label": "универсально"
+      }
+    ]
+  },
+  "Dynamo": {
+    "offense": [
+      "Magic Carpet",
+      "Frenzy",
+      "Spellslinger",
+      "Silencer",
+      "Lucky Shot",
+      "Spiritual Overflow",
+      "Crippling Headshot",
+      "Spirit Burn",
+      "Scourge",
+      "Mystic Reverb"
+    ],
+    "defense": [
+      {
+        "items": [
+          "Inhibitor",
+          "Healbane"
+        ],
+        "vsThreat": "heal",
+        "label": "heal"
+      },
+      {
+        "items": [
+          "Witchmail",
+          "Spirit Resilience",
+          "Spirit Shielding"
+        ],
+        "vsThreat": "spirit",
+        "label": "spirit"
+      },
+      {
+        "items": [
+          "Battle Vest",
+          "Return Fire",
+          "Bullet Resilience"
+        ],
+        "vsThreat": "bullet",
+        "label": "bullet"
+      },
+      {
+        "items": [
+          "Unstoppable",
+          "Debuff Reducer",
+          "Reactive Barrier"
+        ],
+        "vsThreat": "control",
+        "label": "control"
+      },
+      {
+        "items": [
+          "Divine Barrier",
+          "Healing Nova",
+          "Healing Booster"
+        ],
+        "vsThreat": "burst",
+        "label": "burst"
+      },
+      {
+        "items": [
+          "Siphon Bullets",
+          "Diviner's Kevlar",
+          "Cheat Death",
+          "Indomitable",
+          "Vampiric Burst",
+          "Healing Tempo",
+          "Phantom Strike",
+          "Juggernaut",
+          "Spellbreaker",
+          "Colossus"
+        ],
+        "vsThreat": "any",
+        "label": "универсально"
+      }
+    ]
+  },
+  "Graves": {
+    "offense": [
+      "Magic Carpet",
+      "Ethereal Shift",
+      "Silencer",
+      "Spirit Burn",
+      "Spiritual Overflow",
+      "Mystic Reverb",
+      "Escalating Exposure",
+      "Scourge",
+      "Torment Pulse",
+      "Lucky Shot"
+    ],
+    "defense": [
+      {
+        "items": [
+          "Inhibitor",
+          "Healbane"
+        ],
+        "vsThreat": "heal",
+        "label": "heal"
+      },
+      {
+        "items": [
+          "Witchmail",
+          "Spirit Resilience",
+          "Spirit Shielding"
+        ],
+        "vsThreat": "spirit",
+        "label": "spirit"
+      },
+      {
+        "items": [
+          "Bullet Resilience",
+          "Battle Vest",
+          "Metal Skin"
+        ],
+        "vsThreat": "bullet",
+        "label": "bullet"
+      },
+      {
+        "items": [
+          "Reactive Barrier",
+          "Unstoppable",
+          "Debuff Reducer"
+        ],
+        "vsThreat": "control",
+        "label": "control"
+      },
+      {
+        "items": [
+          "Divine Barrier",
+          "Fortitude",
+          "Healing Booster"
+        ],
+        "vsThreat": "burst",
+        "label": "burst"
+      },
+      {
+        "items": [
+          "Siphon Bullets",
+          "Diviner's Kevlar",
+          "Phantom Strike",
+          "Weapon Shielding",
+          "Enchanter's Emblem",
+          "Spirit Lifesteal",
+          "Juggernaut",
+          "Grit",
+          "Infuser",
+          "Cheat Death"
+        ],
+        "vsThreat": "any",
+        "label": "универсально"
+      }
+    ]
+  },
+  "Grey Talon": {
+    "offense": [
+      "Lucky Shot",
+      "Armor Piercer",
+      "Mystic Reverb",
+      "Spellslinger",
+      "Spiritual Overflow",
+      "Frenzy",
+      "Escalating Exposure",
+      "Silencer",
+      "Spirit Burn",
+      "Mercurial Magnum"
+    ],
+    "defense": [
+      {
+        "items": [
+          "Inhibitor",
+          "Healbane"
+        ],
+        "vsThreat": "heal",
+        "label": "heal"
+      },
+      {
+        "items": [
+          "Witchmail",
+          "Spirit Resilience",
+          "Spirit Shielding"
+        ],
+        "vsThreat": "spirit",
+        "label": "spirit"
+      },
+      {
+        "items": [
+          "Battle Vest",
+          "Bullet Resilience",
+          "Metal Skin"
+        ],
+        "vsThreat": "bullet",
+        "label": "bullet"
+      },
+      {
+        "items": [
+          "Unstoppable",
+          "Reactive Barrier",
+          "Debuff Reducer"
+        ],
+        "vsThreat": "control",
+        "label": "control"
+      },
+      {
+        "items": [
+          "Divine Barrier",
+          "Fortitude",
+          "Healing Booster"
+        ],
+        "vsThreat": "burst",
+        "label": "burst"
+      },
+      {
+        "items": [
+          "Infuser",
+          "Diviner's Kevlar",
+          "Cheat Death",
+          "Siphon Bullets",
+          "Healing Tempo",
+          "Indomitable",
+          "Vampiric Burst",
+          "Spirit Lifesteal",
+          "Juggernaut",
+          "Leech"
+        ],
+        "vsThreat": "any",
+        "label": "универсально"
+      }
+    ]
+  },
+  "Haze": {
+    "offense": [
+      "Frenzy",
+      "Mercurial Magnum",
+      "Silencer",
+      "Boundless Spirit",
+      "Spiritual Overflow",
+      "Lucky Shot",
+      "Glass Cannon",
+      "Spellslinger",
+      "Crippling Headshot",
+      "Escalating Exposure"
+    ],
+    "defense": [
+      {
+        "items": [
+          "Inhibitor",
+          "Healbane"
+        ],
+        "vsThreat": "heal",
+        "label": "heal"
+      },
+      {
+        "items": [
+          "Witchmail",
+          "Spirit Resilience",
+          "Spirit Shielding"
+        ],
+        "vsThreat": "spirit",
+        "label": "spirit"
+      },
+      {
+        "items": [
+          "Battle Vest",
+          "Bullet Resilience",
+          "Metal Skin"
+        ],
+        "vsThreat": "bullet",
+        "label": "bullet"
+      },
+      {
+        "items": [
+          "Unstoppable",
+          "Debuff Reducer",
+          "Reactive Barrier"
+        ],
+        "vsThreat": "control",
+        "label": "control"
+      },
+      {
+        "items": [
+          "Healing Booster",
+          "Divine Barrier",
+          "Fortitude"
+        ],
+        "vsThreat": "burst",
+        "label": "burst"
+      },
+      {
+        "items": [
+          "Healing Tempo",
+          "Siphon Bullets",
+          "Cheat Death",
+          "Indomitable",
+          "Diviner's Kevlar",
+          "Leech",
+          "Spellbreaker",
+          "Juggernaut",
+          "Spirit Lifesteal",
+          "Phantom Strike"
+        ],
+        "vsThreat": "any",
+        "label": "универсально"
+      }
+    ]
+  },
+  "Holliday": {
+    "offense": [
+      "Frenzy",
+      "Spellslinger",
+      "Silencer",
+      "Mystic Reverb",
+      "Lucky Shot",
+      "Armor Piercer",
+      "Magic Carpet",
+      "Spiritual Overflow",
+      "Escalating Exposure",
+      "Scourge"
+    ],
+    "defense": [
+      {
+        "items": [
+          "Inhibitor",
+          "Healbane"
+        ],
+        "vsThreat": "heal",
+        "label": "heal"
+      },
+      {
+        "items": [
+          "Witchmail",
+          "Spirit Resilience",
+          "Spirit Shielding"
+        ],
+        "vsThreat": "spirit",
+        "label": "spirit"
+      },
+      {
+        "items": [
+          "Battle Vest",
+          "Bullet Resilience",
+          "Metal Skin"
+        ],
+        "vsThreat": "bullet",
+        "label": "bullet"
+      },
+      {
+        "items": [
+          "Debuff Reducer",
+          "Dispel Magic",
+          "Reactive Barrier"
+        ],
+        "vsThreat": "control",
+        "label": "control"
+      },
+      {
+        "items": [
+          "Divine Barrier",
+          "Healing Booster",
+          "Fortitude"
+        ],
+        "vsThreat": "burst",
+        "label": "burst"
+      },
+      {
+        "items": [
+          "Diviner's Kevlar",
+          "Healing Tempo",
+          "Cheat Death",
+          "Colossus",
+          "Vampiric Burst",
+          "Leech",
+          "Siphon Bullets",
+          "Indomitable",
+          "Bullet Lifesteal",
+          "Spellbreaker"
+        ],
+        "vsThreat": "any",
+        "label": "универсально"
+      }
+    ]
+  },
   "Infernus": {
     "offense": [
+      "Mystic Reverb",
+      "Arctic Blast",
+      "Lightning Scroll",
       "Spirit Burn",
+      "Spellslinger",
       "Mercurial Magnum",
-      "Echo Shard",
-      "Transcendent Cooldown",
-      "Siphon Bullets",
-      "Boundless Spirit",
-      "Superior Cooldown",
-      "Compress Cooldown",
-      "Mystic Slow",
-      "Mystic Expansion"
+      "Frenzy",
+      "Ethereal Shift",
+      "Scourge",
+      "Silencer"
     ],
     "defense": [
       {
         "items": [
+          "Inhibitor",
+          "Healbane"
+        ],
+        "vsThreat": "heal",
+        "label": "heal"
+      },
+      {
+        "items": [
           "Witchmail",
+          "Spirit Resilience",
+          "Spirit Shielding"
+        ],
+        "vsThreat": "spirit",
+        "label": "spirit"
+      },
+      {
+        "items": [
+          "Battle Vest",
+          "Bullet Resilience",
+          "Return Fire"
+        ],
+        "vsThreat": "bullet",
+        "label": "bullet"
+      },
+      {
+        "items": [
+          "Unstoppable",
+          "Dispel Magic",
+          "Reactive Barrier"
+        ],
+        "vsThreat": "control",
+        "label": "control"
+      },
+      {
+        "items": [
           "Divine Barrier",
-          "Reactive Barrier",
-          "Mystic Regeneration",
-          "Spirit Lifesteal",
-          "Plated Armor",
-          "Extra Health",
-          "Healing Rite",
-          "Healing Nova"
+          "Healing Booster",
+          "Fortitude"
+        ],
+        "vsThreat": "burst",
+        "label": "burst"
+      },
+      {
+        "items": [
+          "Diviner's Kevlar",
+          "Healing Tempo",
+          "Cheat Death",
+          "Infuser",
+          "Indomitable",
+          "Juggernaut",
+          "Colossus",
+          "Spellbreaker",
+          "Phantom Strike",
+          "Siphon Bullets"
         ],
         "vsThreat": "any",
-        "label": "по статистике"
+        "label": "универсально"
       }
     ]
   },
-  "Seven": {
+  "Ivy": {
     "offense": [
+      "Scourge",
       "Spirit Burn",
-      "Magic Carpet",
-      "Mercurial Magnum",
+      "Mystic Reverb",
+      "Echo Shard",
+      "Ethereal Shift",
+      "Silencer",
+      "Lucky Shot",
+      "Crippling Headshot",
+      "Escalating Exposure",
+      "Frenzy"
+    ],
+    "defense": [
+      {
+        "items": [
+          "Inhibitor",
+          "Healbane"
+        ],
+        "vsThreat": "heal",
+        "label": "heal"
+      },
+      {
+        "items": [
+          "Witchmail",
+          "Spirit Resilience",
+          "Spirit Shielding"
+        ],
+        "vsThreat": "spirit",
+        "label": "spirit"
+      },
+      {
+        "items": [
+          "Battle Vest",
+          "Bullet Resilience",
+          "Return Fire"
+        ],
+        "vsThreat": "bullet",
+        "label": "bullet"
+      },
+      {
+        "items": [
+          "Dispel Magic",
+          "Debuff Reducer",
+          "Unstoppable"
+        ],
+        "vsThreat": "control",
+        "label": "control"
+      },
+      {
+        "items": [
+          "Divine Barrier",
+          "Healing Booster",
+          "Healing Nova"
+        ],
+        "vsThreat": "burst",
+        "label": "burst"
+      },
+      {
+        "items": [
+          "Diviner's Kevlar",
+          "Infuser",
+          "Healing Tempo",
+          "Colossus",
+          "Siphon Bullets",
+          "Cheat Death",
+          "Phantom Strike",
+          "Leech",
+          "Indomitable",
+          "Spirit Lifesteal"
+        ],
+        "vsThreat": "any",
+        "label": "универсально"
+      }
+    ]
+  },
+  "Kelvin": {
+    "offense": [
+      "Mystic Reverb",
+      "Spirit Burn",
+      "Scourge",
+      "Escalating Exposure",
+      "Echo Shard",
       "Boundless Spirit",
-      "Mystic Slow",
+      "Torment Pulse",
+      "Transcendent Cooldown",
       "Refresher",
-      "Transcendent Cooldown",
-      "Bullet Resist Shredder",
-      "Superior Cooldown",
-      "Compress Cooldown"
+      "Superior Duration"
     ],
     "defense": [
       {
         "items": [
-          "Witchmail",
-          "Divine Barrier",
-          "Reactive Barrier",
-          "Spirit Lifesteal",
-          "Extra Health",
-          "Mystic Regeneration",
-          "Healing Rite",
-          "Plated Armor",
-          "Healing Nova"
+          "Healbane",
+          "Inhibitor"
         ],
-        "vsThreat": "any",
-        "label": "по статистике"
-      }
-    ]
-  },
-  "Vindicta": {
-    "offense": [
-      "Spirit Burn",
-      "Siphon Bullets",
-      "Echo Shard",
-      "Mercurial Magnum",
-      "Extended Magazine",
-      "Transcendent Cooldown",
-      "Boundless Spirit",
-      "Battle Vest",
-      "Superior Cooldown",
-      "Swift Striker"
-    ],
-    "defense": [
+        "vsThreat": "heal",
+        "label": "heal"
+      },
+      {
+        "items": [
+          "Witchmail",
+          "Spirit Resilience",
+          "Spirit Shielding"
+        ],
+        "vsThreat": "spirit",
+        "label": "spirit"
+      },
+      {
+        "items": [
+          "Battle Vest",
+          "Bullet Resilience",
+          "Return Fire"
+        ],
+        "vsThreat": "bullet",
+        "label": "bullet"
+      },
+      {
+        "items": [
+          "Reactive Barrier",
+          "Unstoppable",
+          "Debuff Reducer"
+        ],
+        "vsThreat": "control",
+        "label": "control"
+      },
       {
         "items": [
           "Divine Barrier",
-          "Spirit Lifesteal",
-          "Reactive Barrier",
-          "Witchmail",
-          "Extra Health",
-          "Healing Rite",
-          "Mystic Regeneration",
-          "Plated Armor",
-          "Healing Nova"
+          "Fortitude",
+          "Healing Booster"
+        ],
+        "vsThreat": "burst",
+        "label": "burst"
+      },
+      {
+        "items": [
+          "Indomitable",
+          "Infuser",
+          "Diviner's Kevlar",
+          "Cheat Death",
+          "Healing Tempo",
+          "Juggernaut",
+          "Leech",
+          "Spellbreaker",
+          "Enchanter's Emblem",
+          "Spirit Lifesteal"
         ],
         "vsThreat": "any",
-        "label": "по статистике"
+        "label": "универсально"
       }
     ]
   },
   "Lady Geist": {
     "offense": [
       "Spirit Burn",
+      "Mystic Reverb",
       "Boundless Spirit",
       "Refresher",
-      "Enchanter's Emblem",
+      "Escalating Exposure",
+      "Alchemical Fire",
+      "Suppressor",
       "Mystic Vulnerability",
-      "Echo Shard",
-      "Compress Cooldown",
-      "Tankbuster",
-      "Improved Spirit",
-      "Mystic Expansion"
+      "Monster Rounds",
+      "Echo Shard"
     ],
     "defense": [
       {
         "items": [
+          "Healbane",
+          "Inhibitor"
+        ],
+        "vsThreat": "heal",
+        "label": "heal"
+      },
+      {
+        "items": [
           "Witchmail",
-          "Spirit Lifesteal",
+          "Spirit Resilience",
+          "Spirit Shielding"
+        ],
+        "vsThreat": "spirit",
+        "label": "spirit"
+      },
+      {
+        "items": [
+          "Bullet Resilience",
+          "Battle Vest",
+          "Return Fire"
+        ],
+        "vsThreat": "bullet",
+        "label": "bullet"
+      },
+      {
+        "items": [
+          "Debuff Reducer",
+          "Dispel Magic",
+          "Reactive Barrier"
+        ],
+        "vsThreat": "control",
+        "label": "control"
+      },
+      {
+        "items": [
           "Divine Barrier",
-          "Mystic Regeneration",
-          "Healing Rite",
-          "Plated Armor",
-          "Reactive Barrier",
-          "Extra Health",
-          "Healing Nova"
+          "Healing Booster",
+          "Fortitude"
+        ],
+        "vsThreat": "burst",
+        "label": "burst"
+      },
+      {
+        "items": [
+          "Cheat Death",
+          "Enchanter's Emblem",
+          "Warp Stone",
+          "Diviner's Kevlar",
+          "Restorative Locket",
+          "Phantom Strike",
+          "Extra Regen",
+          "Infuser",
+          "Spirit Lifesteal",
+          "Bullet Lifesteal"
         ],
         "vsThreat": "any",
-        "label": "по статистике"
+        "label": "универсально"
       }
     ]
   },
-  "Abrams": {
+  "Lash": {
     "offense": [
+      "Spellslinger",
       "Magic Carpet",
-      "Echo Shard",
-      "Transcendent Cooldown",
+      "Lucky Shot",
+      "Crippling Headshot",
+      "Silencer",
+      "Mystic Reverb",
       "Spirit Burn",
-      "Boundless Spirit",
-      "Slowing Bullets",
-      "Refresher",
-      "Superior Cooldown",
-      "Siphon Bullets",
-      "Mystic Vulnerability"
+      "Glass Cannon",
+      "Weakening Headshot",
+      "High-Velocity Rounds"
     ],
     "defense": [
       {
         "items": [
-          "Witchmail",
-          "Divine Barrier",
-          "Plated Armor",
-          "Extra Health",
-          "Mystic Regeneration",
-          "Spirit Lifesteal",
-          "Reactive Barrier",
-          "Healing Rite",
-          "Healing Nova"
+          "Inhibitor",
+          "Healbane"
         ],
-        "vsThreat": "any",
-        "label": "по статистике"
-      }
-    ]
-  },
-  "Wraith": {
-    "offense": [
-      "Siphon Bullets",
-      "Boundless Spirit",
-      "Spirit Burn",
-      "Transcendent Cooldown",
-      "Echo Shard",
-      "Mercurial Magnum",
-      "Toxic Bullets",
-      "Mystic Vulnerability",
-      "Enchanter's Emblem",
-      "Bullet Resist Shredder"
-    ],
-    "defense": [
+        "vsThreat": "heal",
+        "label": "heal"
+      },
+      {
+        "items": [
+          "Witchmail",
+          "Spirit Resilience",
+          "Spirit Shielding"
+        ],
+        "vsThreat": "spirit",
+        "label": "spirit"
+      },
+      {
+        "items": [
+          "Battle Vest",
+          "Bullet Resilience",
+          "Return Fire"
+        ],
+        "vsThreat": "bullet",
+        "label": "bullet"
+      },
+      {
+        "items": [
+          "Unstoppable",
+          "Debuff Reducer",
+          "Dispel Magic"
+        ],
+        "vsThreat": "control",
+        "label": "control"
+      },
       {
         "items": [
           "Divine Barrier",
-          "Witchmail",
-          "Spirit Lifesteal",
-          "Reactive Barrier",
-          "Plated Armor",
-          "Extra Health",
-          "Mystic Regeneration",
-          "Healing Rite",
+          "Fortitude",
           "Healing Nova"
         ],
+        "vsThreat": "burst",
+        "label": "burst"
+      },
+      {
+        "items": [
+          "Siphon Bullets",
+          "Diviner's Kevlar",
+          "Healing Tempo",
+          "Indomitable",
+          "Cheat Death",
+          "Infuser",
+          "Juggernaut",
+          "Spellbreaker",
+          "Leech",
+          "Majestic Leap"
+        ],
         "vsThreat": "any",
-        "label": "по статистике"
+        "label": "универсально"
       }
     ]
   },
@@ -239,1199 +1497,303 @@ export const heroBuilds = {
     "offense": [
       "Spirit Burn",
       "Magic Carpet",
+      "Mystic Reverb",
       "Refresher",
+      "Lightning Scroll",
       "Echo Shard",
+      "Escalating Exposure",
+      "Spellslinger",
       "Boundless Spirit",
-      "Mystic Slow",
-      "Enchanter's Emblem",
-      "Mystic Vulnerability",
-      "Compress Cooldown",
-      "Superior Cooldown"
+      "Superior Duration"
     ],
     "defense": [
       {
         "items": [
-          "Witchmail",
-          "Reactive Barrier",
-          "Divine Barrier",
-          "Spirit Lifesteal",
-          "Healing Nova",
-          "Mystic Regeneration",
-          "Healing Rite",
-          "Plated Armor",
-          "Extra Health"
+          "Healbane",
+          "Inhibitor"
         ],
-        "vsThreat": "any",
-        "label": "по статистике"
-      }
-    ]
-  },
-  "Paradox": {
-    "offense": [
-      "Magic Carpet",
-      "Spirit Burn",
-      "Siphon Bullets",
-      "Mercurial Magnum",
-      "Boundless Spirit",
-      "Refresher",
-      "Echo Shard",
-      "Mystic Vulnerability",
-      "Transcendent Cooldown",
-      "Ballistic Enchantment"
-    ],
-    "defense": [
+        "vsThreat": "heal",
+        "label": "heal"
+      },
       {
         "items": [
-          "Divine Barrier",
           "Witchmail",
-          "Spirit Lifesteal",
-          "Extra Health",
-          "Healing Nova",
-          "Reactive Barrier",
-          "Mystic Regeneration",
-          "Plated Armor",
-          "Healing Rite"
+          "Spirit Resilience",
+          "Spirit Shielding"
         ],
-        "vsThreat": "any",
-        "label": "по статистике"
-      }
-    ]
-  },
-  "Dynamo": {
-    "offense": [
-      "Magic Carpet",
-      "Siphon Bullets",
-      "Spirit Burn",
-      "Mercurial Magnum",
-      "Echo Shard",
-      "Refresher",
-      "Boundless Spirit",
-      "Swift Striker",
-      "Extended Magazine",
-      "Transcendent Cooldown"
-    ],
-    "defense": [
+        "vsThreat": "spirit",
+        "label": "spirit"
+      },
       {
         "items": [
-          "Witchmail",
-          "Divine Barrier",
-          "Reactive Barrier",
-          "Plated Armor",
-          "Healing Nova",
-          "Spirit Lifesteal",
-          "Healing Rite",
-          "Extra Health",
-          "Mystic Regeneration"
+          "Battle Vest",
+          "Bullet Resilience",
+          "Metal Skin"
         ],
-        "vsThreat": "any",
-        "label": "по статистике"
-      }
-    ]
-  },
-  "Kelvin": {
-    "offense": [
-      "Spirit Burn",
-      "Echo Shard",
-      "Boundless Spirit",
-      "Transcendent Cooldown",
-      "Refresher",
-      "Superior Cooldown",
-      "Enchanter's Emblem",
-      "Mystic Vulnerability",
-      "Compress Cooldown",
-      "Battle Vest"
-    ],
-    "defense": [
+        "vsThreat": "bullet",
+        "label": "bullet"
+      },
       {
         "items": [
-          "Witchmail",
-          "Divine Barrier",
+          "Unstoppable",
           "Reactive Barrier",
-          "Spirit Lifesteal",
-          "Extra Health",
-          "Healing Rite",
-          "Healing Nova",
-          "Plated Armor",
-          "Mystic Regeneration"
+          "Debuff Reducer"
         ],
-        "vsThreat": "any",
-        "label": "по статистике"
-      }
-    ]
-  },
-  "Haze": {
-    "offense": [
-      "Mercurial Magnum",
-      "Boundless Spirit",
-      "Siphon Bullets",
-      "Echo Shard",
-      "Spirit Burn",
-      "Transcendent Cooldown",
-      "Enchanter's Emblem",
-      "Bullet Resist Shredder",
-      "Improved Spirit",
-      "Refresher"
-    ],
-    "defense": [
+        "vsThreat": "control",
+        "label": "control"
+      },
       {
         "items": [
-          "Spirit Lifesteal",
-          "Witchmail",
           "Divine Barrier",
-          "Extra Health",
-          "Plated Armor",
-          "Reactive Barrier",
-          "Mystic Regeneration",
-          "Healing Rite",
+          "Healing Booster",
           "Healing Nova"
         ],
-        "vsThreat": "any",
-        "label": "по статистике"
-      }
-    ]
-  },
-  "Holliday": {
-    "offense": [
-      "Magic Carpet",
-      "Spirit Burn",
-      "Mercurial Magnum",
-      "Siphon Bullets",
-      "Mystic Vulnerability",
-      "Boundless Spirit",
-      "Transcendent Cooldown",
-      "Spirit Snatch",
-      "Spirit Sap",
-      "Extended Magazine"
-    ],
-    "defense": [
+        "vsThreat": "burst",
+        "label": "burst"
+      },
       {
         "items": [
-          "Divine Barrier",
-          "Spirit Lifesteal",
-          "Witchmail",
-          "Extra Health",
-          "Reactive Barrier",
-          "Healing Nova",
-          "Plated Armor",
-          "Mystic Regeneration",
-          "Healing Rite"
+          "Diviner's Kevlar",
+          "Indomitable",
+          "Cheat Death",
+          "Healing Tempo",
+          "Infuser",
+          "Trophy Collector",
+          "Enchanter's Emblem",
+          "Juggernaut",
+          "Stamina Mastery",
+          "Grit"
         ],
         "vsThreat": "any",
-        "label": "по статистике"
+        "label": "универсально"
       }
     ]
   },
-  "Bebop": {
+  "Mina": {
     "offense": [
-      "Magic Carpet",
-      "Spirit Burn",
-      "Siphon Bullets",
-      "Mercurial Magnum",
-      "Echo Shard",
-      "Hunter's Aura",
-      "Boundless Spirit",
-      "Transcendent Cooldown",
-      "Bullet Resist Shredder",
-      "Battle Vest"
+      "Spellslinger",
+      "Mystic Reverb",
+      "Ethereal Shift",
+      "Crippling Headshot",
+      "Silencer",
+      "Spiritual Overflow",
+      "Escalating Exposure",
+      "Frenzy",
+      "Lightning Scroll",
+      "Echo Shard"
     ],
     "defense": [
       {
         "items": [
-          "Witchmail",
-          "Divine Barrier",
-          "Plated Armor",
-          "Extra Health",
-          "Spirit Lifesteal",
-          "Mystic Regeneration",
-          "Healing Nova",
-          "Reactive Barrier",
-          "Healing Rite"
+          "Inhibitor",
+          "Healbane"
         ],
-        "vsThreat": "any",
-        "label": "по статистике"
-      }
-    ]
-  },
-  "Calico": {
-    "offense": [
-      "Spirit Burn",
-      "Echo Shard",
-      "Transcendent Cooldown",
-      "Siphon Bullets",
-      "Mercurial Magnum",
-      "Boundless Spirit",
-      "Refresher",
-      "Superior Cooldown",
-      "Spirit Sap",
-      "Compress Cooldown"
-    ],
-    "defense": [
+        "vsThreat": "heal",
+        "label": "heal"
+      },
       {
         "items": [
           "Witchmail",
+          "Spirit Shielding",
+          "Spirit Resilience"
+        ],
+        "vsThreat": "spirit",
+        "label": "spirit"
+      },
+      {
+        "items": [
+          "Battle Vest",
+          "Bullet Resilience",
+          "Metal Skin"
+        ],
+        "vsThreat": "bullet",
+        "label": "bullet"
+      },
+      {
+        "items": [
+          "Unstoppable",
+          "Debuff Reducer",
+          "Dispel Magic"
+        ],
+        "vsThreat": "control",
+        "label": "control"
+      },
+      {
+        "items": [
           "Divine Barrier",
-          "Reactive Barrier",
-          "Plated Armor",
-          "Spirit Lifesteal",
-          "Extra Health",
-          "Healing Rite",
-          "Mystic Regeneration",
+          "Healing Booster",
           "Healing Nova"
         ],
+        "vsThreat": "burst",
+        "label": "burst"
+      },
+      {
+        "items": [
+          "Cheat Death",
+          "Diviner's Kevlar",
+          "Siphon Bullets",
+          "Spellbreaker",
+          "Indomitable",
+          "Healing Tempo",
+          "Colossus",
+          "Infuser",
+          "Phantom Strike",
+          "Juggernaut"
+        ],
         "vsThreat": "any",
-        "label": "по статистике"
+        "label": "универсально"
       }
     ]
   },
-  "Grey Talon": {
+  "Mirage": {
     "offense": [
-      "Spirit Burn",
-      "Mercurial Magnum",
-      "Siphon Bullets",
-      "Magic Carpet",
+      "Silencer",
+      "Crippling Headshot",
+      "Spellslinger",
+      "Blood Tribute",
+      "Spiritual Overflow",
       "Refresher",
-      "Echo Shard",
-      "Transcendent Cooldown",
-      "Mystic Vulnerability",
-      "Mystic Slow",
-      "Boundless Spirit"
+      "Spirit Burn",
+      "Glass Cannon",
+      "Mystic Reverb",
+      "Echo Shard"
     ],
     "defense": [
       {
         "items": [
-          "Divine Barrier",
+          "Inhibitor",
+          "Healbane"
+        ],
+        "vsThreat": "heal",
+        "label": "heal"
+      },
+      {
+        "items": [
           "Witchmail",
-          "Spirit Lifesteal",
-          "Reactive Barrier",
-          "Healing Nova",
-          "Extra Health",
-          "Plated Armor",
-          "Mystic Regeneration",
-          "Healing Rite"
+          "Spirit Resilience",
+          "Spirit Shielding"
+        ],
+        "vsThreat": "spirit",
+        "label": "spirit"
+      },
+      {
+        "items": [
+          "Battle Vest",
+          "Bullet Resilience",
+          "Return Fire"
+        ],
+        "vsThreat": "bullet",
+        "label": "bullet"
+      },
+      {
+        "items": [
+          "Dispel Magic",
+          "Unstoppable",
+          "Reactive Barrier"
+        ],
+        "vsThreat": "control",
+        "label": "control"
+      },
+      {
+        "items": [
+          "Divine Barrier",
+          "Healing Booster",
+          "Fortitude"
+        ],
+        "vsThreat": "burst",
+        "label": "burst"
+      },
+      {
+        "items": [
+          "Diviner's Kevlar",
+          "Siphon Bullets",
+          "Healing Tempo",
+          "Colossus",
+          "Juggernaut",
+          "Leech",
+          "Indomitable",
+          "Phantom Strike",
+          "Cheat Death",
+          "Spellbreaker"
         ],
         "vsThreat": "any",
-        "label": "по статистике"
+        "label": "универсально"
       }
     ]
   },
   "Mo & Krill": {
     "offense": [
       "Spirit Burn",
+      "Mystic Reverb",
+      "Escalating Exposure",
+      "Scourge",
+      "Spellslinger",
       "Refresher",
+      "Ethereal Shift",
       "Magic Carpet",
       "Boundless Spirit",
-      "Mercurial Magnum",
-      "Transcendent Cooldown",
-      "Mystic Vulnerability",
-      "Echo Shard",
-      "Siphon Bullets",
-      "Superior Cooldown"
+      "Spiritual Overflow"
     ],
     "defense": [
       {
         "items": [
-          "Witchmail",
-          "Divine Barrier",
-          "Plated Armor",
-          "Extra Health",
-          "Spirit Lifesteal",
-          "Reactive Barrier",
-          "Mystic Regeneration",
-          "Healing Nova",
-          "Healing Rite"
+          "Healbane",
+          "Inhibitor"
         ],
-        "vsThreat": "any",
-        "label": "по статистике"
-      }
-    ]
-  },
-  "Shiv": {
-    "offense": [
-      "Spirit Burn",
-      "Echo Shard",
-      "Siphon Bullets",
-      "Boundless Spirit",
-      "Transcendent Cooldown",
-      "Refresher",
-      "Superior Cooldown",
-      "Mercurial Magnum",
-      "Compress Cooldown",
-      "Tankbuster"
-    ],
-    "defense": [
+        "vsThreat": "heal",
+        "label": "heal"
+      },
       {
         "items": [
           "Witchmail",
-          "Divine Barrier",
-          "Plated Armor",
-          "Spirit Lifesteal",
-          "Reactive Barrier",
-          "Mystic Regeneration",
-          "Extra Health",
-          "Healing Nova",
-          "Healing Rite"
+          "Spirit Resilience",
+          "Spirit Shielding"
         ],
-        "vsThreat": "any",
-        "label": "по статистике"
-      }
-    ]
-  },
-  "Ivy": {
-    "offense": [
-      "Spirit Burn",
-      "Echo Shard",
-      "Boundless Spirit",
-      "Siphon Bullets",
-      "Refresher",
-      "Transcendent Cooldown",
-      "Mercurial Magnum",
-      "Mystic Vulnerability",
-      "Spirit Snatch",
-      "Superior Cooldown"
-    ],
-    "defense": [
+        "vsThreat": "spirit",
+        "label": "spirit"
+      },
       {
         "items": [
-          "Witchmail",
-          "Divine Barrier",
-          "Spirit Lifesteal",
-          "Healing Nova",
-          "Healing Rite",
-          "Mystic Regeneration",
-          "Extra Health",
-          "Reactive Barrier",
-          "Plated Armor"
+          "Bullet Resilience",
+          "Battle Vest",
+          "Return Fire"
         ],
-        "vsThreat": "any",
-        "label": "по статистике"
-      }
-    ]
-  },
-  "Kali": {
-    "offense": [],
-    "defense": []
-  },
-  "Warden": {
-    "offense": [
-      "Siphon Bullets",
-      "Boundless Spirit",
-      "Mystic Vulnerability",
-      "Spirit Burn",
-      "Toxic Bullets",
-      "Improved Spirit",
-      "Mercurial Magnum",
-      "Bullet Resist Shredder",
-      "Swift Striker",
-      "Refresher"
-    ],
-    "defense": [
+        "vsThreat": "bullet",
+        "label": "bullet"
+      },
       {
         "items": [
-          "Witchmail",
-          "Spirit Lifesteal",
-          "Divine Barrier",
-          "Extra Health",
-          "Plated Armor",
-          "Mystic Regeneration",
-          "Healing Rite",
-          "Reactive Barrier",
-          "Healing Nova"
+          "Unstoppable",
+          "Debuff Reducer",
+          "Dispel Magic"
         ],
-        "vsThreat": "any",
-        "label": "по статистике"
-      }
-    ]
-  },
-  "Yamato": {
-    "offense": [
-      "Refresher",
-      "Spirit Burn",
-      "Echo Shard",
-      "Siphon Bullets",
-      "Mercurial Magnum",
-      "Transcendent Cooldown",
-      "Hunter's Aura",
-      "Boundless Spirit",
-      "Mystic Vulnerability",
-      "Bullet Resist Shredder"
-    ],
-    "defense": [
-      {
-        "items": [
-          "Witchmail",
-          "Divine Barrier",
-          "Plated Armor",
-          "Spirit Lifesteal",
-          "Reactive Barrier",
-          "Healing Nova",
-          "Extra Health",
-          "Mystic Regeneration",
-          "Healing Rite"
-        ],
-        "vsThreat": "any",
-        "label": "по статистике"
-      }
-    ]
-  },
-  "Lash": {
-    "offense": [
-      "Magic Carpet",
-      "Spirit Burn",
-      "Siphon Bullets",
-      "Mercurial Magnum",
-      "Echo Shard",
-      "Bullet Resist Shredder",
-      "Boundless Spirit",
-      "Hunter's Aura",
-      "Recharging Rush",
-      "Battle Vest"
-    ],
-    "defense": [
-      {
-        "items": [
-          "Witchmail",
-          "Divine Barrier",
-          "Reactive Barrier",
-          "Spirit Lifesteal",
-          "Healing Nova",
-          "Healing Rite",
-          "Extra Health",
-          "Plated Armor",
-          "Mystic Regeneration"
-        ],
-        "vsThreat": "any",
-        "label": "по статистике"
-      }
-    ]
-  },
-  "Viscous": {
-    "offense": [
-      "Spirit Burn",
-      "Siphon Bullets",
-      "Hunter's Aura",
-      "Transcendent Cooldown",
-      "Mercurial Magnum",
-      "Boundless Spirit",
-      "Ballistic Enchantment",
-      "Refresher",
-      "Stalker",
-      "Echo Shard"
-    ],
-    "defense": [
-      {
-        "items": [
-          "Witchmail",
-          "Divine Barrier",
-          "Spirit Lifesteal",
-          "Plated Armor",
-          "Extra Health",
-          "Healing Nova",
-          "Reactive Barrier",
-          "Mystic Regeneration",
-          "Healing Rite"
-        ],
-        "vsThreat": "any",
-        "label": "по статистике"
-      }
-    ]
-  },
-  "Gunslinger": {
-    "offense": [],
-    "defense": []
-  },
-  "The Boss": {
-    "offense": [],
-    "defense": []
-  },
-  "Wrecker": {
-    "offense": [],
-    "defense": []
-  },
-  "Rutger": {
-    "offense": [],
-    "defense": []
-  },
-  "Pocket": {
-    "offense": [
-      "Echo Shard",
-      "Siphon Bullets",
-      "Boundless Spirit",
-      "Magic Carpet",
-      "Spirit Burn",
-      "Transcendent Cooldown",
-      "Refresher",
-      "Mercurial Magnum",
-      "Extra Spirit",
-      "Improved Spirit"
-    ],
-    "defense": [
-      {
-        "items": [
-          "Witchmail",
-          "Divine Barrier",
-          "Spirit Lifesteal",
-          "Healing Nova",
-          "Reactive Barrier",
-          "Mystic Regeneration",
-          "Extra Health",
-          "Plated Armor",
-          "Healing Rite"
-        ],
-        "vsThreat": "any",
-        "label": "по статистике"
-      }
-    ]
-  },
-  "Thumper": {
-    "offense": [],
-    "defense": []
-  },
-  "Mirage": {
-    "offense": [
-      "Siphon Bullets",
-      "Refresher",
-      "Spirit Burn",
-      "Echo Shard",
-      "Mercurial Magnum",
-      "Boundless Spirit",
-      "Transcendent Cooldown",
-      "Magic Carpet",
-      "Superior Cooldown",
-      "Spirit Snatch"
-    ],
-    "defense": [
-      {
-        "items": [
-          "Witchmail",
-          "Divine Barrier",
-          "Spirit Lifesteal",
-          "Plated Armor",
-          "Mystic Regeneration",
-          "Reactive Barrier",
-          "Healing Nova",
-          "Extra Health",
-          "Healing Rite"
-        ],
-        "vsThreat": "any",
-        "label": "по статистике"
-      }
-    ]
-  },
-  "Fathom": {
-    "offense": [],
-    "defense": []
-  },
-  "Cadence": {
-    "offense": [],
-    "defense": []
-  },
-  "Bomber": {
-    "offense": [],
-    "defense": []
-  },
-  "Shield Guy": {
-    "offense": [],
-    "defense": []
-  },
-  "Vyper": {
-    "offense": [
-      "Siphon Bullets",
-      "Boundless Spirit",
-      "Spirit Burn",
-      "Hunter's Aura",
-      "Mercurial Magnum",
-      "Battle Vest",
-      "Magic Carpet",
-      "Bullet Resist Shredder",
-      "Transcendent Cooldown",
-      "Slowing Bullets"
-    ],
-    "defense": [
+        "vsThreat": "control",
+        "label": "control"
+      },
       {
         "items": [
           "Divine Barrier",
-          "Spirit Lifesteal",
-          "Witchmail",
-          "Plated Armor",
-          "Reactive Barrier",
-          "Extra Health",
-          "Healing Rite",
-          "Healing Nova",
-          "Mystic Regeneration"
+          "Fortitude",
+          "Healing Booster"
         ],
-        "vsThreat": "any",
-        "label": "по статистике"
-      }
-    ]
-  },
-  "Vandal": {
-    "offense": [],
-    "defense": []
-  },
-  "Sinclair": {
-    "offense": [
-      "Magic Carpet",
-      "Spirit Burn",
-      "Mercurial Magnum",
-      "Echo Shard",
-      "Hunter's Aura",
-      "Transcendent Cooldown",
-      "Siphon Bullets",
-      "Boundless Spirit",
-      "Refresher",
-      "Mystic Slow"
-    ],
-    "defense": [
+        "vsThreat": "burst",
+        "label": "burst"
+      },
       {
         "items": [
-          "Witchmail",
-          "Divine Barrier",
-          "Spirit Lifesteal",
-          "Extra Health",
-          "Reactive Barrier",
-          "Healing Nova",
-          "Plated Armor",
-          "Mystic Regeneration",
-          "Healing Rite"
+          "Colossus",
+          "Cheat Death",
+          "Diviner's Kevlar",
+          "Phantom Strike",
+          "Infuser",
+          "Healing Tempo",
+          "Juggernaut",
+          "Indomitable",
+          "Spellbreaker",
+          "Leech"
         ],
         "vsThreat": "any",
-        "label": "по статистике"
-      }
-    ]
-  },
-  "Trapper": {
-    "offense": [],
-    "defense": []
-  },
-  "Raven": {
-    "offense": [],
-    "defense": []
-  },
-  "Mina": {
-    "offense": [
-      "Siphon Bullets",
-      "Echo Shard",
-      "Mercurial Magnum",
-      "Spirit Burn",
-      "Transcendent Cooldown",
-      "Magic Carpet",
-      "Refresher",
-      "Boundless Spirit",
-      "Superior Cooldown",
-      "Mystic Vulnerability"
-    ],
-    "defense": [
-      {
-        "items": [
-          "Witchmail",
-          "Divine Barrier",
-          "Spirit Lifesteal",
-          "Reactive Barrier",
-          "Plated Armor",
-          "Extra Health",
-          "Healing Nova",
-          "Mystic Regeneration",
-          "Healing Rite"
-        ],
-        "vsThreat": "any",
-        "label": "по статистике"
-      }
-    ]
-  },
-  "Drifter": {
-    "offense": [
-      "Siphon Bullets",
-      "Spirit Burn",
-      "Echo Shard",
-      "Mercurial Magnum",
-      "Transcendent Cooldown",
-      "Boundless Spirit",
-      "Hunter's Aura",
-      "Slowing Bullets",
-      "Superior Cooldown",
-      "Bullet Resist Shredder"
-    ],
-    "defense": [
-      {
-        "items": [
-          "Divine Barrier",
-          "Witchmail",
-          "Plated Armor",
-          "Spirit Lifesteal",
-          "Extra Health",
-          "Reactive Barrier",
-          "Healing Rite",
-          "Mystic Regeneration",
-          "Healing Nova"
-        ],
-        "vsThreat": "any",
-        "label": "по статистике"
-      }
-    ]
-  },
-  "Venator": {
-    "offense": [
-      "Siphon Bullets",
-      "Echo Shard",
-      "Mercurial Magnum",
-      "Hunter's Aura",
-      "Refresher",
-      "Mystic Expansion",
-      "Transcendent Cooldown",
-      "Spirit Snatch",
-      "Ballistic Enchantment",
-      "Swift Striker"
-    ],
-    "defense": [
-      {
-        "items": [
-          "Divine Barrier",
-          "Witchmail",
-          "Extra Health",
-          "Spirit Lifesteal",
-          "Plated Armor",
-          "Reactive Barrier",
-          "Healing Rite",
-          "Healing Nova",
-          "Mystic Regeneration"
-        ],
-        "vsThreat": "any",
-        "label": "по статистике"
-      }
-    ]
-  },
-  "Victor": {
-    "offense": [
-      "Spirit Burn",
-      "Refresher",
-      "Boundless Spirit",
-      "Transcendent Cooldown",
-      "Siphon Bullets",
-      "Echo Shard",
-      "Superior Cooldown",
-      "Mercurial Magnum",
-      "Compress Cooldown",
-      "Mystic Slow"
-    ],
-    "defense": [
-      {
-        "items": [
-          "Witchmail",
-          "Divine Barrier",
-          "Plated Armor",
-          "Spirit Lifesteal",
-          "Reactive Barrier",
-          "Mystic Regeneration",
-          "Healing Nova",
-          "Extra Health",
-          "Healing Rite"
-        ],
-        "vsThreat": "any",
-        "label": "по статистике"
-      }
-    ]
-  },
-  "Paige": {
-    "offense": [
-      "Spirit Burn",
-      "Refresher",
-      "Echo Shard",
-      "Magic Carpet",
-      "Boundless Spirit",
-      "Transcendent Cooldown",
-      "Mystic Vulnerability",
-      "Mystic Burst",
-      "Siphon Bullets",
-      "Superior Cooldown"
-    ],
-    "defense": [
-      {
-        "items": [
-          "Witchmail",
-          "Divine Barrier",
-          "Healing Nova",
-          "Spirit Lifesteal",
-          "Mystic Regeneration",
-          "Healing Rite",
-          "Reactive Barrier",
-          "Extra Health",
-          "Plated Armor"
-        ],
-        "vsThreat": "any",
-        "label": "по статистике"
-      }
-    ]
-  },
-  "Boho": {
-    "offense": [],
-    "defense": []
-  },
-  "The Doorman": {
-    "offense": [
-      "Magic Carpet",
-      "Siphon Bullets",
-      "Spirit Burn",
-      "Mercurial Magnum",
-      "Echo Shard",
-      "Refresher",
-      "Hunter's Aura",
-      "Boundless Spirit",
-      "Transcendent Cooldown",
-      "Surge of Power"
-    ],
-    "defense": [
-      {
-        "items": [
-          "Witchmail",
-          "Divine Barrier",
-          "Spirit Lifesteal",
-          "Reactive Barrier",
-          "Healing Nova",
-          "Extra Health",
-          "Plated Armor",
-          "Healing Rite",
-          "Mystic Regeneration"
-        ],
-        "vsThreat": "any",
-        "label": "по статистике"
-      }
-    ]
-  },
-  "Skyrunner": {
-    "offense": [],
-    "defense": []
-  },
-  "Swan": {
-    "offense": [],
-    "defense": []
-  },
-  "Billy": {
-    "offense": [
-      "Siphon Bullets",
-      "Echo Shard",
-      "Mercurial Magnum",
-      "Spirit Burn",
-      "Transcendent Cooldown",
-      "Boundless Spirit",
-      "Refresher",
-      "Mystic Expansion",
-      "Ballistic Enchantment",
-      "Hunter's Aura"
-    ],
-    "defense": [
-      {
-        "items": [
-          "Witchmail",
-          "Divine Barrier",
-          "Plated Armor",
-          "Extra Health",
-          "Reactive Barrier",
-          "Spirit Lifesteal",
-          "Healing Rite",
-          "Mystic Regeneration",
-          "Healing Nova"
-        ],
-        "vsThreat": "any",
-        "label": "по статистике"
-      }
-    ]
-  },
-  "Druid": {
-    "offense": [],
-    "defense": []
-  },
-  "Graf": {
-    "offense": [],
-    "defense": []
-  },
-  "Fortuna": {
-    "offense": [],
-    "defense": []
-  },
-  "Graves": {
-    "offense": [
-      "Magic Carpet",
-      "Siphon Bullets",
-      "Spirit Burn",
-      "Refresher",
-      "Spirit Snatch",
-      "Boundless Spirit",
-      "Weapon Shielding",
-      "Enchanter's Emblem",
-      "Mystic Vulnerability",
-      "Toxic Bullets"
-    ],
-    "defense": [
-      {
-        "items": [
-          "Witchmail",
-          "Spirit Lifesteal",
-          "Divine Barrier",
-          "Reactive Barrier",
-          "Extra Health",
-          "Mystic Regeneration",
-          "Healing Nova",
-          "Plated Armor",
-          "Healing Rite"
-        ],
-        "vsThreat": "any",
-        "label": "по статистике"
-      }
-    ]
-  },
-  "Apollo": {
-    "offense": [
-      "Echo Shard",
-      "Spirit Burn",
-      "Siphon Bullets",
-      "Mercurial Magnum",
-      "Slowing Bullets",
-      "Hunter's Aura",
-      "Bullet Resist Shredder",
-      "Refresher",
-      "Transcendent Cooldown",
-      "Boundless Spirit"
-    ],
-    "defense": [
-      {
-        "items": [
-          "Witchmail",
-          "Divine Barrier",
-          "Plated Armor",
-          "Extra Health",
-          "Spirit Lifesteal",
-          "Reactive Barrier",
-          "Mystic Regeneration",
-          "Healing Rite",
-          "Healing Nova"
-        ],
-        "vsThreat": "any",
-        "label": "по статистике"
-      }
-    ]
-  },
-  "Deadman Danny": {
-    "offense": [
-      "Spirit Burn",
-      "Enchanter's Emblem",
-      "Boundless Spirit",
-      "Refresher",
-      "Echo Shard",
-      "Mercurial Magnum",
-      "Superior Cooldown",
-      "Siphon Bullets",
-      "Intensifying Magazine",
-      "Transcendent Cooldown"
-    ],
-    "defense": [
-      {
-        "items": [
-          "Witchmail",
-          "Spirit Lifesteal",
-          "Reactive Barrier",
-          "Divine Barrier",
-          "Extra Health",
-          "Mystic Regeneration",
-          "Healing Rite",
-          "Healing Nova",
-          "Plated Armor"
-        ],
-        "vsThreat": "any",
-        "label": "по статистике"
-      }
-    ]
-  },
-  "Rem": {
-    "offense": [
-      "Spirit Burn",
-      "Echo Shard",
-      "Magic Carpet",
-      "Mercurial Magnum",
-      "Boundless Spirit",
-      "Refresher",
-      "Siphon Bullets",
-      "Transcendent Cooldown",
-      "Mystic Slow",
-      "Hunter's Aura"
-    ],
-    "defense": [
-      {
-        "items": [
-          "Witchmail",
-          "Divine Barrier",
-          "Healing Nova",
-          "Spirit Lifesteal",
-          "Plated Armor",
-          "Healing Rite",
-          "Reactive Barrier",
-          "Mystic Regeneration",
-          "Extra Health"
-        ],
-        "vsThreat": "any",
-        "label": "по статистике"
-      }
-    ]
-  },
-  "Silver": {
-    "offense": [
-      "Siphon Bullets",
-      "Transcendent Cooldown",
-      "Spirit Burn",
-      "Echo Shard",
-      "Mercurial Magnum",
-      "Superior Cooldown",
-      "Boundless Spirit",
-      "Refresher",
-      "Mystic Expansion",
-      "Hunter's Aura"
-    ],
-    "defense": [
-      {
-        "items": [
-          "Witchmail",
-          "Divine Barrier",
-          "Plated Armor",
-          "Spirit Lifesteal",
-          "Extra Health",
-          "Reactive Barrier",
-          "Mystic Regeneration",
-          "Healing Nova",
-          "Healing Rite"
-        ],
-        "vsThreat": "any",
-        "label": "по статистике"
-      }
-    ]
-  },
-  "Celeste": {
-    "offense": [
-      "Spirit Burn",
-      "Refresher",
-      "Boundless Spirit",
-      "Magic Carpet",
-      "Echo Shard",
-      "Spirit Shielding",
-      "Transcendent Cooldown",
-      "Weapon Shielding",
-      "Mystic Vulnerability",
-      "Mystic Burst"
-    ],
-    "defense": [
-      {
-        "items": [
-          "Divine Barrier",
-          "Witchmail",
-          "Plated Armor",
-          "Spirit Lifesteal",
-          "Reactive Barrier",
-          "Mystic Regeneration",
-          "Healing Rite",
-          "Extra Health",
-          "Healing Nova"
-        ],
-        "vsThreat": "any",
-        "label": "по статистике"
-      }
-    ]
-  },
-  "Opera": {
-    "offense": [],
-    "defense": []
-  },
-  "hero_testhero": {
-    "offense": [],
-    "defense": []
-  },
-  "Rat King": {
-    "offense": [
-      "Echo Shard",
-      "Siphon Bullets",
-      "Magic Carpet",
-      "Compress Cooldown",
-      "Ballistic Enchantment",
-      "Mystic Expansion",
-      "Superior Cooldown",
-      "Transcendent Cooldown",
-      "Hunter's Aura",
-      "Mercurial Magnum"
-    ],
-    "defense": [
-      {
-        "items": [
-          "Witchmail",
-          "Divine Barrier",
-          "Extra Health",
-          "Mystic Regeneration",
-          "Plated Armor",
-          "Spirit Lifesteal",
-          "Healing Nova",
-          "Reactive Barrier",
-          "Healing Rite"
-        ],
-        "vsThreat": "any",
-        "label": "по статистике"
-      }
-    ]
-  },
-  "Solomon": {
-    "offense": [
-      "Magic Carpet",
-      "Spirit Burn",
-      "Siphon Bullets",
-      "Enchanter's Emblem",
-      "Boundless Spirit",
-      "Mystic Vulnerability",
-      "Mystic Slow",
-      "Mercurial Magnum",
-      "Echo Shard",
-      "Mystic Burst"
-    ],
-    "defense": [
-      {
-        "items": [
-          "Witchmail",
-          "Spirit Lifesteal",
-          "Divine Barrier",
-          "Mystic Regeneration",
-          "Healing Nova",
-          "Healing Rite",
-          "Extra Health",
-          "Reactive Barrier",
-          "Plated Armor"
-        ],
-        "vsThreat": "any",
-        "label": "по статистике"
-      }
-    ]
-  },
-  "Violet": {
-    "offense": [
-      "Spirit Burn",
-      "Mercurial Magnum",
-      "Echo Shard",
-      "Refresher",
-      "Siphon Bullets",
-      "Boundless Spirit",
-      "Mystic Vulnerability",
-      "Transcendent Cooldown",
-      "Enchanter's Emblem",
-      "Magic Carpet"
-    ],
-    "defense": [
-      {
-        "items": [
-          "Witchmail",
-          "Divine Barrier",
-          "Spirit Lifesteal",
-          "Mystic Regeneration",
-          "Reactive Barrier",
-          "Healing Nova",
-          "Plated Armor",
-          "Extra Health",
-          "Healing Rite"
-        ],
-        "vsThreat": "any",
-        "label": "по статистике"
+        "label": "универсально"
       }
     ]
   },
@@ -1439,66 +1801,1745 @@ export const heroBuilds = {
     "offense": [
       "Spirit Burn",
       "Magic Carpet",
+      "Ethereal Shift",
+      "Scourge",
+      "Lightning Scroll",
+      "Crippling Headshot",
+      "Mystic Reverb",
+      "Escalating Exposure",
       "Echo Shard",
-      "Siphon Bullets",
-      "Mystic Vulnerability",
-      "Boundless Spirit",
-      "Mystic Slow",
-      "Battle Vest",
-      "Mercurial Magnum",
-      "Refresher"
+      "Arctic Blast"
     ],
     "defense": [
       {
         "items": [
-          "Spirit Lifesteal",
-          "Divine Barrier",
+          "Inhibitor",
+          "Healbane"
+        ],
+        "vsThreat": "heal",
+        "label": "heal"
+      },
+      {
+        "items": [
           "Witchmail",
-          "Reactive Barrier",
-          "Extra Health",
-          "Mystic Regeneration",
-          "Healing Nova",
-          "Healing Rite",
-          "Plated Armor"
+          "Spirit Shielding",
+          "Spirit Resilience"
+        ],
+        "vsThreat": "spirit",
+        "label": "spirit"
+      },
+      {
+        "items": [
+          "Battle Vest",
+          "Bullet Resilience",
+          "Return Fire"
+        ],
+        "vsThreat": "bullet",
+        "label": "bullet"
+      },
+      {
+        "items": [
+          "Debuff Reducer",
+          "Unstoppable",
+          "Reactive Barrier"
+        ],
+        "vsThreat": "control",
+        "label": "control"
+      },
+      {
+        "items": [
+          "Divine Barrier",
+          "Healing Booster",
+          "Fortitude"
+        ],
+        "vsThreat": "burst",
+        "label": "burst"
+      },
+      {
+        "items": [
+          "Diviner's Kevlar",
+          "Cheat Death",
+          "Infuser",
+          "Leech",
+          "Siphon Bullets",
+          "Indomitable",
+          "Spirit Lifesteal",
+          "Bullet Lifesteal",
+          "Juggernaut",
+          "Trophy Collector"
         ],
         "vsThreat": "any",
-        "label": "по статистике"
+        "label": "универсально"
       }
     ]
   },
-  "Baba": {
+  "Paige": {
+    "offense": [
+      "Mystic Reverb",
+      "Spirit Burn",
+      "Frenzy",
+      "Scourge",
+      "Refresher",
+      "Escalating Exposure",
+      "Echo Shard",
+      "Magic Carpet",
+      "Lightning Scroll",
+      "Boundless Spirit"
+    ],
+    "defense": [
+      {
+        "items": [
+          "Healbane",
+          "Inhibitor"
+        ],
+        "vsThreat": "heal",
+        "label": "heal"
+      },
+      {
+        "items": [
+          "Witchmail",
+          "Spirit Shielding",
+          "Spirit Resilience"
+        ],
+        "vsThreat": "spirit",
+        "label": "spirit"
+      },
+      {
+        "items": [
+          "Battle Vest",
+          "Bullet Resilience",
+          "Metal Skin"
+        ],
+        "vsThreat": "bullet",
+        "label": "bullet"
+      },
+      {
+        "items": [
+          "Reactive Barrier",
+          "Debuff Reducer",
+          "Unstoppable"
+        ],
+        "vsThreat": "control",
+        "label": "control"
+      },
+      {
+        "items": [
+          "Divine Barrier",
+          "Healing Nova",
+          "Healing Booster"
+        ],
+        "vsThreat": "burst",
+        "label": "burst"
+      },
+      {
+        "items": [
+          "Diviner's Kevlar",
+          "Cheat Death",
+          "Healing Tempo",
+          "Infuser",
+          "Indomitable",
+          "Siphon Bullets",
+          "Spirit Lifesteal",
+          "Trophy Collector",
+          "Colossus",
+          "Enchanter's Emblem"
+        ],
+        "vsThreat": "any",
+        "label": "универсально"
+      }
+    ]
+  },
+  "Paradox": {
+    "offense": [
+      "Magic Carpet",
+      "Lightning Scroll",
+      "Lucky Shot",
+      "Spirit Burn",
+      "Glass Cannon",
+      "Crippling Headshot",
+      "Spiritual Overflow",
+      "Escalating Exposure",
+      "Silencer",
+      "Spellslinger"
+    ],
+    "defense": [
+      {
+        "items": [
+          "Inhibitor",
+          "Healbane"
+        ],
+        "vsThreat": "heal",
+        "label": "heal"
+      },
+      {
+        "items": [
+          "Witchmail",
+          "Spirit Resilience",
+          "Spirit Shielding"
+        ],
+        "vsThreat": "spirit",
+        "label": "spirit"
+      },
+      {
+        "items": [
+          "Battle Vest",
+          "Bullet Resilience",
+          "Metal Skin"
+        ],
+        "vsThreat": "bullet",
+        "label": "bullet"
+      },
+      {
+        "items": [
+          "Unstoppable",
+          "Debuff Reducer",
+          "Dispel Magic"
+        ],
+        "vsThreat": "control",
+        "label": "control"
+      },
+      {
+        "items": [
+          "Divine Barrier",
+          "Fortitude",
+          "Healing Booster"
+        ],
+        "vsThreat": "burst",
+        "label": "burst"
+      },
+      {
+        "items": [
+          "Diviner's Kevlar",
+          "Infuser",
+          "Colossus",
+          "Cheat Death",
+          "Siphon Bullets",
+          "Phantom Strike",
+          "Juggernaut",
+          "Leech",
+          "Indomitable",
+          "Spellbreaker"
+        ],
+        "vsThreat": "any",
+        "label": "универсально"
+      }
+    ]
+  },
+  "Pocket": {
+    "offense": [
+      "Mystic Reverb",
+      "Ethereal Shift",
+      "Spiritual Overflow",
+      "Frenzy",
+      "Scourge",
+      "Escalating Exposure",
+      "Echo Shard",
+      "Spellslinger",
+      "Boundless Spirit",
+      "Arctic Blast"
+    ],
+    "defense": [
+      {
+        "items": [
+          "Inhibitor",
+          "Healbane"
+        ],
+        "vsThreat": "heal",
+        "label": "heal"
+      },
+      {
+        "items": [
+          "Witchmail",
+          "Spirit Shielding",
+          "Spirit Resilience"
+        ],
+        "vsThreat": "spirit",
+        "label": "spirit"
+      },
+      {
+        "items": [
+          "Battle Vest",
+          "Bullet Resilience",
+          "Return Fire"
+        ],
+        "vsThreat": "bullet",
+        "label": "bullet"
+      },
+      {
+        "items": [
+          "Unstoppable",
+          "Debuff Reducer",
+          "Reactive Barrier"
+        ],
+        "vsThreat": "control",
+        "label": "control"
+      },
+      {
+        "items": [
+          "Divine Barrier",
+          "Fortitude",
+          "Healing Nova"
+        ],
+        "vsThreat": "burst",
+        "label": "burst"
+      },
+      {
+        "items": [
+          "Cheat Death",
+          "Diviner's Kevlar",
+          "Phantom Strike",
+          "Infuser",
+          "Indomitable",
+          "Leech",
+          "Siphon Bullets",
+          "Healing Tempo",
+          "Spellbreaker",
+          "Spirit Lifesteal"
+        ],
+        "vsThreat": "any",
+        "label": "универсально"
+      }
+    ]
+  },
+  "Rat King": {
+    "offense": [
+      "Mystic Reverb",
+      "Echo Shard",
+      "Spellslinger",
+      "Frenzy",
+      "Lucky Shot",
+      "Long Range",
+      "Glass Cannon",
+      "Greater Expansion",
+      "Sharpshooter",
+      "Magic Carpet"
+    ],
+    "defense": [
+      {
+        "items": [
+          "Inhibitor",
+          "Healbane"
+        ],
+        "vsThreat": "heal",
+        "label": "heal"
+      },
+      {
+        "items": [
+          "Witchmail",
+          "Spirit Resilience",
+          "Spirit Shielding"
+        ],
+        "vsThreat": "spirit",
+        "label": "spirit"
+      },
+      {
+        "items": [
+          "Battle Vest",
+          "Return Fire",
+          "Bullet Resilience"
+        ],
+        "vsThreat": "bullet",
+        "label": "bullet"
+      },
+      {
+        "items": [
+          "Debuff Reducer",
+          "Unstoppable",
+          "Reactive Barrier"
+        ],
+        "vsThreat": "control",
+        "label": "control"
+      },
+      {
+        "items": [
+          "Fortitude",
+          "Divine Barrier",
+          "Healing Nova"
+        ],
+        "vsThreat": "burst",
+        "label": "burst"
+      },
+      {
+        "items": [
+          "Siphon Bullets",
+          "Colossus",
+          "Diviner's Kevlar",
+          "Juggernaut",
+          "Trophy Collector",
+          "Vampiric Burst",
+          "Enduring Speed",
+          "Extra Health",
+          "Cheat Death",
+          "Sprint Boots"
+        ],
+        "vsThreat": "any",
+        "label": "универсально"
+      }
+    ]
+  },
+  "Rem": {
+    "offense": [
+      "Frenzy",
+      "Armor Piercer",
+      "Lucky Shot",
+      "Silencer",
+      "Spellslinger",
+      "Crippling Headshot",
+      "Mystic Reverb",
+      "Spirit Burn",
+      "Spiritual Overflow",
+      "Escalating Exposure"
+    ],
+    "defense": [
+      {
+        "items": [
+          "Inhibitor",
+          "Healbane"
+        ],
+        "vsThreat": "heal",
+        "label": "heal"
+      },
+      {
+        "items": [
+          "Witchmail",
+          "Spirit Shielding",
+          "Spirit Resilience"
+        ],
+        "vsThreat": "spirit",
+        "label": "spirit"
+      },
+      {
+        "items": [
+          "Battle Vest",
+          "Bullet Resilience",
+          "Metal Skin"
+        ],
+        "vsThreat": "bullet",
+        "label": "bullet"
+      },
+      {
+        "items": [
+          "Unstoppable",
+          "Debuff Reducer",
+          "Reactive Barrier"
+        ],
+        "vsThreat": "control",
+        "label": "control"
+      },
+      {
+        "items": [
+          "Divine Barrier",
+          "Healing Nova",
+          "Healing Booster"
+        ],
+        "vsThreat": "burst",
+        "label": "burst"
+      },
+      {
+        "items": [
+          "Diviner's Kevlar",
+          "Cheat Death",
+          "Colossus",
+          "Infuser",
+          "Juggernaut",
+          "Indomitable",
+          "Healing Tempo",
+          "Phantom Strike",
+          "Spellbreaker",
+          "Vampiric Burst"
+        ],
+        "vsThreat": "any",
+        "label": "универсально"
+      }
+    ]
+  },
+  "Seven": {
     "offense": [
       "Spirit Burn",
-      "Weapon Shielding",
+      "Lightning Scroll",
+      "Mystic Reverb",
+      "Magic Carpet",
+      "Mercurial Magnum",
       "Boundless Spirit",
+      "Mystic Slow",
+      "Spiritual Overflow",
+      "Refresher",
+      "Transcendent Cooldown"
+    ],
+    "defense": [
+      {
+        "items": [
+          "Healbane",
+          "Inhibitor"
+        ],
+        "vsThreat": "heal",
+        "label": "heal"
+      },
+      {
+        "items": [
+          "Witchmail",
+          "Spirit Shielding",
+          "Spirit Resilience"
+        ],
+        "vsThreat": "spirit",
+        "label": "spirit"
+      },
+      {
+        "items": [
+          "Battle Vest",
+          "Bullet Resilience",
+          "Metal Skin"
+        ],
+        "vsThreat": "bullet",
+        "label": "bullet"
+      },
+      {
+        "items": [
+          "Unstoppable",
+          "Reactive Barrier",
+          "Debuff Reducer"
+        ],
+        "vsThreat": "control",
+        "label": "control"
+      },
+      {
+        "items": [
+          "Divine Barrier",
+          "Fortitude",
+          "Healing Booster"
+        ],
+        "vsThreat": "burst",
+        "label": "burst"
+      },
+      {
+        "items": [
+          "Diviner's Kevlar",
+          "Indomitable",
+          "Infuser",
+          "Trophy Collector",
+          "Bullet Lifesteal",
+          "Leech",
+          "Juggernaut",
+          "Spellbreaker",
+          "Cheat Death",
+          "Grit"
+        ],
+        "vsThreat": "any",
+        "label": "универсально"
+      }
+    ]
+  },
+  "Shiv": {
+    "offense": [
+      "Ethereal Shift",
+      "Scourge",
+      "Spirit Burn",
+      "Mystic Reverb",
+      "Spellslinger",
+      "Frenzy",
+      "Armor Piercer",
+      "Crippling Headshot",
+      "Lucky Shot",
+      "Echo Shard"
+    ],
+    "defense": [
+      {
+        "items": [
+          "Inhibitor",
+          "Healbane"
+        ],
+        "vsThreat": "heal",
+        "label": "heal"
+      },
+      {
+        "items": [
+          "Witchmail",
+          "Spirit Resilience",
+          "Spirit Shielding"
+        ],
+        "vsThreat": "spirit",
+        "label": "spirit"
+      },
+      {
+        "items": [
+          "Battle Vest",
+          "Bullet Resilience",
+          "Return Fire"
+        ],
+        "vsThreat": "bullet",
+        "label": "bullet"
+      },
+      {
+        "items": [
+          "Unstoppable",
+          "Debuff Reducer",
+          "Dispel Magic"
+        ],
+        "vsThreat": "control",
+        "label": "control"
+      },
+      {
+        "items": [
+          "Divine Barrier",
+          "Fortitude",
+          "Healing Booster"
+        ],
+        "vsThreat": "burst",
+        "label": "burst"
+      },
+      {
+        "items": [
+          "Diviner's Kevlar",
+          "Juggernaut",
+          "Phantom Strike",
+          "Colossus",
+          "Cheat Death",
+          "Healing Tempo",
+          "Infuser",
+          "Siphon Bullets",
+          "Indomitable",
+          "Spellbreaker"
+        ],
+        "vsThreat": "any",
+        "label": "универсально"
+      }
+    ]
+  },
+  "Silver": {
+    "offense": [
+      "Silencer",
+      "Frenzy",
+      "Spellslinger",
+      "Ricochet",
+      "Glass Cannon",
+      "Lucky Shot",
+      "Scourge",
+      "Lightning Scroll",
       "Transcendent Cooldown",
-      "Bullet Resilience",
-      "Compress Cooldown",
-      "Superior Cooldown",
-      "Spirit Snatch",
-      "Mystic Expansion",
+      "Mystic Reverb"
+    ],
+    "defense": [
+      {
+        "items": [
+          "Inhibitor",
+          "Healbane"
+        ],
+        "vsThreat": "heal",
+        "label": "heal"
+      },
+      {
+        "items": [
+          "Witchmail",
+          "Spirit Resilience",
+          "Spirit Shielding"
+        ],
+        "vsThreat": "spirit",
+        "label": "spirit"
+      },
+      {
+        "items": [
+          "Battle Vest",
+          "Bullet Resilience",
+          "Return Fire"
+        ],
+        "vsThreat": "bullet",
+        "label": "bullet"
+      },
+      {
+        "items": [
+          "Unstoppable",
+          "Debuff Reducer",
+          "Dispel Magic"
+        ],
+        "vsThreat": "control",
+        "label": "control"
+      },
+      {
+        "items": [
+          "Divine Barrier",
+          "Fortitude",
+          "Healing Booster"
+        ],
+        "vsThreat": "burst",
+        "label": "burst"
+      },
+      {
+        "items": [
+          "Phantom Strike",
+          "Siphon Bullets",
+          "Diviner's Kevlar",
+          "Colossus",
+          "Healing Tempo",
+          "Juggernaut",
+          "Spellbreaker",
+          "Cheat Death",
+          "Indomitable",
+          "Leech"
+        ],
+        "vsThreat": "any",
+        "label": "универсально"
+      }
+    ]
+  },
+  "Sinclair": {
+    "offense": [
+      "Spellslinger",
+      "Magic Carpet",
+      "Mystic Reverb",
+      "Frenzy",
+      "Spiritual Overflow",
+      "Scourge",
+      "Spirit Burn",
+      "Crippling Headshot",
+      "Mercurial Magnum",
+      "Lucky Shot"
+    ],
+    "defense": [
+      {
+        "items": [
+          "Inhibitor",
+          "Healbane"
+        ],
+        "vsThreat": "heal",
+        "label": "heal"
+      },
+      {
+        "items": [
+          "Witchmail",
+          "Spirit Resilience",
+          "Spirit Shielding"
+        ],
+        "vsThreat": "spirit",
+        "label": "spirit"
+      },
+      {
+        "items": [
+          "Battle Vest",
+          "Bullet Resilience",
+          "Return Fire"
+        ],
+        "vsThreat": "bullet",
+        "label": "bullet"
+      },
+      {
+        "items": [
+          "Unstoppable",
+          "Reactive Barrier",
+          "Debuff Reducer"
+        ],
+        "vsThreat": "control",
+        "label": "control"
+      },
+      {
+        "items": [
+          "Divine Barrier",
+          "Fortitude",
+          "Healing Nova"
+        ],
+        "vsThreat": "burst",
+        "label": "burst"
+      },
+      {
+        "items": [
+          "Cheat Death",
+          "Colossus",
+          "Diviner's Kevlar",
+          "Healing Tempo",
+          "Phantom Strike",
+          "Juggernaut",
+          "Indomitable",
+          "Infuser",
+          "Leech",
+          "Spellbreaker"
+        ],
+        "vsThreat": "any",
+        "label": "универсально"
+      }
+    ]
+  },
+  "Solomon": {
+    "offense": [
+      "Extra Charge",
+      "Mystic Reverb",
+      "Magic Carpet",
+      "Scourge",
+      "Silencer",
+      "Spirit Burn",
+      "Ethereal Shift",
+      "Escalating Exposure",
+      "Lightning Scroll",
+      "Spiritual Overflow"
+    ],
+    "defense": [
+      {
+        "items": [
+          "Healbane",
+          "Inhibitor"
+        ],
+        "vsThreat": "heal",
+        "label": "heal"
+      },
+      {
+        "items": [
+          "Witchmail",
+          "Spirit Resilience",
+          "Spirit Shielding"
+        ],
+        "vsThreat": "spirit",
+        "label": "spirit"
+      },
+      {
+        "items": [
+          "Bullet Resilience",
+          "Battle Vest",
+          "Return Fire"
+        ],
+        "vsThreat": "bullet",
+        "label": "bullet"
+      },
+      {
+        "items": [
+          "Unstoppable",
+          "Debuff Reducer",
+          "Reactive Barrier"
+        ],
+        "vsThreat": "control",
+        "label": "control"
+      },
+      {
+        "items": [
+          "Divine Barrier",
+          "Fortitude",
+          "Healing Nova"
+        ],
+        "vsThreat": "burst",
+        "label": "burst"
+      },
+      {
+        "items": [
+          "Diviner's Kevlar",
+          "Infuser",
+          "Cheat Death",
+          "Restorative Locket",
+          "Leech",
+          "Spirit Lifesteal",
+          "Siphon Bullets",
+          "Phantom Strike",
+          "Enchanter's Emblem",
+          "Healing Tempo"
+        ],
+        "vsThreat": "any",
+        "label": "универсально"
+      }
+    ]
+  },
+  "The Doorman": {
+    "offense": [
+      "Magic Carpet",
+      "Silencer",
+      "Frenzy",
+      "Mystic Reverb",
+      "Armor Piercer",
+      "Spellslinger",
+      "Scourge",
+      "Spirit Burn",
+      "Escalating Exposure",
+      "Spiritual Overflow"
+    ],
+    "defense": [
+      {
+        "items": [
+          "Inhibitor",
+          "Healbane"
+        ],
+        "vsThreat": "heal",
+        "label": "heal"
+      },
+      {
+        "items": [
+          "Witchmail",
+          "Spirit Shielding",
+          "Spirit Resilience"
+        ],
+        "vsThreat": "spirit",
+        "label": "spirit"
+      },
+      {
+        "items": [
+          "Battle Vest",
+          "Bullet Resilience",
+          "Return Fire"
+        ],
+        "vsThreat": "bullet",
+        "label": "bullet"
+      },
+      {
+        "items": [
+          "Unstoppable",
+          "Reactive Barrier",
+          "Debuff Reducer"
+        ],
+        "vsThreat": "control",
+        "label": "control"
+      },
+      {
+        "items": [
+          "Divine Barrier",
+          "Fortitude",
+          "Healing Nova"
+        ],
+        "vsThreat": "burst",
+        "label": "burst"
+      },
+      {
+        "items": [
+          "Diviner's Kevlar",
+          "Siphon Bullets",
+          "Colossus",
+          "Indomitable",
+          "Juggernaut",
+          "Infuser",
+          "Healing Tempo",
+          "Spellbreaker",
+          "Phantom Strike",
+          "Cheat Death"
+        ],
+        "vsThreat": "any",
+        "label": "универсально"
+      }
+    ]
+  },
+  "Venator": {
+    "offense": [
+      "Frenzy",
+      "Glass Cannon",
+      "Lucky Shot",
+      "Scourge",
+      "Silencer",
+      "Ethereal Shift",
+      "Spellslinger",
+      "Lightning Scroll",
+      "Armor Piercer",
+      "Echo Shard"
+    ],
+    "defense": [
+      {
+        "items": [
+          "Inhibitor",
+          "Healbane"
+        ],
+        "vsThreat": "heal",
+        "label": "heal"
+      },
+      {
+        "items": [
+          "Witchmail",
+          "Spirit Resilience",
+          "Spirit Shielding"
+        ],
+        "vsThreat": "spirit",
+        "label": "spirit"
+      },
+      {
+        "items": [
+          "Battle Vest",
+          "Bullet Resilience",
+          "Return Fire"
+        ],
+        "vsThreat": "bullet",
+        "label": "bullet"
+      },
+      {
+        "items": [
+          "Unstoppable",
+          "Debuff Reducer",
+          "Dispel Magic"
+        ],
+        "vsThreat": "control",
+        "label": "control"
+      },
+      {
+        "items": [
+          "Divine Barrier",
+          "Healing Booster",
+          "Fortitude"
+        ],
+        "vsThreat": "burst",
+        "label": "burst"
+      },
+      {
+        "items": [
+          "Healing Tempo",
+          "Siphon Bullets",
+          "Phantom Strike",
+          "Colossus",
+          "Cheat Death",
+          "Diviner's Kevlar",
+          "Spellbreaker",
+          "Indomitable",
+          "Vampiric Burst",
+          "Juggernaut"
+        ],
+        "vsThreat": "any",
+        "label": "универсально"
+      }
+    ]
+  },
+  "Victor": {
+    "offense": [
+      "Spirit Burn",
+      "Scourge",
+      "Ethereal Shift",
+      "Mystic Reverb",
+      "Refresher",
+      "Frenzy",
+      "Spellslinger",
+      "Lightning Scroll",
+      "Boundless Spirit",
+      "Arctic Blast"
+    ],
+    "defense": [
+      {
+        "items": [
+          "Inhibitor",
+          "Healbane"
+        ],
+        "vsThreat": "heal",
+        "label": "heal"
+      },
+      {
+        "items": [
+          "Witchmail",
+          "Spirit Resilience",
+          "Spirit Shielding"
+        ],
+        "vsThreat": "spirit",
+        "label": "spirit"
+      },
+      {
+        "items": [
+          "Battle Vest",
+          "Bullet Resilience",
+          "Return Fire"
+        ],
+        "vsThreat": "bullet",
+        "label": "bullet"
+      },
+      {
+        "items": [
+          "Unstoppable",
+          "Debuff Reducer",
+          "Reactive Barrier"
+        ],
+        "vsThreat": "control",
+        "label": "control"
+      },
+      {
+        "items": [
+          "Divine Barrier",
+          "Healing Booster",
+          "Healing Nova"
+        ],
+        "vsThreat": "burst",
+        "label": "burst"
+      },
+      {
+        "items": [
+          "Phantom Strike",
+          "Juggernaut",
+          "Cheat Death",
+          "Indomitable",
+          "Healing Tempo",
+          "Spellbreaker",
+          "Siphon Bullets",
+          "Diviner's Kevlar",
+          "Warp Stone",
+          "Plated Armor"
+        ],
+        "vsThreat": "any",
+        "label": "универсально"
+      }
+    ]
+  },
+  "Vindicta": {
+    "offense": [
+      "Lucky Shot",
+      "Crippling Headshot",
+      "Frenzy",
+      "Spirit Burn",
+      "Silencer",
+      "Spellslinger",
+      "Spiritual Overflow",
+      "Glass Cannon",
+      "Scourge",
+      "Armor Piercer"
+    ],
+    "defense": [
+      {
+        "items": [
+          "Inhibitor",
+          "Healbane"
+        ],
+        "vsThreat": "heal",
+        "label": "heal"
+      },
+      {
+        "items": [
+          "Witchmail",
+          "Spirit Shielding",
+          "Spirit Resilience"
+        ],
+        "vsThreat": "spirit",
+        "label": "spirit"
+      },
+      {
+        "items": [
+          "Battle Vest",
+          "Bullet Resilience",
+          "Metal Skin"
+        ],
+        "vsThreat": "bullet",
+        "label": "bullet"
+      },
+      {
+        "items": [
+          "Unstoppable",
+          "Debuff Reducer",
+          "Reactive Barrier"
+        ],
+        "vsThreat": "control",
+        "label": "control"
+      },
+      {
+        "items": [
+          "Divine Barrier",
+          "Fortitude",
+          "Healing Booster"
+        ],
+        "vsThreat": "burst",
+        "label": "burst"
+      },
+      {
+        "items": [
+          "Indomitable",
+          "Cheat Death",
+          "Vampiric Burst",
+          "Siphon Bullets",
+          "Juggernaut",
+          "Leech",
+          "Diviner's Kevlar",
+          "Spellbreaker",
+          "Healing Tempo",
+          "Grit"
+        ],
+        "vsThreat": "any",
+        "label": "универсально"
+      }
+    ]
+  },
+  "Violet": {
+    "offense": [
+      "Mystic Reverb",
+      "Spirit Burn",
+      "Ethereal Shift",
+      "Escalating Exposure",
+      "Scourge",
+      "Silencer",
+      "Frenzy",
+      "Mercurial Magnum",
+      "Lucky Shot",
+      "Spellslinger"
+    ],
+    "defense": [
+      {
+        "items": [
+          "Inhibitor",
+          "Healbane"
+        ],
+        "vsThreat": "heal",
+        "label": "heal"
+      },
+      {
+        "items": [
+          "Witchmail",
+          "Spirit Shielding",
+          "Spirit Resilience"
+        ],
+        "vsThreat": "spirit",
+        "label": "spirit"
+      },
+      {
+        "items": [
+          "Battle Vest",
+          "Bullet Resilience",
+          "Metal Skin"
+        ],
+        "vsThreat": "bullet",
+        "label": "bullet"
+      },
+      {
+        "items": [
+          "Debuff Reducer",
+          "Unstoppable",
+          "Reactive Barrier"
+        ],
+        "vsThreat": "control",
+        "label": "control"
+      },
+      {
+        "items": [
+          "Divine Barrier",
+          "Fortitude",
+          "Healing Nova"
+        ],
+        "vsThreat": "burst",
+        "label": "burst"
+      },
+      {
+        "items": [
+          "Diviner's Kevlar",
+          "Cheat Death",
+          "Indomitable",
+          "Phantom Strike",
+          "Infuser",
+          "Juggernaut",
+          "Spellbreaker",
+          "Leech",
+          "Siphon Bullets",
+          "Healing Tempo"
+        ],
+        "vsThreat": "any",
+        "label": "универсально"
+      }
+    ]
+  },
+  "Viscous": {
+    "offense": [
+      "Spellslinger",
+      "Silencer",
+      "Frenzy",
+      "Mystic Reverb",
+      "Crippling Headshot",
+      "Scourge",
+      "Lightning Scroll",
+      "Lucky Shot",
+      "Spirit Burn",
+      "Escalating Exposure"
+    ],
+    "defense": [
+      {
+        "items": [
+          "Inhibitor",
+          "Healbane"
+        ],
+        "vsThreat": "heal",
+        "label": "heal"
+      },
+      {
+        "items": [
+          "Witchmail",
+          "Spirit Resilience",
+          "Spirit Shielding"
+        ],
+        "vsThreat": "spirit",
+        "label": "spirit"
+      },
+      {
+        "items": [
+          "Battle Vest",
+          "Bullet Resilience",
+          "Return Fire"
+        ],
+        "vsThreat": "bullet",
+        "label": "bullet"
+      },
+      {
+        "items": [
+          "Unstoppable",
+          "Debuff Reducer",
+          "Reactive Barrier"
+        ],
+        "vsThreat": "control",
+        "label": "control"
+      },
+      {
+        "items": [
+          "Divine Barrier",
+          "Fortitude",
+          "Healing Booster"
+        ],
+        "vsThreat": "burst",
+        "label": "burst"
+      },
+      {
+        "items": [
+          "Colossus",
+          "Diviner's Kevlar",
+          "Phantom Strike",
+          "Siphon Bullets",
+          "Juggernaut",
+          "Healing Tempo",
+          "Spellbreaker",
+          "Indomitable",
+          "Cheat Death",
+          "Infuser"
+        ],
+        "vsThreat": "any",
+        "label": "универсально"
+      }
+    ]
+  },
+  "Vyper": {
+    "offense": [
+      "Frenzy",
+      "Spellslinger",
+      "Silencer",
+      "Lucky Shot",
+      "Glass Cannon",
+      "Spiritual Overflow",
+      "Crippling Headshot",
+      "Armor Piercer",
+      "Ricochet",
+      "Mystic Reverb"
+    ],
+    "defense": [
+      {
+        "items": [
+          "Inhibitor",
+          "Healbane"
+        ],
+        "vsThreat": "heal",
+        "label": "heal"
+      },
+      {
+        "items": [
+          "Witchmail",
+          "Spirit Resilience",
+          "Spirit Shielding"
+        ],
+        "vsThreat": "spirit",
+        "label": "spirit"
+      },
+      {
+        "items": [
+          "Battle Vest",
+          "Bullet Resilience",
+          "Return Fire"
+        ],
+        "vsThreat": "bullet",
+        "label": "bullet"
+      },
+      {
+        "items": [
+          "Unstoppable",
+          "Debuff Reducer",
+          "Dispel Magic"
+        ],
+        "vsThreat": "control",
+        "label": "control"
+      },
+      {
+        "items": [
+          "Divine Barrier",
+          "Fortitude",
+          "Healing Booster"
+        ],
+        "vsThreat": "burst",
+        "label": "burst"
+      },
+      {
+        "items": [
+          "Healing Tempo",
+          "Cheat Death",
+          "Siphon Bullets",
+          "Indomitable",
+          "Spellbreaker",
+          "Vampiric Burst",
+          "Leech",
+          "Spirit Lifesteal",
+          "Colossus",
+          "Juggernaut"
+        ],
+        "vsThreat": "any",
+        "label": "универсально"
+      }
+    ]
+  },
+  "Warden": {
+    "offense": [
+      "Escalating Exposure",
+      "Frenzy",
+      "Silencer",
+      "Crippling Headshot",
+      "Lucky Shot",
+      "Boundless Spirit",
+      "Spellslinger",
+      "Armor Piercer",
+      "Spiritual Overflow",
       "Mystic Vulnerability"
     ],
     "defense": [
       {
         "items": [
+          "Inhibitor",
+          "Healbane"
+        ],
+        "vsThreat": "heal",
+        "label": "heal"
+      },
+      {
+        "items": [
           "Witchmail",
-          "Plated Armor",
-          "Reactive Barrier",
-          "Mystic Regeneration",
-          "Healing Nova",
+          "Spirit Resilience",
+          "Spirit Shielding"
+        ],
+        "vsThreat": "spirit",
+        "label": "spirit"
+      },
+      {
+        "items": [
+          "Battle Vest",
+          "Bullet Resilience",
+          "Return Fire"
+        ],
+        "vsThreat": "bullet",
+        "label": "bullet"
+      },
+      {
+        "items": [
+          "Unstoppable",
+          "Debuff Reducer",
+          "Dispel Magic"
+        ],
+        "vsThreat": "control",
+        "label": "control"
+      },
+      {
+        "items": [
           "Divine Barrier",
-          "Extra Health",
-          "Healing Rite",
-          "Spirit Lifesteal"
+          "Fortitude",
+          "Healing Booster"
+        ],
+        "vsThreat": "burst",
+        "label": "burst"
+      },
+      {
+        "items": [
+          "Diviner's Kevlar",
+          "Siphon Bullets",
+          "Colossus",
+          "Healing Tempo",
+          "Juggernaut",
+          "Spirit Lifesteal",
+          "Leech",
+          "Phantom Strike",
+          "Spellbreaker",
+          "Vampiric Burst"
         ],
         "vsThreat": "any",
-        "label": "по статистике"
+        "label": "универсально"
+      }
+    ]
+  },
+  "Wraith": {
+    "offense": [
+      "Spellslinger",
+      "Silencer",
+      "Frenzy",
+      "Escalating Exposure",
+      "Crippling Headshot",
+      "Lucky Shot",
+      "Spiritual Overflow",
+      "Ethereal Shift",
+      "Lightning Scroll",
+      "Mystic Reverb"
+    ],
+    "defense": [
+      {
+        "items": [
+          "Inhibitor",
+          "Healbane"
+        ],
+        "vsThreat": "heal",
+        "label": "heal"
+      },
+      {
+        "items": [
+          "Witchmail",
+          "Spirit Shielding",
+          "Spirit Resilience"
+        ],
+        "vsThreat": "spirit",
+        "label": "spirit"
+      },
+      {
+        "items": [
+          "Battle Vest",
+          "Bullet Resilience",
+          "Metal Skin"
+        ],
+        "vsThreat": "bullet",
+        "label": "bullet"
+      },
+      {
+        "items": [
+          "Unstoppable",
+          "Debuff Reducer",
+          "Dispel Magic"
+        ],
+        "vsThreat": "control",
+        "label": "control"
+      },
+      {
+        "items": [
+          "Divine Barrier",
+          "Fortitude",
+          "Healing Booster"
+        ],
+        "vsThreat": "burst",
+        "label": "burst"
+      },
+      {
+        "items": [
+          "Cheat Death",
+          "Siphon Bullets",
+          "Healing Tempo",
+          "Indomitable",
+          "Juggernaut",
+          "Diviner's Kevlar",
+          "Spellbreaker",
+          "Colossus",
+          "Leech",
+          "Infuser"
+        ],
+        "vsThreat": "any",
+        "label": "универсально"
+      }
+    ]
+  },
+  "Yamato": {
+    "offense": [
+      "Frenzy",
+      "Refresher",
+      "Lucky Shot",
+      "Spirit Burn",
+      "Echo Shard",
+      "Silencer",
+      "Escalating Exposure",
+      "Mystic Reverb",
+      "Scourge",
+      "Armor Piercer"
+    ],
+    "defense": [
+      {
+        "items": [
+          "Inhibitor",
+          "Healbane"
+        ],
+        "vsThreat": "heal",
+        "label": "heal"
+      },
+      {
+        "items": [
+          "Witchmail",
+          "Spirit Resilience",
+          "Spirit Shielding"
+        ],
+        "vsThreat": "spirit",
+        "label": "spirit"
+      },
+      {
+        "items": [
+          "Battle Vest",
+          "Bullet Resilience",
+          "Return Fire"
+        ],
+        "vsThreat": "bullet",
+        "label": "bullet"
+      },
+      {
+        "items": [
+          "Unstoppable",
+          "Debuff Reducer",
+          "Dispel Magic"
+        ],
+        "vsThreat": "control",
+        "label": "control"
+      },
+      {
+        "items": [
+          "Divine Barrier",
+          "Fortitude",
+          "Healing Booster"
+        ],
+        "vsThreat": "burst",
+        "label": "burst"
+      },
+      {
+        "items": [
+          "Diviner's Kevlar",
+          "Siphon Bullets",
+          "Colossus",
+          "Juggernaut",
+          "Spellbreaker",
+          "Healing Tempo",
+          "Bullet Lifesteal",
+          "Indomitable",
+          "Phantom Strike",
+          "Vampiric Burst"
+        ],
+        "vsThreat": "any",
+        "label": "универсально"
+      }
+    ]
+  }
+};
+
+export const roleTemplates = {
+  "Tank": {
+    "role": "Tank / Brawler",
+    "offense": [
+      "Melee Lifesteal",
+      "Mystic Burst",
+      "Bullet Lifesteal",
+      "Spirit Lifesteal",
+      "Mystic Shot",
+      "Escalating Exposure",
+      "Surge of Power",
+      "Tankbuster",
+      "Leech",
+      "Colossus"
+    ],
+    "defense": [
+      {
+        "items": [
+          "Extra Health",
+          "Extra Regen",
+          "Leech",
+          "Plated Armor",
+          "Healing Booster"
+        ],
+        "vsThreat": "any",
+        "label": "универсально"
+      }
+    ]
+  },
+  "Carry": {
+    "role": "Carry / DPS",
+    "offense": [
+      "Rapid Rounds",
+      "Swift Striker",
+      "Active Reload",
+      "Bullet Lifesteal",
+      "Slowing Bullets",
+      "Spirit Shredder",
+      "Burst Fire",
+      "Titanic Magazine",
+      "Siphon Bullets",
+      "Mystic Shot"
+    ],
+    "defense": [
+      {
+        "items": [
+          "Extra Health",
+          "Extra Regen",
+          "Leech",
+          "Plated Armor",
+          "Healing Booster"
+        ],
+        "vsThreat": "any",
+        "label": "универсально"
+      }
+    ]
+  },
+  "Mage": {
+    "role": "Mage / Spirit",
+    "offense": [
+      "Extra Spirit",
+      "Mystic Burst",
+      "Duration Extender",
+      "Compress Cooldown",
+      "Improved Spirit",
+      "Surge of Power",
+      "Escalating Exposure",
+      "Mystic Reverb",
+      "Refresher",
+      "Boundless Spirit"
+    ],
+    "defense": [
+      {
+        "items": [
+          "Extra Health",
+          "Extra Regen",
+          "Leech",
+          "Plated Armor",
+          "Healing Booster"
+        ],
+        "vsThreat": "any",
+        "label": "универсально"
+      }
+    ]
+  },
+  "Support": {
+    "role": "Support / Utility",
+    "offense": [
+      "Extra Spirit",
+      "Mystic Burst",
+      "Duration Extender",
+      "Compress Cooldown",
+      "Improved Spirit",
+      "Surge of Power",
+      "Mystic Slow",
+      "Escalating Exposure",
+      "Refresher",
+      "Boundless Spirit"
+    ],
+    "defense": [
+      {
+        "items": [
+          "Extra Health",
+          "Extra Regen",
+          "Leech",
+          "Plated Armor",
+          "Healing Booster"
+        ],
+        "vsThreat": "any",
+        "label": "универсально"
+      }
+    ]
+  },
+  "Assassin": {
+    "role": "Assassin / Burst",
+    "offense": [
+      "Extra Spirit",
+      "Spirit Strike",
+      "Spirit Lifesteal",
+      "Mystic Burst",
+      "Slowing Hex",
+      "Surge of Power",
+      "Escalating Exposure",
+      "Tankbuster",
+      "Refresher",
+      "Boundless Spirit"
+    ],
+    "defense": [
+      {
+        "items": [
+          "Extra Health",
+          "Extra Regen",
+          "Leech",
+          "Plated Armor",
+          "Healing Booster"
+        ],
+        "vsThreat": "any",
+        "label": "универсально"
       }
     ]
   }
 };
 
 export function getBuildForHero(heroName) {
-  return heroBuilds[heroName] || { offense: [], defense: [] };
+  if (heroBuilds[heroName]) return heroBuilds[heroName];
+  const role = heroRoles[heroName] || 'Carry';
+  return roleTemplates[role];
 }

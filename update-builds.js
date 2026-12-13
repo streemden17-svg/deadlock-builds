@@ -13,9 +13,9 @@ const MIN_MATCHES = 30;
 const DELAY_BETWEEN_REQUESTS = 1500;
 const MAX_RETRIES = 4;
 
-const TOP_OFFENSE_EARLY = 6; // T1+T2
-const TOP_OFFENSE_LATE = 6;  // T3+T4
-const TOP_DEFENSE_PER_THREAT = 3;
+const TOP_OFFENSE_EARLY = 10; // T1+T2
+const TOP_OFFENSE_LATE = 10;  // T3+T4
+const TOP_DEFENSE_PER_THREAT = 4;
 
 // Расширенный маппинг ВСЕХ Vitality-предметов на угрозы
 const VITALITY_THREATS = {

@@ -297,20 +297,23 @@ function App() {
       offenseLate = mapped.filter((x) => x.item.cost > 1600).sort(byCost);
     }
 
-    // DEFENSE — фильтруем группы по угрозам врагов
+        // DEFENSE — фильтруем группы по угрозам врагов, потом сортируем по цене
     const usedDefense = new Set();
     const defenseItems = [];
     (buildData.defense || []).forEach((group) => {
-      if (defenseItems.length >= 12) return;
+      if (defenseItems.length >= 20) return;
       if (group.vsThreat === 'any' || threatsSet.has(group.vsThreat)) {
         for (const name of group.items) {
-          if (items[name] && !usedDefense.has(name) && defenseItems.length < 12) {
+          if (items[name] && !usedDefense.has(name) && defenseItems.length < 20) {
             defenseItems.push({ name, item: items[name] });
             usedDefense.add(name);
           }
         }
       }
     });
+
+    // Сортируем по возрастанию цены (от дешёвых к дорогим)
+    defenseItems.sort((a, b) => a.item.cost - b.item.cost);
 
     // COUNTER — контр-предметы против конкретных врагов
     const counterScores = {};

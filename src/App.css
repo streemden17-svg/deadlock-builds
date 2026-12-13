@@ -1340,15 +1340,36 @@
 
 /* Подзаголовки «Начальные» и «Лейт» внутри колонки «Усиление» */
 .build-subtitle {
-  text-align: left;
-  font-size: 0.75rem;
-  font-weight: 700;
-  color: #8b8b9a;
+  text-align: center;
+  font-size: 0.95rem;
+  font-weight: 800;
+  color: #ffae3c;
   text-transform: uppercase;
-  letter-spacing: 1px;
-  margin: 14px 0 8px;
-  padding-left: 4px;
-  border-left: 2px solid #ffae3c;
+  letter-spacing: 2px;
+  margin: 22px 0 12px;
+  padding: 6px 0;
+  position: relative;
+}
+
+.build-subtitle::before,
+.build-subtitle::after {
+  content: '';
+  position: absolute;
+  top: 50%;
+  width: 20%;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, #ffae3c);
+  transform: translateY(-50%);
+}
+
+.build-subtitle::before {
+  left: 0;
+  background: linear-gradient(90deg, transparent, #ffae3c);
+}
+
+.build-subtitle::after {
+  right: 0;
+  background: linear-gradient(270deg, transparent, #ffae3c);
 }
 
 .build-subtitle:first-of-type {

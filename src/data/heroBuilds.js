@@ -1,4 +1,4 @@
-// АВТОМАТИЧЕСКИ СГЕНЕРИРОВАНО 2026-12-21 (UTC)
+// АВТОМАТИЧЕСКИ СГЕНЕРИРОВАНО 2026-12-28 (UTC)
 // Данные: Deadlock API. Не редактировать вручную — запустите update-builds.js.
 
 export const heroRoles = {
@@ -56,23 +56,23 @@ export const heroBuilds = {
       "Mystic Vulnerability",
       "Mystic Shot",
       "Compress Cooldown",
-      "Bullet Resist Shredder",
       "Weakening Headshot",
+      "Bullet Resist Shredder",
       "Stalker",
       "Melee Charge",
       "Spirit Strike"
     ],
     "offenseLate": [
+      "Rapid Recharge",
       "Scourge",
       "Glass Cannon",
-      "Magic Carpet",
       "Echo Shard",
-      "Escalating Exposure",
-      "Crippling Headshot",
+      "Magic Carpet",
       "Spirit Burn",
-      "Transcendent Cooldown",
+      "Escalating Exposure",
       "Silencer",
-      "Ethereal Shift"
+      "Crippling Headshot",
+      "Transcendent Cooldown"
     ],
     "defense": [
       {
@@ -87,8 +87,8 @@ export const heroBuilds = {
         "items": [
           "Witchmail",
           "Spirit Resilience",
-          "Enchanter's Emblem",
-          "Spirit Lifesteal"
+          "Spirit Lifesteal",
+          "Enchanter's Emblem"
         ],
         "vsThreat": "spirit",
         "label": "spirit"
@@ -116,8 +116,8 @@ export const heroBuilds = {
       {
         "items": [
           "Cheat Death",
-          "Divine Barrier",
           "Infuser",
+          "Divine Barrier",
           "Fortitude"
         ],
         "vsThreat": "burst",
@@ -126,13 +126,13 @@ export const heroBuilds = {
       {
         "items": [
           "Colossus",
-          "Juggernaut",
           "Diviner's Kevlar",
+          "Juggernaut",
           "Phantom Strike",
           "Healing Tempo",
           "Indomitable",
           "Spellbreaker",
-          "Plated Armor"
+          "Leech"
         ],
         "vsThreat": "any",
         "label": "универсально"
@@ -142,27 +142,27 @@ export const heroBuilds = {
   "Apollo": {
     "offenseEarly": [
       "Mystic Vulnerability",
-      "Slowing Bullets",
-      "Duration Extender",
       "Compress Cooldown",
-      "Bullet Resist Shredder",
       "Extra Spirit",
       "Improved Spirit",
       "Mystic Expansion",
-      "Weakening Headshot",
-      "Mystic Burst"
+      "Mystic Regeneration",
+      "Mystic Burst",
+      "Extra Charge",
+      "Suppressor",
+      "Fleetfoot"
     ],
     "offenseLate": [
+      "Rapid Recharge",
       "Mystic Reverb",
-      "Glass Cannon",
-      "Frenzy",
-      "Lucky Shot",
-      "Silencer",
       "Escalating Exposure",
       "Spirit Burn",
-      "Spellslinger",
+      "Ethereal Shift",
       "Scourge",
-      "Ethereal Shift"
+      "Lucky Shot",
+      "Frenzy",
+      "Spellslinger",
+      "Silencer"
     ],
     "defense": [
       {
@@ -205,24 +205,24 @@ export const heroBuilds = {
       },
       {
         "items": [
-          "Infuser",
           "Cheat Death",
+          "Infuser",
           "Divine Barrier",
-          "Fortitude"
+          "Healing Booster"
         ],
         "vsThreat": "burst",
         "label": "burst"
       },
       {
         "items": [
-          "Colossus",
-          "Diviner's Kevlar",
           "Indomitable",
-          "Siphon Bullets",
+          "Diviner's Kevlar",
           "Spellbreaker",
           "Healing Tempo",
-          "Juggernaut",
-          "Phantom Strike"
+          "Leech",
+          "Siphon Bullets",
+          "Warp Stone",
+          "Juggernaut"
         ],
         "vsThreat": "any",
         "label": "универсально"
@@ -238,21 +238,21 @@ export const heroBuilds = {
       "Mystic Vulnerability",
       "Extra Charge",
       "Mystic Regeneration",
-      "Extra Spirit",
       "Improved Spirit",
-      "Mystic Slow"
+      "Mystic Slow",
+      "Extra Spirit"
     ],
     "offenseLate": [
-      "Scourge",
       "Spirit Burn",
+      "Scourge",
       "Escalating Exposure",
       "Alchemical Fire",
+      "Arctic Blast",
       "Torment Pulse",
       "Boundless Spirit",
       "Greater Expansion",
       "Superior Duration",
-      "Arctic Blast",
-      "Transcendent Cooldown"
+      "Spellslinger"
     ],
     "defense": [
       {
@@ -266,8 +266,8 @@ export const heroBuilds = {
       {
         "items": [
           "Witchmail",
-          "Spirit Shielding",
           "Enchanter's Emblem",
+          "Spirit Shielding",
           "Spirit Resilience"
         ],
         "vsThreat": "spirit",
@@ -285,8 +285,8 @@ export const heroBuilds = {
       },
       {
         "items": [
-          "Debuff Reducer",
           "Unstoppable",
+          "Debuff Reducer",
           "Reactive Barrier",
           "Restorative Locket"
         ],
@@ -310,9 +310,9 @@ export const heroBuilds = {
           "Colossus",
           "Juggernaut",
           "Spellbreaker",
-          "Plated Armor",
-          "Grit",
-          "Enduring Speed"
+          "Veil Walker",
+          "Enduring Speed",
+          "Plated Armor"
         ],
         "vsThreat": "any",
         "label": "универсально"
@@ -324,25 +324,25 @@ export const heroBuilds = {
       "Weakening Headshot",
       "Bullet Resist Shredder",
       "Fleetfoot",
+      "Headshot Booster",
       "Stalker",
       "Rapid Rounds",
-      "Melee Charge",
-      "Headshot Booster",
       "Mystic Vulnerability",
-      "Spirit Sap",
-      "Spirit Strike"
+      "Melee Charge",
+      "Spirit Strike",
+      "Spirit Sap"
     ],
     "offenseLate": [
       "Spellslinger",
-      "Magic Carpet",
-      "Mystic Reverb",
-      "Silencer",
       "Frenzy",
+      "Rapid Recharge",
+      "Silencer",
+      "Mystic Reverb",
       "Spirit Burn",
+      "Magic Carpet",
       "Lucky Shot",
       "Crippling Headshot",
-      "Glass Cannon",
-      "Scourge"
+      "Glass Cannon"
     ],
     "defense": [
       {
@@ -356,8 +356,8 @@ export const heroBuilds = {
       {
         "items": [
           "Witchmail",
-          "Enchanter's Emblem",
           "Spirit Resilience",
+          "Enchanter's Emblem",
           "Spirit Lifesteal"
         ],
         "vsThreat": "spirit",
@@ -395,14 +395,14 @@ export const heroBuilds = {
       },
       {
         "items": [
+          "Siphon Bullets",
           "Phantom Strike",
           "Colossus",
-          "Siphon Bullets",
           "Diviner's Kevlar",
           "Healing Tempo",
-          "Vampiric Burst",
           "Juggernaut",
-          "Spellbreaker"
+          "Spellbreaker",
+          "Vampiric Burst"
         ],
         "vsThreat": "any",
         "label": "универсально"
@@ -412,27 +412,27 @@ export const heroBuilds = {
   "Billy": {
     "offenseEarly": [
       "Mystic Expansion",
-      "Bullet Resist Shredder",
       "Extra Charge",
+      "Bullet Resist Shredder",
       "Melee Charge",
-      "Duration Extender",
       "Stalker",
       "Spirit Strike",
       "Compress Cooldown",
-      "Mystic Vulnerability",
+      "Mystic Slow",
+      "Duration Extender",
       "Weakening Headshot"
     ],
     "offenseLate": [
       "Frenzy",
-      "Silencer",
       "Spellslinger",
-      "Echo Shard",
+      "Silencer",
       "Scourge",
+      "Lightning Scroll",
       "Lucky Shot",
       "Mystic Reverb",
-      "Glass Cannon",
       "Mercurial Magnum",
-      "Lightning Scroll"
+      "Glass Cannon",
+      "Spiritual Overflow"
     ],
     "defense": [
       {
@@ -503,9 +503,9 @@ export const heroBuilds = {
     "offenseEarly": [
       "Weakening Headshot",
       "Spirit Sap",
+      "Extra Charge",
       "Compress Cooldown",
       "Slowing Bullets",
-      "Extra Charge",
       "Fleetfoot",
       "Melee Charge",
       "Split Shot",
@@ -513,8 +513,8 @@ export const heroBuilds = {
       "Mystic Vulnerability"
     ],
     "offenseLate": [
-      "Frenzy",
       "Silencer",
+      "Frenzy",
       "Spellslinger",
       "Armor Piercer",
       "Crippling Headshot",
@@ -580,8 +580,8 @@ export const heroBuilds = {
           "Indomitable",
           "Healing Tempo",
           "Juggernaut",
-          "Phantom Strike",
           "Spellbreaker",
+          "Phantom Strike",
           "Siphon Bullets"
         ],
         "vsThreat": "any",
@@ -594,10 +594,10 @@ export const heroBuilds = {
       "Mystic Vulnerability",
       "Mystic Burst",
       "Opening Rounds",
-      "Spirit Shredder",
       "High-Velocity Rounds",
-      "Mystic Expansion",
       "Compress Cooldown",
+      "Mystic Expansion",
+      "Spirit Shredder",
       "Suppressor",
       "Extra Spirit",
       "Improved Spirit"
@@ -606,13 +606,13 @@ export const heroBuilds = {
       "Ethereal Shift",
       "Scourge",
       "Spirit Burn",
-      "Frenzy",
       "Spellslinger",
       "Silencer",
-      "Mystic Reverb",
-      "Armor Piercer",
+      "Frenzy",
       "Escalating Exposure",
-      "Refresher"
+      "Mystic Reverb",
+      "Refresher",
+      "Boundless Spirit"
     ],
     "defense": [
       {
@@ -637,8 +637,8 @@ export const heroBuilds = {
         "items": [
           "Bullet Lifesteal",
           "Weapon Shielding",
-          "Bullet Resilience",
-          "Battle Vest"
+          "Battle Vest",
+          "Bullet Resilience"
         ],
         "vsThreat": "bullet",
         "label": "bullet"
@@ -668,11 +668,11 @@ export const heroBuilds = {
           "Diviner's Kevlar",
           "Leech",
           "Indomitable",
-          "Colossus",
           "Spellbreaker",
-          "Phantom Strike",
+          "Healing Tempo",
           "Juggernaut",
-          "Healing Tempo"
+          "Warp Stone",
+          "Phantom Strike"
         ],
         "vsThreat": "any",
         "label": "универсально"
@@ -683,26 +683,26 @@ export const heroBuilds = {
     "offenseEarly": [
       "Intensifying Magazine",
       "Long Range",
-      "Opening Rounds",
       "Mystic Vulnerability",
+      "Opening Rounds",
       "Compress Cooldown",
-      "Mystic Expansion",
       "Improved Spirit",
+      "Mystic Expansion",
       "High-Velocity Rounds",
       "Mystic Burst",
       "Extra Spirit"
     ],
     "offenseLate": [
+      "Rapid Recharge",
       "Mystic Reverb",
-      "Spirit Burn",
       "Silencer",
-      "Escalating Exposure",
-      "Glass Cannon",
+      "Spirit Burn",
       "Spellslinger",
-      "Spiritual Overflow",
+      "Glass Cannon",
+      "Escalating Exposure",
       "Lucky Shot",
-      "Refresher",
-      "Frenzy"
+      "Spiritual Overflow",
+      "Refresher"
     ],
     "defense": [
       {
@@ -715,8 +715,8 @@ export const heroBuilds = {
       },
       {
         "items": [
-          "Enchanter's Emblem",
           "Witchmail",
+          "Enchanter's Emblem",
           "Spirit Lifesteal",
           "Spirit Resilience"
         ],
@@ -747,7 +747,7 @@ export const heroBuilds = {
         "items": [
           "Cheat Death",
           "Infuser",
-          "Fortitude",
+          "Divine Barrier",
           "Healing Booster"
         ],
         "vsThreat": "burst",
@@ -757,11 +757,11 @@ export const heroBuilds = {
         "items": [
           "Diviner's Kevlar",
           "Siphon Bullets",
-          "Leech",
-          "Indomitable",
           "Healing Tempo",
-          "Phantom Strike",
+          "Leech",
           "Colossus",
+          "Indomitable",
+          "Phantom Strike",
           "Vampiric Burst"
         ],
         "vsThreat": "any",
@@ -776,23 +776,23 @@ export const heroBuilds = {
       "Slowing Bullets",
       "Headshot Booster",
       "Bullet Resist Shredder",
+      "Compress Cooldown",
       "Melee Charge",
       "Fleetfoot",
       "Close Quarters",
-      "Compress Cooldown",
       "Stalker"
     ],
     "offenseLate": [
+      "Rapid Recharge",
       "Glass Cannon",
       "Spellslinger",
-      "Frenzy",
       "Lucky Shot",
+      "Frenzy",
       "Silencer",
       "Crippling Headshot",
       "Armor Piercer",
       "Ricochet",
-      "Mystic Reverb",
-      "Ethereal Shift"
+      "Mystic Reverb"
     ],
     "defense": [
       {
@@ -848,10 +848,10 @@ export const heroBuilds = {
           "Phantom Strike",
           "Siphon Bullets",
           "Colossus",
-          "Diviner's Kevlar",
           "Indomitable",
-          "Spellbreaker",
           "Juggernaut",
+          "Spellbreaker",
+          "Diviner's Kevlar",
           "Vampiric Burst"
         ],
         "vsThreat": "any",
@@ -873,16 +873,16 @@ export const heroBuilds = {
       "High-Velocity Rounds"
     ],
     "offenseLate": [
-      "Spellslinger",
       "Frenzy",
+      "Spellslinger",
       "Magic Carpet",
       "Lucky Shot",
       "Silencer",
       "Crippling Headshot",
       "Glass Cannon",
       "Spiritual Overflow",
-      "Armor Piercer",
-      "Berserker"
+      "Berserker",
+      "Armor Piercer"
     ],
     "defense": [
       {
@@ -938,9 +938,9 @@ export const heroBuilds = {
           "Siphon Bullets",
           "Diviner's Kevlar",
           "Indomitable",
-          "Vampiric Burst",
           "Healing Tempo",
           "Phantom Strike",
+          "Vampiric Burst",
           "Colossus",
           "Juggernaut"
         ],
@@ -957,22 +957,22 @@ export const heroBuilds = {
       "Restorative Shot",
       "Extra Spirit",
       "Titanic Magazine",
+      "Split Shot",
+      "Extended Magazine",
       "Compress Cooldown",
-      "Arcane Surge",
-      "Suppressor",
-      "Spirit Strike"
+      "Arcane Surge"
     ],
     "offenseLate": [
       "Magic Carpet",
-      "Ethereal Shift",
       "Silencer",
+      "Ethereal Shift",
+      "Spellslinger",
       "Spiritual Overflow",
       "Spirit Burn",
       "Escalating Exposure",
       "Mystic Reverb",
-      "Spellslinger",
-      "Frenzy",
-      "Scourge"
+      "Scourge",
+      "Frenzy"
     ],
     "defense": [
       {
@@ -988,7 +988,7 @@ export const heroBuilds = {
           "Witchmail",
           "Enchanter's Emblem",
           "Spirit Lifesteal",
-          "Spirit Resilience"
+          "Spirit Shielding"
         ],
         "vsThreat": "spirit",
         "label": "spirit"
@@ -996,8 +996,8 @@ export const heroBuilds = {
       {
         "items": [
           "Weapon Shielding",
-          "Bullet Resilience",
           "Bullet Lifesteal",
+          "Bullet Resilience",
           "Battle Vest"
         ],
         "vsThreat": "bullet",
@@ -1005,8 +1005,8 @@ export const heroBuilds = {
       },
       {
         "items": [
-          "Reactive Barrier",
           "Unstoppable",
+          "Reactive Barrier",
           "Debuff Reducer",
           "Dispel Magic"
         ],
@@ -1018,7 +1018,7 @@ export const heroBuilds = {
           "Cheat Death",
           "Infuser",
           "Divine Barrier",
-          "Healing Booster"
+          "Fortitude"
         ],
         "vsThreat": "burst",
         "label": "burst"
@@ -1029,10 +1029,10 @@ export const heroBuilds = {
           "Diviner's Kevlar",
           "Phantom Strike",
           "Juggernaut",
-          "Grit",
           "Indomitable",
+          "Leech",
           "Healing Tempo",
-          "Stamina Mastery"
+          "Grit"
         ],
         "vsThreat": "any",
         "label": "универсально"
@@ -1045,24 +1045,24 @@ export const heroBuilds = {
       "Mystic Slow",
       "Weakening Headshot",
       "Mystic Vulnerability",
-      "Quicksilver Reload",
       "Kinetic Dash",
-      "Mystic Shot",
+      "Quicksilver Reload",
       "Active Reload",
+      "Mystic Shot",
       "Recharging Rush",
-      "Long Range"
+      "Bullet Resist Shredder"
     ],
     "offenseLate": [
       "Lucky Shot",
-      "Armor Piercer",
-      "Frenzy",
       "Spellslinger",
-      "Mystic Reverb",
-      "Spiritual Overflow",
+      "Armor Piercer",
       "Silencer",
+      "Frenzy",
+      "Spiritual Overflow",
+      "Mystic Reverb",
       "Escalating Exposure",
-      "Spirit Burn",
-      "Lightning Scroll"
+      "Lightning Scroll",
+      "Spirit Burn"
     ],
     "defense": [
       {
@@ -1075,8 +1075,8 @@ export const heroBuilds = {
       },
       {
         "items": [
-          "Spirit Lifesteal",
           "Witchmail",
+          "Spirit Lifesteal",
           "Enchanter's Emblem",
           "Spirit Shielding"
         ],
@@ -1105,8 +1105,8 @@ export const heroBuilds = {
       },
       {
         "items": [
-          "Infuser",
           "Cheat Death",
+          "Infuser",
           "Divine Barrier",
           "Healing Booster"
         ],
@@ -1118,8 +1118,8 @@ export const heroBuilds = {
           "Healing Tempo",
           "Siphon Bullets",
           "Indomitable",
-          "Diviner's Kevlar",
           "Vampiric Burst",
+          "Diviner's Kevlar",
           "Leech",
           "Spellbreaker",
           "Juggernaut"
@@ -1136,20 +1136,20 @@ export const heroBuilds = {
       "Weakening Headshot",
       "Bullet Resist Shredder",
       "Improved Spirit",
-      "Spirit Sap",
       "High-Velocity Rounds",
+      "Spirit Sap",
       "Recharging Rush",
       "Fleetfoot",
       "Extra Spirit"
     ],
     "offenseLate": [
       "Frenzy",
-      "Silencer",
       "Spellslinger",
+      "Silencer",
       "Mercurial Magnum",
       "Boundless Spirit",
-      "Spiritual Overflow",
       "Glass Cannon",
+      "Spiritual Overflow",
       "Lucky Shot",
       "Crippling Headshot",
       "Escalating Exposure"
@@ -1196,9 +1196,9 @@ export const heroBuilds = {
       {
         "items": [
           "Cheat Death",
-          "Divine Barrier",
           "Healing Booster",
-          "Infuser"
+          "Divine Barrier",
+          "Fortitude"
         ],
         "vsThreat": "burst",
         "label": "burst"
@@ -1222,27 +1222,27 @@ export const heroBuilds = {
   "Holliday": {
     "offenseEarly": [
       "Mystic Vulnerability",
-      "Weakening Headshot",
       "Spirit Sap",
       "Melee Charge",
+      "Weakening Headshot",
       "Duration Extender",
-      "Extended Magazine",
       "Spirit Strike",
-      "Quicksilver Reload",
+      "Extended Magazine",
       "High-Velocity Rounds",
+      "Quicksilver Reload",
       "Titanic Magazine"
     ],
     "offenseLate": [
       "Frenzy",
-      "Spellslinger",
       "Mystic Reverb",
-      "Silencer",
-      "Lucky Shot",
+      "Spellslinger",
       "Spiritual Overflow",
+      "Silencer",
       "Escalating Exposure",
-      "Armor Piercer",
+      "Lucky Shot",
       "Spirit Burn",
-      "Scourge"
+      "Focus Lens",
+      "Lightning Scroll"
     ],
     "defense": [
       {
@@ -1276,8 +1276,8 @@ export const heroBuilds = {
       {
         "items": [
           "Debuff Reducer",
-          "Dispel Magic",
           "Unstoppable",
+          "Dispel Magic",
           "Reactive Barrier"
         ],
         "vsThreat": "control",
@@ -1287,8 +1287,8 @@ export const heroBuilds = {
         "items": [
           "Cheat Death",
           "Divine Barrier",
-          "Infuser",
-          "Fortitude"
+          "Fortitude",
+          "Infuser"
         ],
         "vsThreat": "burst",
         "label": "burst"
@@ -1298,11 +1298,11 @@ export const heroBuilds = {
           "Diviner's Kevlar",
           "Vampiric Burst",
           "Colossus",
-          "Healing Tempo",
           "Leech",
           "Siphon Bullets",
+          "Phantom Strike",
           "Indomitable",
-          "Phantom Strike"
+          "Spellbreaker"
         ],
         "vsThreat": "any",
         "label": "универсально"
@@ -1316,23 +1316,23 @@ export const heroBuilds = {
       "Mystic Slow",
       "Mystic Expansion",
       "Suppressor",
+      "Fleetfoot",
+      "Spirit Shredder",
       "Mystic Vulnerability",
       "Extra Charge",
-      "Spirit Shredder",
-      "Mystic Regeneration",
-      "Fleetfoot"
+      "Mystic Regeneration"
     ],
     "offenseLate": [
       "Mystic Reverb",
-      "Arctic Blast",
       "Lightning Scroll",
-      "Scourge",
       "Spellslinger",
+      "Arctic Blast",
       "Mercurial Magnum",
       "Spirit Burn",
+      "Silencer",
       "Ethereal Shift",
-      "Frenzy",
-      "Silencer"
+      "Scourge",
+      "Frenzy"
     ],
     "defense": [
       {
@@ -1348,7 +1348,7 @@ export const heroBuilds = {
           "Witchmail",
           "Enchanter's Emblem",
           "Spirit Lifesteal",
-          "Spirit Resilience"
+          "Spirit Shielding"
         ],
         "vsThreat": "spirit",
         "label": "spirit"
@@ -1367,8 +1367,8 @@ export const heroBuilds = {
         "items": [
           "Unstoppable",
           "Reactive Barrier",
-          "Dispel Magic",
-          "Debuff Reducer"
+          "Debuff Reducer",
+          "Dispel Magic"
         ],
         "vsThreat": "control",
         "label": "control"
@@ -1405,24 +1405,24 @@ export const heroBuilds = {
       "Duration Extender",
       "Extra Spirit",
       "Mystic Slow",
-      "Compress Cooldown",
-      "Weakening Headshot",
       "Improved Spirit",
+      "Compress Cooldown",
+      "Bullet Resist Shredder",
       "Arcane Surge",
       "Melee Charge",
-      "Bullet Resist Shredder"
+      "Weakening Headshot"
     ],
     "offenseLate": [
-      "Scourge",
       "Spirit Burn",
+      "Scourge",
       "Mystic Reverb",
-      "Echo Shard",
       "Silencer",
+      "Echo Shard",
       "Lucky Shot",
       "Escalating Exposure",
       "Crippling Headshot",
       "Lightning Scroll",
-      "Arctic Blast"
+      "Frenzy"
     ],
     "defense": [
       {
@@ -1448,16 +1448,16 @@ export const heroBuilds = {
           "Battle Vest",
           "Bullet Lifesteal",
           "Bullet Resilience",
-          "Return Fire"
+          "Weapon Shielding"
         ],
         "vsThreat": "bullet",
         "label": "bullet"
       },
       {
         "items": [
+          "Unstoppable",
           "Restorative Locket",
           "Dispel Magic",
-          "Unstoppable",
           "Debuff Reducer"
         ],
         "vsThreat": "control",
@@ -1477,12 +1477,12 @@ export const heroBuilds = {
         "items": [
           "Diviner's Kevlar",
           "Healing Tempo",
-          "Colossus",
           "Siphon Bullets",
+          "Colossus",
           "Phantom Strike",
+          "Veil Walker",
           "Leech",
-          "Indomitable",
-          "Trophy Collector"
+          "Indomitable"
         ],
         "vsThreat": "any",
         "label": "универсально"
@@ -1492,27 +1492,27 @@ export const heroBuilds = {
   "Kelvin": {
     "offenseEarly": [
       "Duration Extender",
-      "Mystic Vulnerability",
       "Compress Cooldown",
+      "Mystic Vulnerability",
       "Mystic Expansion",
       "Improved Spirit",
-      "Extra Spirit",
       "Extra Charge",
+      "Extra Spirit",
       "Mystic Burst",
-      "Arcane Surge",
-      "Mystic Slow"
+      "Recharging Rush",
+      "Fleetfoot"
     ],
     "offenseLate": [
       "Mystic Reverb",
       "Spirit Burn",
       "Scourge",
+      "Lucky Shot",
+      "Arctic Blast",
       "Echo Shard",
+      "Ethereal Shift",
       "Escalating Exposure",
-      "Boundless Spirit",
-      "Torment Pulse",
-      "Refresher",
-      "Transcendent Cooldown",
-      "Ethereal Shift"
+      "Frenzy",
+      "Refresher"
     ],
     "defense": [
       {
@@ -1570,9 +1570,9 @@ export const heroBuilds = {
           "Healing Tempo",
           "Juggernaut",
           "Leech",
-          "Spellbreaker",
           "Colossus",
-          "Trophy Collector"
+          "Spellbreaker",
+          "Phantom Strike"
         ],
         "vsThreat": "any",
         "label": "универсально"
@@ -1585,8 +1585,8 @@ export const heroBuilds = {
       "Suppressor",
       "Monster Rounds",
       "Compress Cooldown",
-      "Improved Spirit",
       "Mystic Expansion",
+      "Improved Spirit",
       "Arcane Surge",
       "Mystic Burst",
       "Extra Spirit",
@@ -1594,15 +1594,15 @@ export const heroBuilds = {
     ],
     "offenseLate": [
       "Spirit Burn",
+      "Lucky Shot",
       "Refresher",
       "Mystic Reverb",
       "Boundless Spirit",
       "Escalating Exposure",
-      "Lucky Shot",
       "Echo Shard",
-      "Greater Expansion",
-      "Ethereal Shift",
-      "Spiritual Overflow"
+      "Spiritual Overflow",
+      "Arctic Blast",
+      "Frenzy"
     ],
     "defense": [
       {
@@ -1658,11 +1658,11 @@ export const heroBuilds = {
           "Diviner's Kevlar",
           "Warp Stone",
           "Phantom Strike",
-          "Extra Regen",
           "Juggernaut",
+          "Healing Tempo",
+          "Extra Regen",
           "Spellbreaker",
-          "Leech",
-          "Healing Tempo"
+          "Leech"
         ],
         "vsThreat": "any",
         "label": "универсально"
@@ -1679,8 +1679,8 @@ export const heroBuilds = {
       "Restorative Shot",
       "Quicksilver Reload",
       "Mystic Expansion",
-      "Compress Cooldown",
-      "Extra Charge"
+      "Extra Charge",
+      "Compress Cooldown"
     ],
     "offenseLate": [
       "Spellslinger",
@@ -1746,13 +1746,13 @@ export const heroBuilds = {
       {
         "items": [
           "Siphon Bullets",
-          "Healing Tempo",
           "Diviner's Kevlar",
+          "Healing Tempo",
           "Indomitable",
+          "Veil Walker",
           "Spellbreaker",
-          "Juggernaut",
           "Leech",
-          "Colossus"
+          "Juggernaut"
         ],
         "vsThreat": "any",
         "label": "универсально"
@@ -1773,16 +1773,16 @@ export const heroBuilds = {
       "Extra Charge"
     ],
     "offenseLate": [
-      "Spirit Burn",
       "Magic Carpet",
+      "Spirit Burn",
       "Mystic Reverb",
       "Refresher",
-      "Lightning Scroll",
       "Echo Shard",
-      "Escalating Exposure",
+      "Lightning Scroll",
       "Spellslinger",
-      "Boundless Spirit",
-      "Silencer"
+      "Escalating Exposure",
+      "Silencer",
+      "Boundless Spirit"
     ],
     "defense": [
       {
@@ -1825,8 +1825,8 @@ export const heroBuilds = {
       },
       {
         "items": [
-          "Cheat Death",
           "Infuser",
+          "Cheat Death",
           "Divine Barrier",
           "Healing Booster"
         ],
@@ -1838,11 +1838,11 @@ export const heroBuilds = {
           "Diviner's Kevlar",
           "Indomitable",
           "Healing Tempo",
+          "Grit",
           "Trophy Collector",
           "Stamina Mastery",
           "Juggernaut",
-          "Grit",
-          "Extra Stamina"
+          "Siphon Bullets"
         ],
         "vsThreat": "any",
         "label": "универсально"
@@ -1852,27 +1852,27 @@ export const heroBuilds = {
   "Mina": {
     "offenseEarly": [
       "Weakening Headshot",
-      "Extra Charge",
-      "Mystic Vulnerability",
       "Compress Cooldown",
+      "Mystic Vulnerability",
       "Mystic Slow",
+      "Extra Charge",
       "Spirit Shredder",
-      "Mystic Shot",
       "Mystic Expansion",
+      "Mystic Shot",
       "Spirit Sap",
       "Quicksilver Reload"
     ],
     "offenseLate": [
       "Spellslinger",
+      "Rapid Recharge",
       "Mystic Reverb",
       "Ethereal Shift",
       "Silencer",
       "Crippling Headshot",
       "Spiritual Overflow",
-      "Frenzy",
       "Escalating Exposure",
       "Lightning Scroll",
-      "Echo Shard"
+      "Frenzy"
     ],
     "defense": [
       {
@@ -1927,12 +1927,12 @@ export const heroBuilds = {
         "items": [
           "Diviner's Kevlar",
           "Siphon Bullets",
+          "Healing Tempo",
           "Spellbreaker",
           "Indomitable",
           "Phantom Strike",
-          "Healing Tempo",
           "Colossus",
-          "Juggernaut"
+          "Leech"
         ],
         "vsThreat": "any",
         "label": "универсально"
@@ -1943,26 +1943,26 @@ export const heroBuilds = {
     "offenseEarly": [
       "Weakening Headshot",
       "Spirit Shredder",
-      "Spirit Strike",
-      "Bullet Resist Shredder",
       "Recharging Rush",
       "Suppressor",
-      "Extended Magazine",
       "Titanic Magazine",
+      "Fleetfoot",
+      "Extended Magazine",
       "Mystic Vulnerability",
+      "Bullet Resist Shredder",
       "Compress Cooldown"
     ],
     "offenseLate": [
       "Silencer",
       "Crippling Headshot",
       "Spellslinger",
-      "Refresher",
       "Spiritual Overflow",
-      "Spirit Burn",
-      "Mystic Reverb",
-      "Glass Cannon",
+      "Refresher",
       "Scourge",
-      "Blood Tribute"
+      "Glass Cannon",
+      "Frenzy",
+      "Mystic Reverb",
+      "Spirit Burn"
     ],
     "defense": [
       {
@@ -1995,8 +1995,8 @@ export const heroBuilds = {
       },
       {
         "items": [
-          "Dispel Magic",
           "Restorative Locket",
+          "Dispel Magic",
           "Unstoppable",
           "Reactive Barrier"
         ],
@@ -2017,12 +2017,12 @@ export const heroBuilds = {
         "items": [
           "Diviner's Kevlar",
           "Siphon Bullets",
-          "Colossus",
           "Healing Tempo",
-          "Indomitable",
+          "Colossus",
           "Leech",
+          "Indomitable",
           "Juggernaut",
-          "Vampiric Burst"
+          "Spellbreaker"
         ],
         "vsThreat": "any",
         "label": "универсально"
@@ -2036,29 +2036,29 @@ export const heroBuilds = {
       "Duration Extender",
       "Compress Cooldown",
       "Mystic Expansion",
-      "Mystic Slow",
       "Quicksilver Reload",
-      "Improved Spirit",
       "Mystic Burst",
+      "Improved Spirit",
+      "Mystic Slow",
       "Extra Spirit"
     ],
     "offenseLate": [
+      "Rapid Recharge",
       "Spirit Burn",
       "Mystic Reverb",
       "Escalating Exposure",
       "Scourge",
       "Refresher",
       "Spellslinger",
-      "Ethereal Shift",
       "Magic Carpet",
-      "Lightning Scroll",
-      "Boundless Spirit"
+      "Ethereal Shift",
+      "Frenzy"
     ],
     "defense": [
       {
         "items": [
-          "Healbane",
-          "Inhibitor"
+          "Inhibitor",
+          "Healbane"
         ],
         "vsThreat": "heal",
         "label": "heal"
@@ -2075,8 +2075,8 @@ export const heroBuilds = {
       },
       {
         "items": [
-          "Bullet Resilience",
           "Battle Vest",
+          "Bullet Resilience",
           "Bullet Lifesteal",
           "Return Fire"
         ],
@@ -2105,11 +2105,11 @@ export const heroBuilds = {
       },
       {
         "items": [
-          "Colossus",
           "Diviner's Kevlar",
+          "Colossus",
           "Phantom Strike",
-          "Juggernaut",
           "Healing Tempo",
+          "Juggernaut",
           "Indomitable",
           "Spellbreaker",
           "Leech"
@@ -2127,8 +2127,8 @@ export const heroBuilds = {
       "Duration Extender",
       "Arcane Surge",
       "Monster Rounds",
-      "Extra Spirit",
       "Compress Cooldown",
+      "Extra Spirit",
       "Improved Spirit",
       "Mystic Expansion"
     ],
@@ -2136,12 +2136,12 @@ export const heroBuilds = {
       "Spirit Burn",
       "Scourge",
       "Ethereal Shift",
-      "Magic Carpet",
       "Lightning Scroll",
-      "Echo Shard",
-      "Crippling Headshot",
       "Escalating Exposure",
+      "Echo Shard",
       "Mystic Reverb",
+      "Magic Carpet",
+      "Berserker",
       "Spiritual Overflow"
     ],
     "defense": [
@@ -2199,8 +2199,8 @@ export const heroBuilds = {
           "Leech",
           "Siphon Bullets",
           "Indomitable",
-          "Colossus",
           "Juggernaut",
+          "Colossus",
           "Trophy Collector",
           "Sprint Boots"
         ],
@@ -2214,25 +2214,25 @@ export const heroBuilds = {
       "Mystic Burst",
       "Duration Extender",
       "Mystic Vulnerability",
-      "Compress Cooldown",
-      "Improved Spirit",
       "Mystic Slow",
+      "Improved Spirit",
+      "Compress Cooldown",
       "Mystic Expansion",
       "Extra Spirit",
       "Extra Charge",
       "Bullet Resist Shredder"
     ],
     "offenseLate": [
+      "Frenzy",
       "Mystic Reverb",
       "Spirit Burn",
       "Scourge",
       "Refresher",
-      "Frenzy",
       "Echo Shard",
+      "Silencer",
       "Escalating Exposure",
-      "Magic Carpet",
-      "Lightning Scroll",
-      "Boundless Spirit"
+      "Spellslinger",
+      "Lightning Scroll"
     ],
     "defense": [
       {
@@ -2255,8 +2255,8 @@ export const heroBuilds = {
       },
       {
         "items": [
-          "Battle Vest",
           "Weapon Shielding",
+          "Battle Vest",
           "Bullet Lifesteal",
           "Bullet Resilience"
         ],
@@ -2288,11 +2288,11 @@ export const heroBuilds = {
           "Diviner's Kevlar",
           "Healing Tempo",
           "Indomitable",
+          "Colossus",
           "Siphon Bullets",
           "Trophy Collector",
-          "Colossus",
           "Healing Booster",
-          "Majestic Leap"
+          "Leech"
         ],
         "vsThreat": "any",
         "label": "универсально"
@@ -2305,23 +2305,23 @@ export const heroBuilds = {
       "Mystic Vulnerability",
       "Mystic Slow",
       "Arcane Surge",
-      "Duration Extender",
       "Extra Spirit",
-      "Mystic Expansion",
-      "Compress Cooldown",
+      "Duration Extender",
       "Improved Spirit",
-      "Quicksilver Reload"
+      "Mystic Expansion",
+      "Fleetfoot",
+      "Compress Cooldown"
     ],
     "offenseLate": [
       "Magic Carpet",
       "Lightning Scroll",
-      "Scourge",
-      "Lucky Shot",
-      "Spirit Burn",
       "Spiritual Overflow",
+      "Spirit Burn",
+      "Lucky Shot",
+      "Scourge",
       "Glass Cannon",
+      "Silencer",
       "Crippling Headshot",
-      "Spellslinger",
       "Escalating Exposure"
     ],
     "defense": [
@@ -2377,12 +2377,12 @@ export const heroBuilds = {
         "items": [
           "Diviner's Kevlar",
           "Siphon Bullets",
-          "Colossus",
-          "Phantom Strike",
           "Juggernaut",
           "Leech",
+          "Healing Tempo",
+          "Phantom Strike",
           "Indomitable",
-          "Vampiric Burst"
+          "Spellbreaker"
         ],
         "vsThreat": "any",
         "label": "универсально"
@@ -2391,28 +2391,28 @@ export const heroBuilds = {
   },
   "Pocket": {
     "offenseEarly": [
+      "Extra Charge",
       "Extra Spirit",
       "Improved Spirit",
       "Mystic Vulnerability",
       "Weakening Headshot",
       "Mystic Slow",
-      "Mystic Shot",
       "Duration Extender",
-      "Spirit Shredder",
-      "Arcane Surge",
-      "Mystic Regeneration"
+      "Mystic Regeneration",
+      "Mystic Shot",
+      "Arcane Surge"
     ],
     "offenseLate": [
+      "Rapid Recharge",
       "Mystic Reverb",
       "Ethereal Shift",
       "Spiritual Overflow",
       "Scourge",
       "Escalating Exposure",
-      "Echo Shard",
-      "Frenzy",
       "Spellslinger",
       "Lucky Shot",
-      "Crippling Headshot"
+      "Crippling Headshot",
+      "Boundless Spirit"
     ],
     "defense": [
       {
@@ -2446,8 +2446,8 @@ export const heroBuilds = {
       {
         "items": [
           "Unstoppable",
-          "Debuff Reducer",
           "Reactive Barrier",
+          "Debuff Reducer",
           "Dispel Magic"
         ],
         "vsThreat": "control",
@@ -2458,7 +2458,7 @@ export const heroBuilds = {
           "Cheat Death",
           "Infuser",
           "Divine Barrier",
-          "Fortitude"
+          "Healing Nova"
         ],
         "vsThreat": "burst",
         "label": "burst"
@@ -2469,10 +2469,10 @@ export const heroBuilds = {
           "Phantom Strike",
           "Indomitable",
           "Leech",
-          "Spellbreaker",
           "Healing Tempo",
-          "Siphon Bullets",
-          "Juggernaut"
+          "Juggernaut",
+          "Spellbreaker",
+          "Siphon Bullets"
         ],
         "vsThreat": "any",
         "label": "универсально"
@@ -2486,11 +2486,11 @@ export const heroBuilds = {
       "Mystic Expansion",
       "Fleetfoot",
       "High-Velocity Rounds",
-      "Slowing Bullets",
       "Opening Rounds",
       "Titanic Magazine",
-      "Duration Extender",
-      "Monster Rounds"
+      "Slowing Bullets",
+      "Monster Rounds",
+      "Duration Extender"
     ],
     "offenseLate": [
       "Mystic Reverb",
@@ -2499,10 +2499,10 @@ export const heroBuilds = {
       "Frenzy",
       "Lucky Shot",
       "Glass Cannon",
-      "Sharpshooter",
       "Silencer",
       "Greater Expansion",
-      "Magic Carpet"
+      "Sharpshooter",
+      "Hollow Point"
     ],
     "defense": [
       {
@@ -2517,8 +2517,8 @@ export const heroBuilds = {
         "items": [
           "Witchmail",
           "Spirit Resilience",
-          "Spirit Lifesteal",
-          "Enchanter's Emblem"
+          "Enchanter's Emblem",
+          "Spirit Lifesteal"
         ],
         "vsThreat": "spirit",
         "label": "spirit"
@@ -2537,8 +2537,8 @@ export const heroBuilds = {
         "items": [
           "Debuff Reducer",
           "Unstoppable",
-          "Reactive Barrier",
-          "Dispel Magic"
+          "Dispel Magic",
+          "Reactive Barrier"
         ],
         "vsThreat": "control",
         "label": "control"
@@ -2559,8 +2559,8 @@ export const heroBuilds = {
           "Colossus",
           "Juggernaut",
           "Diviner's Kevlar",
-          "Trophy Collector",
           "Vampiric Burst",
+          "Trophy Collector",
           "Enduring Speed",
           "Extra Health"
         ],
@@ -2574,23 +2574,23 @@ export const heroBuilds = {
       "Weakening Headshot",
       "Mystic Slow",
       "Mystic Vulnerability",
+      "Slowing Bullets",
       "Fleetfoot",
-      "Duration Extender",
       "Long Range",
+      "Duration Extender",
       "Mystic Burst",
       "Mystic Expansion",
-      "Slowing Bullets",
       "Compress Cooldown"
     ],
     "offenseLate": [
       "Frenzy",
       "Armor Piercer",
-      "Lucky Shot",
-      "Spellslinger",
       "Silencer",
+      "Spellslinger",
+      "Lucky Shot",
       "Crippling Headshot",
-      "Mystic Reverb",
       "Spiritual Overflow",
+      "Mystic Reverb",
       "Spirit Burn",
       "Escalating Exposure"
     ],
@@ -2646,12 +2646,12 @@ export const heroBuilds = {
       {
         "items": [
           "Diviner's Kevlar",
-          "Colossus",
           "Juggernaut",
+          "Colossus",
           "Indomitable",
-          "Healing Tempo",
           "Phantom Strike",
           "Spellbreaker",
+          "Healing Tempo",
           "Vampiric Burst"
         ],
         "vsThreat": "any",
@@ -2661,11 +2661,11 @@ export const heroBuilds = {
   },
   "Seven": {
     "offenseEarly": [
-      "Mystic Slow",
       "Bullet Resist Shredder",
-      "Compress Cooldown",
+      "Mystic Slow",
       "Duration Extender",
       "Mystic Expansion",
+      "Compress Cooldown",
       "Spirit Shredder",
       "Improved Spirit",
       "Extra Charge",
@@ -2675,14 +2675,14 @@ export const heroBuilds = {
     "offenseLate": [
       "Spirit Burn",
       "Lightning Scroll",
-      "Mystic Reverb",
       "Mercurial Magnum",
+      "Mystic Reverb",
       "Boundless Spirit",
       "Spiritual Overflow",
-      "Magic Carpet",
-      "Refresher",
       "Transcendent Cooldown",
-      "Escalating Exposure"
+      "Refresher",
+      "Magic Carpet",
+      "Crippling Headshot"
     ],
     "defense": [
       {
@@ -2716,8 +2716,8 @@ export const heroBuilds = {
       {
         "items": [
           "Unstoppable",
-          "Debuff Reducer",
           "Reactive Barrier",
+          "Debuff Reducer",
           "Dispel Magic"
         ],
         "vsThreat": "control",
@@ -2739,10 +2739,10 @@ export const heroBuilds = {
           "Indomitable",
           "Trophy Collector",
           "Leech",
-          "Juggernaut",
           "Spellbreaker",
-          "Grit",
-          "Healing Tempo"
+          "Juggernaut",
+          "Healing Tempo",
+          "Grit"
         ],
         "vsThreat": "any",
         "label": "универсально"
@@ -2752,11 +2752,11 @@ export const heroBuilds = {
   "Shiv": {
     "offenseEarly": [
       "Compress Cooldown",
-      "Mystic Burst",
       "Mystic Vulnerability",
-      "Weakening Headshot",
+      "Mystic Burst",
       "Mystic Expansion",
       "Melee Charge",
+      "Weakening Headshot",
       "Spirit Strike",
       "Extra Charge",
       "Restorative Shot",
@@ -2767,12 +2767,12 @@ export const heroBuilds = {
       "Scourge",
       "Mystic Reverb",
       "Spirit Burn",
-      "Spellslinger",
       "Frenzy",
-      "Crippling Headshot",
+      "Spellslinger",
       "Lucky Shot",
-      "Echo Shard",
-      "Armor Piercer"
+      "Armor Piercer",
+      "Crippling Headshot",
+      "Silencer"
     ],
     "defense": [
       {
@@ -2827,10 +2827,10 @@ export const heroBuilds = {
         "items": [
           "Diviner's Kevlar",
           "Juggernaut",
-          "Colossus",
-          "Phantom Strike",
           "Healing Tempo",
           "Spellbreaker",
+          "Colossus",
+          "Phantom Strike",
           "Siphon Bullets",
           "Indomitable"
         ],
@@ -2842,27 +2842,27 @@ export const heroBuilds = {
   "Silver": {
     "offenseEarly": [
       "Duration Extender",
-      "Mystic Expansion",
-      "Compress Cooldown",
       "Bullet Resist Shredder",
+      "Mystic Expansion",
       "Slowing Bullets",
-      "Stalker",
+      "Compress Cooldown",
       "Mystic Burst",
+      "Stalker",
       "Restorative Shot",
-      "Close Quarters",
-      "Melee Charge"
+      "Mystic Slow",
+      "Close Quarters"
     ],
     "offenseLate": [
+      "Rapid Recharge",
       "Silencer",
       "Frenzy",
       "Spellslinger",
-      "Glass Cannon",
       "Ricochet",
+      "Glass Cannon",
       "Scourge",
-      "Lucky Shot",
       "Spiritual Overflow",
-      "Lightning Scroll",
-      "Transcendent Cooldown"
+      "Lucky Shot",
+      "Lightning Scroll"
     ],
     "defense": [
       {
@@ -2905,8 +2905,8 @@ export const heroBuilds = {
       },
       {
         "items": [
-          "Divine Barrier",
           "Cheat Death",
+          "Divine Barrier",
           "Infuser",
           "Fortitude"
         ],
@@ -2934,22 +2934,22 @@ export const heroBuilds = {
       "Fleetfoot",
       "Mystic Slow",
       "Mystic Vulnerability",
-      "Bullet Resist Shredder",
-      "Slowing Bullets",
       "Compress Cooldown",
       "Quicksilver Reload",
       "Duration Extender",
       "Mystic Burst",
-      "Extended Magazine"
+      "Extended Magazine",
+      "Bullet Resist Shredder",
+      "Titanic Magazine"
     ],
     "offenseLate": [
       "Magic Carpet",
-      "Spellslinger",
-      "Mystic Reverb",
       "Scourge",
-      "Spiritual Overflow",
-      "Spirit Burn",
+      "Mystic Reverb",
       "Ethereal Shift",
+      "Spirit Burn",
+      "Spiritual Overflow",
+      "Spellslinger",
       "Lightning Scroll",
       "Mercurial Magnum",
       "Silencer"
@@ -3005,13 +3005,13 @@ export const heroBuilds = {
       },
       {
         "items": [
-          "Colossus",
           "Diviner's Kevlar",
+          "Colossus",
           "Phantom Strike",
-          "Juggernaut",
-          "Indomitable",
           "Healing Tempo",
           "Siphon Bullets",
+          "Juggernaut",
+          "Indomitable",
           "Leech"
         ],
         "vsThreat": "any",
@@ -3021,28 +3021,28 @@ export const heroBuilds = {
   },
   "Solomon": {
     "offenseEarly": [
-      "Extra Charge",
       "Mystic Vulnerability",
-      "Mystic Regeneration",
+      "Extra Charge",
       "Mystic Slow",
       "Mystic Burst",
+      "Mystic Regeneration",
       "Mystic Expansion",
-      "Suppressor",
       "Improved Spirit",
       "Compress Cooldown",
-      "Extra Spirit"
+      "Extra Spirit",
+      "Suppressor"
     ],
     "offenseLate": [
+      "Rapid Recharge",
       "Mystic Reverb",
       "Magic Carpet",
       "Scourge",
-      "Blood Tribute",
       "Spirit Burn",
       "Ethereal Shift",
-      "Escalating Exposure",
       "Silencer",
-      "Lightning Scroll",
-      "Spiritual Overflow"
+      "Escalating Exposure",
+      "Blood Tribute",
+      "Lightning Scroll"
     ],
     "defense": [
       {
@@ -3068,7 +3068,7 @@ export const heroBuilds = {
           "Bullet Lifesteal",
           "Bullet Resilience",
           "Battle Vest",
-          "Weapon Shielding"
+          "Return Fire"
         ],
         "vsThreat": "bullet",
         "label": "bullet"
@@ -3099,10 +3099,10 @@ export const heroBuilds = {
           "Siphon Bullets",
           "Phantom Strike",
           "Leech",
-          "Indomitable",
-          "Trophy Collector",
           "Juggernaut",
-          "Sprint Boots"
+          "Colossus",
+          "Indomitable",
+          "Trophy Collector"
         ],
         "vsThreat": "any",
         "label": "универсально"
@@ -3113,26 +3113,26 @@ export const heroBuilds = {
     "offenseEarly": [
       "Weakening Headshot",
       "Mystic Vulnerability",
-      "Quicksilver Reload",
-      "Improved Spirit",
+      "Fleetfoot",
       "Extra Spirit",
       "Mystic Shot",
+      "Improved Spirit",
       "Duration Extender",
+      "Quicksilver Reload",
       "Compress Cooldown",
-      "Spirit Sap",
-      "Recharging Rush"
+      "Arcane Surge"
     ],
     "offenseLate": [
       "Frenzy",
-      "Magic Carpet",
       "Spellslinger",
+      "Magic Carpet",
       "Mystic Reverb",
       "Armor Piercer",
       "Silencer",
-      "Scourge",
       "Spirit Burn",
-      "Spiritual Overflow",
-      "Escalating Exposure"
+      "Scourge",
+      "Glass Cannon",
+      "Spiritual Overflow"
     ],
     "defense": [
       {
@@ -3148,7 +3148,7 @@ export const heroBuilds = {
           "Witchmail",
           "Spirit Lifesteal",
           "Enchanter's Emblem",
-          "Spirit Shielding"
+          "Spirit Resilience"
         ],
         "vsThreat": "spirit",
         "label": "spirit"
@@ -3186,13 +3186,13 @@ export const heroBuilds = {
       {
         "items": [
           "Diviner's Kevlar",
-          "Siphon Bullets",
           "Colossus",
-          "Indomitable",
+          "Siphon Bullets",
           "Healing Tempo",
+          "Indomitable",
           "Juggernaut",
           "Spellbreaker",
-          "Phantom Strike"
+          "Vampiric Burst"
         ],
         "vsThreat": "any",
         "label": "универсально"
@@ -3201,28 +3201,28 @@ export const heroBuilds = {
   },
   "Venator": {
     "offenseEarly": [
-      "Mystic Expansion",
       "Fleetfoot",
+      "Mystic Expansion",
       "Extra Charge",
-      "Swift Striker",
       "Titanic Magazine",
+      "Swift Striker",
+      "Extended Magazine",
       "Rapid Rounds",
       "Weakening Headshot",
-      "Extended Magazine",
       "Stalker",
       "Restorative Shot"
     ],
     "offenseLate": [
       "Frenzy",
-      "Glass Cannon",
-      "Lucky Shot",
       "Silencer",
       "Ethereal Shift",
+      "Glass Cannon",
+      "Lucky Shot",
       "Armor Piercer",
       "Lightning Scroll",
       "Spellslinger",
-      "Scourge",
-      "Echo Shard"
+      "Spiritual Overflow",
+      "Ricochet"
     ],
     "defense": [
       {
@@ -3265,8 +3265,8 @@ export const heroBuilds = {
       },
       {
         "items": [
-          "Cheat Death",
           "Divine Barrier",
+          "Cheat Death",
           "Healing Booster",
           "Fortitude"
         ],
@@ -3279,8 +3279,8 @@ export const heroBuilds = {
           "Siphon Bullets",
           "Colossus",
           "Phantom Strike",
-          "Diviner's Kevlar",
           "Spellbreaker",
+          "Diviner's Kevlar",
           "Indomitable",
           "Vampiric Burst"
         ],
@@ -3298,21 +3298,21 @@ export const heroBuilds = {
       "Mystic Vulnerability",
       "Improved Spirit",
       "Extra Spirit",
-      "Spirit Shredder",
       "Quicksilver Reload",
-      "Bullet Resist Shredder"
+      "Bullet Resist Shredder",
+      "Spirit Shredder"
     ],
     "offenseLate": [
-      "Spirit Burn",
       "Scourge",
+      "Spirit Burn",
       "Ethereal Shift",
       "Frenzy",
-      "Mystic Reverb",
       "Refresher",
+      "Mystic Reverb",
       "Spellslinger",
       "Lightning Scroll",
       "Boundless Spirit",
-      "Echo Shard"
+      "Arctic Blast"
     ],
     "defense": [
       {
@@ -3328,7 +3328,7 @@ export const heroBuilds = {
           "Witchmail",
           "Spirit Lifesteal",
           "Spirit Resilience",
-          "Enchanter's Emblem"
+          "Spirit Shielding"
         ],
         "vsThreat": "spirit",
         "label": "spirit"
@@ -3366,11 +3366,11 @@ export const heroBuilds = {
       {
         "items": [
           "Phantom Strike",
+          "Siphon Bullets",
           "Juggernaut",
           "Healing Tempo",
-          "Indomitable",
           "Spellbreaker",
-          "Siphon Bullets",
+          "Indomitable",
           "Diviner's Kevlar",
           "Warp Stone"
         ],
@@ -3386,23 +3386,23 @@ export const heroBuilds = {
       "Titanic Magazine",
       "Duration Extender",
       "Compress Cooldown",
+      "Fleetfoot",
+      "Bullet Resist Shredder",
       "Swift Striker",
       "Quicksilver Reload",
-      "Fleetfoot",
-      "Long Range",
-      "Bullet Resist Shredder"
+      "Mystic Shot"
     ],
     "offenseLate": [
       "Lucky Shot",
       "Frenzy",
       "Silencer",
-      "Scourge",
       "Crippling Headshot",
       "Spiritual Overflow",
-      "Glass Cannon",
       "Armor Piercer",
+      "Glass Cannon",
       "Spellslinger",
-      "Spirit Burn"
+      "Scourge",
+      "Mystic Reverb"
     ],
     "defense": [
       {
@@ -3436,8 +3436,8 @@ export const heroBuilds = {
       {
         "items": [
           "Unstoppable",
-          "Debuff Reducer",
           "Reactive Barrier",
+          "Debuff Reducer",
           "Counterspell"
         ],
         "vsThreat": "control",
@@ -3455,14 +3455,14 @@ export const heroBuilds = {
       },
       {
         "items": [
-          "Indomitable",
           "Siphon Bullets",
+          "Indomitable",
           "Vampiric Burst",
-          "Juggernaut",
           "Healing Tempo",
+          "Juggernaut",
           "Leech",
           "Spellbreaker",
-          "Diviner's Kevlar"
+          "Grit"
         ],
         "vsThreat": "any",
         "label": "универсально"
@@ -3475,11 +3475,11 @@ export const heroBuilds = {
       "Mystic Vulnerability",
       "Compress Cooldown",
       "Mystic Burst",
-      "Spirit Shredder",
       "Opening Rounds",
+      "Spirit Shredder",
       "Quicksilver Reload",
+      "Mystic Slow",
       "Mystic Shot",
-      "High-Velocity Rounds",
       "Improved Spirit"
     ],
     "offenseLate": [
@@ -3487,11 +3487,11 @@ export const heroBuilds = {
       "Spirit Burn",
       "Ethereal Shift",
       "Escalating Exposure",
-      "Scourge",
-      "Silencer",
-      "Mercurial Magnum",
       "Frenzy",
-      "Lucky Shot",
+      "Armor Piercer",
+      "Scourge",
+      "Glass Cannon",
+      "Mercurial Magnum",
       "Spiritual Overflow"
     ],
     "defense": [
@@ -3528,7 +3528,7 @@ export const heroBuilds = {
           "Debuff Reducer",
           "Unstoppable",
           "Reactive Barrier",
-          "Counterspell"
+          "Dispel Magic"
         ],
         "vsThreat": "control",
         "label": "control"
@@ -3538,7 +3538,7 @@ export const heroBuilds = {
           "Cheat Death",
           "Infuser",
           "Divine Barrier",
-          "Fortitude"
+          "Healing Nova"
         ],
         "vsThreat": "burst",
         "label": "burst"
@@ -3547,12 +3547,12 @@ export const heroBuilds = {
         "items": [
           "Diviner's Kevlar",
           "Indomitable",
+          "Healing Tempo",
           "Spellbreaker",
           "Juggernaut",
           "Leech",
-          "Healing Tempo",
-          "Phantom Strike",
-          "Colossus"
+          "Colossus",
+          "Siphon Bullets"
         ],
         "vsThreat": "any",
         "label": "универсально"
@@ -3561,25 +3561,25 @@ export const heroBuilds = {
   },
   "Viscous": {
     "offenseEarly": [
-      "Stalker",
       "Melee Charge",
+      "Stalker",
       "Close Quarters",
+      "Recharging Rush",
       "Spirit Strike",
       "Weakening Headshot",
-      "Recharging Rush",
-      "Mystic Vulnerability",
       "Long Range",
       "Opening Rounds",
-      "Slowing Bullets"
+      "Extra Charge",
+      "Mystic Vulnerability"
     ],
     "offenseLate": [
       "Spellslinger",
       "Scourge",
-      "Mystic Reverb",
       "Frenzy",
+      "Mystic Reverb",
       "Silencer",
-      "Crippling Headshot",
       "Escalating Exposure",
+      "Crippling Headshot",
       "Spirit Burn",
       "Berserker",
       "Arctic Blast"
@@ -3617,8 +3617,8 @@ export const heroBuilds = {
         "items": [
           "Unstoppable",
           "Debuff Reducer",
-          "Reactive Barrier",
-          "Counterspell"
+          "Counterspell",
+          "Reactive Barrier"
         ],
         "vsThreat": "control",
         "label": "control"
@@ -3626,8 +3626,8 @@ export const heroBuilds = {
       {
         "items": [
           "Cheat Death",
-          "Infuser",
           "Divine Barrier",
+          "Infuser",
           "Fortitude"
         ],
         "vsThreat": "burst",
@@ -3654,25 +3654,25 @@ export const heroBuilds = {
       "Weakening Headshot",
       "Fleetfoot",
       "High-Velocity Rounds",
-      "Split Shot",
       "Bullet Resist Shredder",
+      "Split Shot",
       "Quicksilver Reload",
       "Close Quarters",
       "Rapid Rounds",
-      "Swift Striker",
-      "Improved Spirit"
+      "Improved Spirit",
+      "Extra Spirit"
     ],
     "offenseLate": [
-      "Frenzy",
       "Silencer",
+      "Frenzy",
+      "Crippling Headshot",
       "Lucky Shot",
       "Glass Cannon",
-      "Crippling Headshot",
-      "Spellslinger",
       "Spiritual Overflow",
+      "Spellslinger",
       "Armor Piercer",
       "Ricochet",
-      "Mystic Reverb"
+      "Ethereal Shift"
     ],
     "defense": [
       {
@@ -3728,10 +3728,10 @@ export const heroBuilds = {
           "Siphon Bullets",
           "Healing Tempo",
           "Indomitable",
-          "Vampiric Burst",
           "Spellbreaker",
-          "Leech",
+          "Vampiric Burst",
           "Colossus",
+          "Leech",
           "Phantom Strike"
         ],
         "vsThreat": "any",
@@ -3746,23 +3746,23 @@ export const heroBuilds = {
       "Weakening Headshot",
       "Bullet Resist Shredder",
       "Fleetfoot",
-      "Swift Striker",
       "Rapid Rounds",
+      "Swift Striker",
       "Extra Spirit",
       "Slowing Bullets",
-      "Opening Rounds"
+      "Extended Magazine"
     ],
     "offenseLate": [
+      "Rapid Recharge",
       "Escalating Exposure",
       "Frenzy",
       "Silencer",
       "Lucky Shot",
       "Crippling Headshot",
-      "Boundless Spirit",
       "Spellslinger",
-      "Armor Piercer",
+      "Boundless Spirit",
       "Scourge",
-      "Spiritual Overflow"
+      "Armor Piercer"
     ],
     "defense": [
       {
@@ -3818,10 +3818,10 @@ export const heroBuilds = {
           "Diviner's Kevlar",
           "Siphon Bullets",
           "Colossus",
-          "Healing Tempo",
           "Juggernaut",
+          "Healing Tempo",
           "Vampiric Burst",
-          "Phantom Strike",
+          "Spellbreaker",
           "Leech"
         ],
         "vsThreat": "any",
@@ -3831,16 +3831,16 @@ export const heroBuilds = {
   },
   "Wraith": {
     "offenseEarly": [
-      "Spirit Shredder",
-      "Weakening Headshot",
       "Bullet Resist Shredder",
-      "Fleetfoot",
+      "Weakening Headshot",
+      "Spirit Shredder",
       "Mystic Vulnerability",
+      "Fleetfoot",
       "Improved Spirit",
       "Headshot Booster",
       "Split Shot",
       "Extra Spirit",
-      "Rapid Rounds"
+      "Swift Striker"
     ],
     "offenseLate": [
       "Spellslinger",
@@ -3849,10 +3849,10 @@ export const heroBuilds = {
       "Crippling Headshot",
       "Escalating Exposure",
       "Lucky Shot",
-      "Ethereal Shift",
       "Spiritual Overflow",
-      "Boundless Spirit",
-      "Spirit Burn"
+      "Ethereal Shift",
+      "Lightning Scroll",
+      "Glass Cannon"
     ],
     "defense": [
       {
@@ -3875,8 +3875,8 @@ export const heroBuilds = {
       },
       {
         "items": [
-          "Bullet Lifesteal",
           "Battle Vest",
+          "Bullet Lifesteal",
           "Weapon Shielding",
           "Bullet Resilience"
         ],
@@ -3921,28 +3921,28 @@ export const heroBuilds = {
   },
   "Yamato": {
     "offenseEarly": [
+      "Bullet Resist Shredder",
       "Melee Charge",
       "Mystic Vulnerability",
-      "Bullet Resist Shredder",
-      "Spirit Shredder",
       "Fleetfoot",
+      "High-Velocity Rounds",
+      "Spirit Shredder",
+      "Mystic Burst",
       "Slowing Bullets",
       "Compress Cooldown",
-      "Mystic Burst",
-      "High-Velocity Rounds",
-      "Stalker"
+      "Recharging Rush"
     ],
     "offenseLate": [
-      "Frenzy",
-      "Refresher",
       "Lucky Shot",
+      "Refresher",
+      "Frenzy",
       "Spirit Burn",
-      "Echo Shard",
-      "Silencer",
       "Armor Piercer",
-      "Escalating Exposure",
+      "Silencer",
       "Mystic Reverb",
-      "Scourge"
+      "Escalating Exposure",
+      "Echo Shard",
+      "Spellslinger"
     ],
     "defense": [
       {
@@ -3985,8 +3985,8 @@ export const heroBuilds = {
       },
       {
         "items": [
-          "Divine Barrier",
           "Cheat Death",
+          "Divine Barrier",
           "Infuser",
           "Fortitude"
         ],
@@ -3997,12 +3997,12 @@ export const heroBuilds = {
         "items": [
           "Diviner's Kevlar",
           "Siphon Bullets",
-          "Vampiric Burst",
           "Colossus",
-          "Healing Tempo",
+          "Vampiric Burst",
           "Spellbreaker",
-          "Phantom Strike",
-          "Juggernaut"
+          "Juggernaut",
+          "Healing Tempo",
+          "Phantom Strike"
         ],
         "vsThreat": "any",
         "label": "универсально"
